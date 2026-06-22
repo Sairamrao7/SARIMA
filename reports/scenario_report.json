@@ -1,0 +1,6982 @@
+[
+  {
+    "area": "Banjara Hills",
+    "scenarios": {
+      "area": "Banjara Hills",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            24.530213198849722,
+            24.53021789425302,
+            24.530220283418966,
+            24.530221356007807,
+            24.530221692976614,
+            24.53022164020387,
+            24.530221408552094,
+            24.530221106079757,
+            24.530220796525363,
+            24.53022050776023,
+            24.5302202557761,
+            24.53022004171524
+          ],
+          "lower": [
+            22.44833812967616,
+            22.448342825079457,
+            22.448345214245403,
+            22.448346286834244,
+            22.44834662380305,
+            22.448346571030307,
+            22.44834633937853,
+            22.448346036906194,
+            22.4483457273518,
+            22.448345438586667,
+            22.448345186602538,
+            22.448344972541676
+          ],
+          "upper": [
+            26.612088268023285,
+            26.612092963426583,
+            26.61209535259253,
+            26.61209642518137,
+            26.612096762150177,
+            26.612096709377433,
+            26.612096477725657,
+            26.61209617525332,
+            26.612095865698926,
+            26.612095576933793,
+            26.612095324949664,
+            26.612095110888802
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            28.21,
+            28.21,
+            28.21,
+            28.21,
+            28.21,
+            28.21,
+            28.21,
+            28.21,
+            28.21,
+            28.21,
+            28.21,
+            28.21
+          ],
+          "lower": [
+            25.82,
+            25.82,
+            25.82,
+            25.82,
+            25.82,
+            25.82,
+            25.82,
+            25.82,
+            25.82,
+            25.82,
+            25.82,
+            25.82
+          ],
+          "upper": [
+            30.6,
+            30.6,
+            30.6,
+            30.6,
+            30.6,
+            30.6,
+            30.6,
+            30.6,
+            30.6,
+            30.6,
+            30.6,
+            30.6
+          ],
+          "color": "#2563eb",
+          "delta_mean": 3.68,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            27.47,
+            24.53,
+            24.53,
+            24.53,
+            24.53,
+            24.53,
+            24.53,
+            24.53,
+            24.53,
+            27.47,
+            27.47,
+            27.47
+          ],
+          "lower": [
+            25.31,
+            22.37,
+            22.37,
+            22.37,
+            22.37,
+            22.37,
+            22.37,
+            22.37,
+            22.37,
+            25.31,
+            25.31,
+            25.31
+          ],
+          "upper": [
+            29.64,
+            26.7,
+            26.7,
+            26.7,
+            26.7,
+            26.7,
+            26.7,
+            26.7,
+            26.7,
+            29.64,
+            29.64,
+            29.64
+          ],
+          "color": "#d97706",
+          "delta_mean": 0.98,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            22.08,
+            22.08,
+            22.08,
+            22.08,
+            22.08,
+            22.08,
+            22.08,
+            22.08,
+            22.08,
+            22.08,
+            22.08,
+            22.08
+          ],
+          "lower": [
+            20.2,
+            20.2,
+            20.2,
+            20.2,
+            20.2,
+            20.2,
+            20.2,
+            20.2,
+            20.2,
+            20.2,
+            20.2,
+            20.2
+          ],
+          "upper": [
+            23.95,
+            23.95,
+            23.95,
+            23.95,
+            23.95,
+            23.95,
+            23.95,
+            23.95,
+            23.95,
+            23.95,
+            23.95,
+            23.95
+          ],
+          "color": "#16a34a",
+          "delta_mean": -2.45,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            24.53,
+            24.53,
+            24.53,
+            30.66,
+            30.66,
+            30.66,
+            30.66,
+            30.66,
+            30.66,
+            24.53,
+            24.53,
+            24.53
+          ],
+          "lower": [
+            22.19,
+            22.19,
+            22.19,
+            28.32,
+            28.32,
+            28.32,
+            28.32,
+            28.32,
+            28.32,
+            22.19,
+            22.19,
+            22.19
+          ],
+          "upper": [
+            26.87,
+            26.87,
+            26.87,
+            33.0,
+            33.0,
+            33.0,
+            33.0,
+            33.0,
+            33.0,
+            26.87,
+            26.87,
+            26.87
+          ],
+          "color": "#9333ea",
+          "delta_mean": 3.07,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 24.5,
+          "peak": 24.5,
+          "trough": 24.5,
+          "total_12mo": 294.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 28.2,
+          "peak": 28.2,
+          "trough": 28.2,
+          "total_12mo": 339.0,
+          "vs_baseline": 3.7,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 25.5,
+          "peak": 27.5,
+          "trough": 24.5,
+          "total_12mo": 306.0,
+          "vs_baseline": 1.0,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 22.1,
+          "peak": 22.1,
+          "trough": 22.1,
+          "total_12mo": 265.0,
+          "vs_baseline": -2.5,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 27.6,
+          "peak": 30.7,
+          "trough": 24.5,
+          "total_12mo": 331.0,
+          "vs_baseline": 3.1,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Cybercity",
+    "scenarios": {
+      "area": "Cybercity",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            57.97929776668762,
+            57.973948058228814,
+            57.96835139283387,
+            57.96251520581502,
+            57.956664146538486,
+            57.95094498070518,
+            57.94544146260841,
+            57.940204079649305,
+            57.935256314340016,
+            57.930607560046596,
+            57.92625546722389,
+            68.85061422520849
+          ],
+          "lower": [
+            56.397965090005826,
+            56.39261538154702,
+            56.38701871615207,
+            56.38118252913323,
+            56.37533146985669,
+            56.369612304023384,
+            56.36410878592661,
+            56.35887140296751,
+            56.35392363765822,
+            56.3492748833648,
+            56.34492279054209,
+            67.26928154852669
+          ],
+          "upper": [
+            59.56063044336942,
+            59.55528073491061,
+            59.54968406951566,
+            59.54384788249682,
+            59.53799682322028,
+            59.53227765738698,
+            59.526774139290204,
+            59.5215367563311,
+            59.51658899102181,
+            59.51194023672839,
+            59.507588143905686,
+            70.43194690189029
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            66.68,
+            66.67,
+            66.66,
+            66.66,
+            66.65,
+            66.64,
+            66.64,
+            66.63,
+            66.63,
+            66.62,
+            66.62,
+            79.18
+          ],
+          "lower": [
+            64.86,
+            64.85,
+            64.85,
+            64.84,
+            64.83,
+            64.83,
+            64.82,
+            64.81,
+            64.81,
+            64.8,
+            64.8,
+            77.36
+          ],
+          "upper": [
+            68.49,
+            68.49,
+            68.48,
+            68.48,
+            68.47,
+            68.46,
+            68.46,
+            68.45,
+            68.44,
+            68.44,
+            68.43,
+            81.0
+          ],
+          "color": "#2563eb",
+          "delta_mean": 8.83,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            64.94,
+            57.97,
+            57.97,
+            57.96,
+            57.96,
+            57.95,
+            57.95,
+            57.94,
+            57.94,
+            64.88,
+            64.88,
+            77.11
+          ],
+          "lower": [
+            63.29,
+            56.33,
+            56.32,
+            56.32,
+            56.31,
+            56.31,
+            56.3,
+            56.3,
+            56.29,
+            63.24,
+            63.23,
+            75.47
+          ],
+          "upper": [
+            66.58,
+            59.62,
+            59.61,
+            59.61,
+            59.6,
+            59.6,
+            59.59,
+            59.58,
+            59.58,
+            66.53,
+            66.52,
+            78.76
+          ],
+          "color": "#d97706",
+          "delta_mean": 2.43,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            52.18,
+            52.18,
+            52.17,
+            52.17,
+            52.16,
+            52.16,
+            52.15,
+            52.15,
+            52.14,
+            52.14,
+            52.13,
+            61.97
+          ],
+          "lower": [
+            50.76,
+            50.75,
+            50.75,
+            50.74,
+            50.74,
+            50.73,
+            50.73,
+            50.72,
+            50.72,
+            50.71,
+            50.71,
+            60.54
+          ],
+          "upper": [
+            53.6,
+            53.6,
+            53.59,
+            53.59,
+            53.58,
+            53.58,
+            53.57,
+            53.57,
+            53.56,
+            53.56,
+            53.56,
+            63.39
+          ],
+          "color": "#16a34a",
+          "delta_mean": -5.89,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            57.98,
+            57.97,
+            57.97,
+            72.45,
+            72.45,
+            72.44,
+            72.43,
+            72.43,
+            72.42,
+            57.93,
+            57.93,
+            68.85
+          ],
+          "lower": [
+            56.2,
+            56.19,
+            56.19,
+            70.67,
+            70.67,
+            70.66,
+            70.65,
+            70.65,
+            70.64,
+            56.15,
+            56.15,
+            67.07
+          ],
+          "upper": [
+            59.76,
+            59.75,
+            59.75,
+            74.23,
+            74.22,
+            74.22,
+            74.21,
+            74.2,
+            74.2,
+            59.71,
+            59.71,
+            70.63
+          ],
+          "color": "#9333ea",
+          "delta_mean": 7.24,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 58.9,
+          "peak": 68.9,
+          "trough": 57.9,
+          "total_12mo": 706.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 67.7,
+          "peak": 79.2,
+          "trough": 66.6,
+          "total_12mo": 812.0,
+          "vs_baseline": 8.8,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 61.3,
+          "peak": 77.1,
+          "trough": 57.9,
+          "total_12mo": 735.0,
+          "vs_baseline": 2.4,
+          "vs_baseline_pct": 4.1
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 53.0,
+          "peak": 62.0,
+          "trough": 52.1,
+          "total_12mo": 636.0,
+          "vs_baseline": -5.9,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 66.1,
+          "peak": 72.5,
+          "trough": 57.9,
+          "total_12mo": 793.0,
+          "vs_baseline": 7.2,
+          "vs_baseline_pct": 12.3
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Gadwal",
+    "scenarios": {
+      "area": "Gadwal",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25
+          ],
+          "lower": [
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778,
+            62.45758712678778
+          ],
+          "upper": [
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221,
+            74.04241287321221
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            78.49,
+            78.49,
+            78.49,
+            78.49,
+            78.49,
+            78.49,
+            78.49,
+            78.49,
+            78.49,
+            78.49,
+            78.49,
+            78.49
+          ],
+          "lower": [
+            71.83,
+            71.83,
+            71.83,
+            71.83,
+            71.83,
+            71.83,
+            71.83,
+            71.83,
+            71.83,
+            71.83,
+            71.83,
+            71.83
+          ],
+          "upper": [
+            85.15,
+            85.15,
+            85.15,
+            85.15,
+            85.15,
+            85.15,
+            85.15,
+            85.15,
+            85.15,
+            85.15,
+            85.15,
+            85.15
+          ],
+          "color": "#2563eb",
+          "delta_mean": 10.24,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            76.44,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            68.25,
+            76.44,
+            76.44,
+            76.44
+          ],
+          "lower": [
+            70.42,
+            62.23,
+            62.23,
+            62.23,
+            62.23,
+            62.23,
+            62.23,
+            62.23,
+            62.23,
+            70.42,
+            70.42,
+            70.42
+          ],
+          "upper": [
+            82.46,
+            74.27,
+            74.27,
+            74.27,
+            74.27,
+            74.27,
+            74.27,
+            74.27,
+            74.27,
+            82.46,
+            82.46,
+            82.46
+          ],
+          "color": "#d97706",
+          "delta_mean": 2.73,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            61.42,
+            61.42,
+            61.42,
+            61.42,
+            61.42,
+            61.42,
+            61.42,
+            61.42,
+            61.42,
+            61.42,
+            61.42,
+            61.42
+          ],
+          "lower": [
+            56.21,
+            56.21,
+            56.21,
+            56.21,
+            56.21,
+            56.21,
+            56.21,
+            56.21,
+            56.21,
+            56.21,
+            56.21,
+            56.21
+          ],
+          "upper": [
+            66.64,
+            66.64,
+            66.64,
+            66.64,
+            66.64,
+            66.64,
+            66.64,
+            66.64,
+            66.64,
+            66.64,
+            66.64,
+            66.64
+          ],
+          "color": "#16a34a",
+          "delta_mean": -6.82,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            68.25,
+            68.25,
+            68.25,
+            85.31,
+            85.31,
+            85.31,
+            85.31,
+            85.31,
+            85.31,
+            68.25,
+            68.25,
+            68.25
+          ],
+          "lower": [
+            61.73,
+            61.73,
+            61.73,
+            78.8,
+            78.8,
+            78.8,
+            78.8,
+            78.8,
+            78.8,
+            61.73,
+            61.73,
+            61.73
+          ],
+          "upper": [
+            74.77,
+            74.77,
+            74.77,
+            91.83,
+            91.83,
+            91.83,
+            91.83,
+            91.83,
+            91.83,
+            74.77,
+            74.77,
+            74.77
+          ],
+          "color": "#9333ea",
+          "delta_mean": 8.53,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 68.2,
+          "peak": 68.2,
+          "trough": 68.2,
+          "total_12mo": 819.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 78.5,
+          "peak": 78.5,
+          "trough": 78.5,
+          "total_12mo": 942.0,
+          "vs_baseline": 10.2,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 71.0,
+          "peak": 76.4,
+          "trough": 68.2,
+          "total_12mo": 852.0,
+          "vs_baseline": 2.7,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 61.4,
+          "peak": 61.4,
+          "trough": 61.4,
+          "total_12mo": 737.0,
+          "vs_baseline": -6.8,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 76.8,
+          "peak": 85.3,
+          "trough": 68.2,
+          "total_12mo": 921.0,
+          "vs_baseline": 8.5,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Habsiguda",
+    "scenarios": {
+      "area": "Habsiguda",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            108.16267403544245,
+            108.09737630227634,
+            108.03308162078737,
+            107.97018226793865,
+            107.9082143202043,
+            107.8469167782667,
+            107.78613822959134,
+            107.72578766178573,
+            107.66581391626265,
+            107.60618389668758,
+            107.54687802944956,
+            119.8049308765612
+          ],
+          "lower": [
+            105.80939947702666,
+            105.74410174386057,
+            105.6798070623716,
+            105.61690770952288,
+            105.55493976178852,
+            105.49364221985093,
+            105.43286367117557,
+            105.37251310336995,
+            105.31253935784687,
+            105.25290933827179,
+            105.19360347103378,
+            117.45165631814541
+          ],
+          "upper": [
+            110.51594859385824,
+            110.45065086069212,
+            110.38635617920315,
+            110.32345682635443,
+            110.26148887862007,
+            110.20019133668248,
+            110.13941278800712,
+            110.07906222020151,
+            110.01908847467843,
+            109.95945845510337,
+            109.90015258786534,
+            122.15820543497699
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            124.39,
+            124.31,
+            124.24,
+            124.17,
+            124.09,
+            124.02,
+            123.95,
+            123.88,
+            123.82,
+            123.75,
+            123.68,
+            137.78
+          ],
+          "lower": [
+            121.68,
+            121.61,
+            121.53,
+            121.46,
+            121.39,
+            121.32,
+            121.25,
+            121.18,
+            121.11,
+            121.04,
+            120.97,
+            135.07
+          ],
+          "upper": [
+            127.09,
+            127.02,
+            126.94,
+            126.87,
+            126.8,
+            126.73,
+            126.66,
+            126.59,
+            126.52,
+            126.45,
+            126.39,
+            140.48
+          ],
+          "color": "#2563eb",
+          "delta_mean": 16.33,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            121.14,
+            108.1,
+            108.03,
+            107.97,
+            107.91,
+            107.85,
+            107.79,
+            107.73,
+            107.67,
+            120.52,
+            120.45,
+            134.18
+          ],
+          "lower": [
+            118.69,
+            105.65,
+            105.59,
+            105.52,
+            105.46,
+            105.4,
+            105.34,
+            105.28,
+            105.22,
+            118.07,
+            118.01,
+            131.73
+          ],
+          "upper": [
+            123.59,
+            110.54,
+            110.48,
+            110.42,
+            110.36,
+            110.29,
+            110.23,
+            110.17,
+            110.11,
+            122.97,
+            122.9,
+            136.63
+          ],
+          "color": "#d97706",
+          "delta_mean": 4.43,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            97.35,
+            97.29,
+            97.23,
+            97.17,
+            97.12,
+            97.06,
+            97.01,
+            96.95,
+            96.9,
+            96.85,
+            96.79,
+            107.82
+          ],
+          "lower": [
+            95.23,
+            95.17,
+            95.11,
+            95.06,
+            95.0,
+            94.94,
+            94.89,
+            94.84,
+            94.78,
+            94.73,
+            94.67,
+            105.71
+          ],
+          "upper": [
+            99.46,
+            99.41,
+            99.35,
+            99.29,
+            99.24,
+            99.18,
+            99.13,
+            99.07,
+            99.02,
+            98.96,
+            98.91,
+            109.94
+          ],
+          "color": "#16a34a",
+          "delta_mean": -10.88,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            108.16,
+            108.1,
+            108.03,
+            134.96,
+            134.89,
+            134.81,
+            134.73,
+            134.66,
+            134.58,
+            107.61,
+            107.55,
+            119.8
+          ],
+          "lower": [
+            105.52,
+            105.45,
+            105.39,
+            132.32,
+            132.24,
+            132.16,
+            132.09,
+            132.01,
+            131.93,
+            104.96,
+            104.9,
+            117.16
+          ],
+          "upper": [
+            110.81,
+            110.74,
+            110.68,
+            137.61,
+            137.53,
+            137.46,
+            137.38,
+            137.3,
+            137.23,
+            110.25,
+            110.19,
+            122.45
+          ],
+          "color": "#9333ea",
+          "delta_mean": 13.48,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 108.8,
+          "peak": 119.8,
+          "trough": 107.5,
+          "total_12mo": 1306.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 125.2,
+          "peak": 137.8,
+          "trough": 123.7,
+          "total_12mo": 1502.0,
+          "vs_baseline": 16.3,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 113.3,
+          "peak": 134.2,
+          "trough": 107.7,
+          "total_12mo": 1359.0,
+          "vs_baseline": 4.4,
+          "vs_baseline_pct": 4.1
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 98.0,
+          "peak": 107.8,
+          "trough": 96.8,
+          "total_12mo": 1176.0,
+          "vs_baseline": -10.9,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 122.3,
+          "peak": 135.0,
+          "trough": 107.5,
+          "total_12mo": 1468.0,
+          "vs_baseline": 13.5,
+          "vs_baseline_pct": 12.4
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Hyderabad Central",
+    "scenarios": {
+      "area": "Hyderabad Central",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            34.500092260811364,
+            34.50009272750874,
+            34.50009313990537,
+            34.50009348097199,
+            34.50009373175155,
+            34.50009389192273,
+            34.5000939818885,
+            34.500094014661734,
+            34.50009400566516,
+            34.50009397048212,
+            34.50009393256798,
+            34.50009388951294
+          ],
+          "lower": [
+            31.572058410616176,
+            31.572058877313555,
+            31.57205928971018,
+            31.572059630776803,
+            31.57205988155636,
+            31.572060041727543,
+            31.57206013169331,
+            31.572060164466546,
+            31.572060155469973,
+            31.57206012028693,
+            31.57206008237279,
+            31.57206003931775
+          ],
+          "upper": [
+            37.42812611100655,
+            37.42812657770393,
+            37.42812699010055,
+            37.428127331167175,
+            37.42812758194673,
+            37.428127742117915,
+            37.42812783208368,
+            37.42812786485692,
+            37.428127855860346,
+            37.428127820677304,
+            37.42812778276316,
+            37.428127739708124
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            39.68,
+            39.68,
+            39.68,
+            39.68,
+            39.68,
+            39.68,
+            39.68,
+            39.68,
+            39.68,
+            39.68,
+            39.68,
+            39.68
+          ],
+          "lower": [
+            36.31,
+            36.31,
+            36.31,
+            36.31,
+            36.31,
+            36.31,
+            36.31,
+            36.31,
+            36.31,
+            36.31,
+            36.31,
+            36.31
+          ],
+          "upper": [
+            43.04,
+            43.04,
+            43.04,
+            43.04,
+            43.04,
+            43.04,
+            43.04,
+            43.04,
+            43.04,
+            43.04,
+            43.04,
+            43.04
+          ],
+          "color": "#2563eb",
+          "delta_mean": 5.18,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            38.64,
+            34.5,
+            34.5,
+            34.5,
+            34.5,
+            34.5,
+            34.5,
+            34.5,
+            34.5,
+            38.64,
+            38.64,
+            38.64
+          ],
+          "lower": [
+            35.59,
+            31.45,
+            31.45,
+            31.45,
+            31.45,
+            31.45,
+            31.45,
+            31.45,
+            31.45,
+            35.59,
+            35.59,
+            35.59
+          ],
+          "upper": [
+            41.69,
+            37.55,
+            37.55,
+            37.55,
+            37.55,
+            37.55,
+            37.55,
+            37.55,
+            37.55,
+            41.69,
+            41.69,
+            41.69
+          ],
+          "color": "#d97706",
+          "delta_mean": 1.38,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            31.05,
+            31.05,
+            31.05,
+            31.05,
+            31.05,
+            31.05,
+            31.05,
+            31.05,
+            31.05,
+            31.05,
+            31.05,
+            31.05
+          ],
+          "lower": [
+            28.41,
+            28.41,
+            28.41,
+            28.41,
+            28.41,
+            28.41,
+            28.41,
+            28.41,
+            28.41,
+            28.41,
+            28.41,
+            28.41
+          ],
+          "upper": [
+            33.69,
+            33.69,
+            33.69,
+            33.69,
+            33.69,
+            33.69,
+            33.69,
+            33.69,
+            33.69,
+            33.69,
+            33.69,
+            33.69
+          ],
+          "color": "#16a34a",
+          "delta_mean": -3.45,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            34.5,
+            34.5,
+            34.5,
+            43.13,
+            43.13,
+            43.13,
+            43.13,
+            43.13,
+            43.13,
+            34.5,
+            34.5,
+            34.5
+          ],
+          "lower": [
+            31.21,
+            31.21,
+            31.21,
+            39.83,
+            39.83,
+            39.83,
+            39.83,
+            39.83,
+            39.83,
+            31.21,
+            31.21,
+            31.21
+          ],
+          "upper": [
+            37.79,
+            37.79,
+            37.79,
+            46.42,
+            46.42,
+            46.42,
+            46.42,
+            46.42,
+            46.42,
+            37.79,
+            37.79,
+            37.79
+          ],
+          "color": "#9333ea",
+          "delta_mean": 4.31,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 34.5,
+          "peak": 34.5,
+          "trough": 34.5,
+          "total_12mo": 414.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 39.7,
+          "peak": 39.7,
+          "trough": 39.7,
+          "total_12mo": 476.0,
+          "vs_baseline": 5.2,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 35.9,
+          "peak": 38.6,
+          "trough": 34.5,
+          "total_12mo": 431.0,
+          "vs_baseline": 1.4,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 31.1,
+          "peak": 31.1,
+          "trough": 31.1,
+          "total_12mo": 373.0,
+          "vs_baseline": -3.5,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 38.8,
+          "peak": 43.1,
+          "trough": 34.5,
+          "total_12mo": 466.0,
+          "vs_baseline": 4.3,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Hyderabad South",
+    "scenarios": {
+      "area": "Hyderabad South",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            141.78274396291462,
+            142.03243328732594,
+            142.28256653193003,
+            142.53273112167406,
+            142.78291152591015,
+            143.0331009921831,
+            143.28329209279212,
+            143.53348347724662,
+            143.7836697435826,
+            144.03385561851982,
+            144.2840370505854,
+            144.53421403977995
+          ],
+          "lower": [
+            136.60311155648827,
+            136.8528008808996,
+            137.10293412550368,
+            137.3530987152477,
+            137.6032791194838,
+            137.85346858575676,
+            138.10365968636577,
+            138.35385107082027,
+            138.60403733715626,
+            138.85422321209347,
+            139.10440464415905,
+            139.3545816333536
+          ],
+          "upper": [
+            146.96237636934097,
+            147.2120656937523,
+            147.46219893835638,
+            147.7123635281004,
+            147.9625439323365,
+            148.21273339860946,
+            148.46292449921847,
+            148.71311588367297,
+            148.96330215000896,
+            149.21348802494617,
+            149.46366945701175,
+            149.7138464462063
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            163.05,
+            163.34,
+            163.62,
+            163.91,
+            164.2,
+            164.49,
+            164.78,
+            165.06,
+            165.35,
+            165.64,
+            165.93,
+            166.21
+          ],
+          "lower": [
+            157.09,
+            157.38,
+            157.67,
+            157.96,
+            158.24,
+            158.53,
+            158.82,
+            159.11,
+            159.39,
+            159.68,
+            159.97,
+            160.26
+          ],
+          "upper": [
+            169.01,
+            169.29,
+            169.58,
+            169.87,
+            170.16,
+            170.44,
+            170.73,
+            171.02,
+            171.31,
+            171.6,
+            171.88,
+            172.17
+          ],
+          "color": "#2563eb",
+          "delta_mean": 21.47,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            158.8,
+            142.03,
+            142.28,
+            142.53,
+            142.78,
+            143.03,
+            143.28,
+            143.53,
+            143.78,
+            161.32,
+            161.6,
+            161.88
+          ],
+          "lower": [
+            153.41,
+            136.65,
+            136.9,
+            137.15,
+            137.4,
+            137.65,
+            137.9,
+            138.15,
+            138.4,
+            155.93,
+            156.21,
+            156.49
+          ],
+          "upper": [
+            164.18,
+            147.42,
+            147.67,
+            147.92,
+            148.17,
+            148.42,
+            148.67,
+            148.92,
+            149.17,
+            166.7,
+            166.98,
+            167.27
+          ],
+          "color": "#d97706",
+          "delta_mean": 5.75,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            127.6,
+            127.83,
+            128.05,
+            128.28,
+            128.5,
+            128.73,
+            128.95,
+            129.18,
+            129.41,
+            129.63,
+            129.86,
+            130.08
+          ],
+          "lower": [
+            122.94,
+            123.17,
+            123.39,
+            123.62,
+            123.84,
+            124.07,
+            124.29,
+            124.52,
+            124.74,
+            124.97,
+            125.19,
+            125.42
+          ],
+          "upper": [
+            132.27,
+            132.49,
+            132.72,
+            132.94,
+            133.17,
+            133.39,
+            133.62,
+            133.84,
+            134.07,
+            134.29,
+            134.52,
+            134.74
+          ],
+          "color": "#16a34a",
+          "delta_mean": -14.32,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            141.78,
+            142.03,
+            142.28,
+            178.17,
+            178.48,
+            178.79,
+            179.1,
+            179.42,
+            179.73,
+            144.03,
+            144.28,
+            144.53
+          ],
+          "lower": [
+            135.96,
+            136.21,
+            136.46,
+            172.34,
+            172.65,
+            172.96,
+            173.28,
+            173.59,
+            173.9,
+            138.21,
+            138.46,
+            138.71
+          ],
+          "upper": [
+            147.61,
+            147.86,
+            148.11,
+            183.99,
+            184.31,
+            184.62,
+            184.93,
+            185.24,
+            185.56,
+            149.86,
+            150.11,
+            150.36
+          ],
+          "color": "#9333ea",
+          "delta_mean": 17.89,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 143.2,
+          "peak": 144.5,
+          "trough": 141.8,
+          "total_12mo": 1718.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 164.6,
+          "peak": 166.2,
+          "trough": 163.1,
+          "total_12mo": 1976.0,
+          "vs_baseline": 21.5,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 148.9,
+          "peak": 161.9,
+          "trough": 142.0,
+          "total_12mo": 1787.0,
+          "vs_baseline": 5.7,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 128.8,
+          "peak": 130.1,
+          "trough": 127.6,
+          "total_12mo": 1546.0,
+          "vs_baseline": -14.3,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 161.1,
+          "peak": 179.7,
+          "trough": 141.8,
+          "total_12mo": 1933.0,
+          "vs_baseline": 17.9,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Mahaboobnagar",
+    "scenarios": {
+      "area": "Mahaboobnagar",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            551.7641045226894,
+            552.0214067317338,
+            552.2784202894334,
+            552.522683889115,
+            552.7545314026189,
+            552.9744496724576,
+            553.1829418768109,
+            553.3805438677554,
+            553.5677751567898,
+            553.7451577217819,
+            553.9119073975082,
+            680.119276052954
+          ],
+          "lower": [
+            525.0801342719957,
+            525.3374364810401,
+            525.5944500387396,
+            525.8387136384213,
+            526.0705611519252,
+            526.2904794217638,
+            526.4989716261172,
+            526.6965736170616,
+            526.8838049060961,
+            527.0611874710881,
+            527.2279371468145,
+            653.4353058022602
+          ],
+          "upper": [
+            578.4480747733832,
+            578.7053769824275,
+            578.9623905401271,
+            579.2066541398087,
+            579.4385016533126,
+            579.6584199231513,
+            579.8669121275046,
+            580.0645141184491,
+            580.2517454074836,
+            580.4291279724756,
+            580.595877648202,
+            706.8032463036477
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            634.53,
+            634.82,
+            635.12,
+            635.4,
+            635.67,
+            635.92,
+            636.16,
+            636.39,
+            636.6,
+            636.81,
+            637.0,
+            782.14
+          ],
+          "lower": [
+            603.84,
+            604.14,
+            604.43,
+            604.71,
+            604.98,
+            605.23,
+            605.47,
+            605.7,
+            605.92,
+            606.12,
+            606.31,
+            751.45
+          ],
+          "upper": [
+            665.22,
+            665.51,
+            665.81,
+            666.09,
+            666.35,
+            666.61,
+            666.85,
+            667.07,
+            667.29,
+            667.49,
+            667.69,
+            812.82
+          ],
+          "color": "#2563eb",
+          "delta_mean": 84.53,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            617.98,
+            552.02,
+            552.28,
+            552.52,
+            552.75,
+            552.97,
+            553.18,
+            553.38,
+            553.57,
+            620.19,
+            620.38,
+            761.73
+          ],
+          "lower": [
+            590.22,
+            524.27,
+            524.53,
+            524.77,
+            525.0,
+            525.22,
+            525.43,
+            525.63,
+            525.82,
+            592.44,
+            592.63,
+            733.98
+          ],
+          "upper": [
+            645.73,
+            579.77,
+            580.03,
+            580.27,
+            580.51,
+            580.73,
+            580.93,
+            581.13,
+            581.32,
+            647.95,
+            648.13,
+            789.48
+          ],
+          "color": "#d97706",
+          "delta_mean": 23.4,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            496.59,
+            496.82,
+            497.05,
+            497.27,
+            497.48,
+            497.68,
+            497.86,
+            498.04,
+            498.21,
+            498.37,
+            498.52,
+            612.11
+          ],
+          "lower": [
+            472.57,
+            472.8,
+            473.04,
+            473.25,
+            473.46,
+            473.66,
+            473.85,
+            474.03,
+            474.2,
+            474.36,
+            474.51,
+            588.09
+          ],
+          "upper": [
+            520.6,
+            520.83,
+            521.07,
+            521.29,
+            521.49,
+            521.69,
+            521.88,
+            522.06,
+            522.23,
+            522.39,
+            522.54,
+            636.12
+          ],
+          "color": "#16a34a",
+          "delta_mean": -56.35,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            551.76,
+            552.02,
+            552.28,
+            690.65,
+            690.94,
+            691.22,
+            691.48,
+            691.73,
+            691.96,
+            553.75,
+            553.91,
+            680.12
+          ],
+          "lower": [
+            521.74,
+            522.0,
+            522.26,
+            660.63,
+            660.92,
+            661.2,
+            661.46,
+            661.71,
+            661.94,
+            523.73,
+            523.89,
+            650.1
+          ],
+          "upper": [
+            581.78,
+            582.04,
+            582.3,
+            720.67,
+            720.96,
+            721.24,
+            721.5,
+            721.75,
+            721.98,
+            583.76,
+            583.93,
+            710.14
+          ],
+          "color": "#9333ea",
+          "delta_mean": 69.13,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 563.5,
+          "peak": 680.1,
+          "trough": 551.8,
+          "total_12mo": 6762.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 648.0,
+          "peak": 782.1,
+          "trough": 634.5,
+          "total_12mo": 7777.0,
+          "vs_baseline": 84.5,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 586.9,
+          "peak": 761.7,
+          "trough": 552.0,
+          "total_12mo": 7043.0,
+          "vs_baseline": 23.4,
+          "vs_baseline_pct": 4.2
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 507.2,
+          "peak": 612.1,
+          "trough": 496.6,
+          "total_12mo": 6086.0,
+          "vs_baseline": -56.4,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 632.7,
+          "peak": 692.0,
+          "trough": 551.8,
+          "total_12mo": 7592.0,
+          "vs_baseline": 69.1,
+          "vs_baseline_pct": 12.3
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Medak",
+    "scenarios": {
+      "area": "Medak",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            59.8294485215192,
+            59.82841131653148,
+            59.82642294595778,
+            59.824000936799415,
+            59.821424056717966,
+            59.81883900289335,
+            59.81632493157515,
+            59.81392099069116,
+            59.81164696930375,
+            59.80951147135312,
+            59.807515357332086,
+            66.95889441199171
+          ],
+          "lower": [
+            58.31281020461667,
+            58.31177299962895,
+            58.30978462905525,
+            58.307362619896885,
+            58.304785739815436,
+            58.30220068599082,
+            58.29968661467262,
+            58.29728267378863,
+            58.29500865240122,
+            58.29287315445059,
+            58.29087704042956,
+            65.44225609508918
+          ],
+          "upper": [
+            61.346086838421726,
+            61.34504963343401,
+            61.34306126286031,
+            61.340639253701944,
+            61.338062373620495,
+            61.33547731979588,
+            61.33296324847768,
+            61.33055930759369,
+            61.32828528620628,
+            61.32614978825565,
+            61.324153674234616,
+            68.47553272889424
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            68.8,
+            68.8,
+            68.8,
+            68.8,
+            68.79,
+            68.79,
+            68.79,
+            68.79,
+            68.78,
+            68.78,
+            68.78,
+            77.0
+          ],
+          "lower": [
+            67.06,
+            67.06,
+            67.06,
+            67.05,
+            67.05,
+            67.05,
+            67.04,
+            67.04,
+            67.04,
+            67.04,
+            67.03,
+            75.26
+          ],
+          "upper": [
+            70.55,
+            70.55,
+            70.54,
+            70.54,
+            70.54,
+            70.54,
+            70.53,
+            70.53,
+            70.53,
+            70.53,
+            70.52,
+            78.75
+          ],
+          "color": "#2563eb",
+          "delta_mean": 9.06,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            67.01,
+            59.83,
+            59.83,
+            59.82,
+            59.82,
+            59.82,
+            59.82,
+            59.81,
+            59.81,
+            66.99,
+            66.98,
+            74.99
+          ],
+          "lower": [
+            65.43,
+            58.25,
+            58.25,
+            58.25,
+            58.24,
+            58.24,
+            58.24,
+            58.24,
+            58.23,
+            65.41,
+            65.41,
+            73.42
+          ],
+          "upper": [
+            68.59,
+            61.41,
+            61.4,
+            61.4,
+            61.4,
+            61.4,
+            61.39,
+            61.39,
+            61.39,
+            68.56,
+            68.56,
+            76.57
+          ],
+          "color": "#d97706",
+          "delta_mean": 2.46,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            53.85,
+            53.85,
+            53.84,
+            53.84,
+            53.84,
+            53.84,
+            53.83,
+            53.83,
+            53.83,
+            53.83,
+            53.83,
+            60.26
+          ],
+          "lower": [
+            52.48,
+            52.48,
+            52.48,
+            52.48,
+            52.47,
+            52.47,
+            52.47,
+            52.47,
+            52.47,
+            52.46,
+            52.46,
+            58.9
+          ],
+          "upper": [
+            55.21,
+            55.21,
+            55.21,
+            55.21,
+            55.2,
+            55.2,
+            55.2,
+            55.2,
+            55.2,
+            55.19,
+            55.19,
+            61.63
+          ],
+          "color": "#16a34a",
+          "delta_mean": -6.04,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            59.83,
+            59.83,
+            59.83,
+            74.78,
+            74.78,
+            74.77,
+            74.77,
+            74.77,
+            74.76,
+            59.81,
+            59.81,
+            66.96
+          ],
+          "lower": [
+            58.12,
+            58.12,
+            58.12,
+            73.07,
+            73.07,
+            73.07,
+            73.06,
+            73.06,
+            73.06,
+            58.1,
+            58.1,
+            65.25
+          ],
+          "upper": [
+            61.54,
+            61.53,
+            61.53,
+            76.49,
+            76.48,
+            76.48,
+            76.48,
+            76.47,
+            76.47,
+            61.52,
+            61.51,
+            68.67
+          ],
+          "color": "#9333ea",
+          "delta_mean": 7.48,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 60.4,
+          "peak": 67.0,
+          "trough": 59.8,
+          "total_12mo": 725.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 69.5,
+          "peak": 77.0,
+          "trough": 68.8,
+          "total_12mo": 834.0,
+          "vs_baseline": 9.1,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 62.9,
+          "peak": 75.0,
+          "trough": 59.8,
+          "total_12mo": 755.0,
+          "vs_baseline": 2.5,
+          "vs_baseline_pct": 4.1
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 54.4,
+          "peak": 60.3,
+          "trough": 53.8,
+          "total_12mo": 652.0,
+          "vs_baseline": -6.0,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 67.9,
+          "peak": 74.8,
+          "trough": 59.8,
+          "total_12mo": 815.0,
+          "vs_baseline": 7.5,
+          "vs_baseline_pct": 12.4
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Medchal",
+    "scenarios": {
+      "area": "Medchal",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            593.3561474286084,
+            593.361192096218,
+            593.3670318620576,
+            593.3731728425851,
+            593.3795282011336,
+            593.3860246692656,
+            593.3925971194809,
+            593.3991858515714,
+            593.4057555881409,
+            593.4122683381479,
+            593.4186969652064,
+            596.9875093723131
+          ],
+          "lower": [
+            574.2863204645147,
+            574.2913651321243,
+            574.2972048979639,
+            574.3033458784913,
+            574.3097012370398,
+            574.3161977051718,
+            574.3227701553872,
+            574.3293588874776,
+            574.3359286240471,
+            574.3424413740541,
+            574.3488700011127,
+            577.9176824082193
+          ],
+          "upper": [
+            612.4259743927022,
+            612.4310190603118,
+            612.4368588261514,
+            612.4429998066788,
+            612.4493551652273,
+            612.4558516333593,
+            612.4624240835747,
+            612.4690128156651,
+            612.4755825522346,
+            612.4820953022416,
+            612.4885239293002,
+            616.0573363364068
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            682.36,
+            682.37,
+            682.37,
+            682.38,
+            682.39,
+            682.39,
+            682.4,
+            682.41,
+            682.42,
+            682.42,
+            682.43,
+            686.54
+          ],
+          "lower": [
+            660.43,
+            660.44,
+            660.44,
+            660.45,
+            660.46,
+            660.46,
+            660.47,
+            660.48,
+            660.49,
+            660.49,
+            660.5,
+            664.61
+          ],
+          "upper": [
+            704.29,
+            704.3,
+            704.3,
+            704.31,
+            704.32,
+            704.32,
+            704.33,
+            704.34,
+            704.35,
+            704.35,
+            704.36,
+            708.47
+          ],
+          "color": "#2563eb",
+          "delta_mean": 89.05,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            664.56,
+            593.36,
+            593.37,
+            593.37,
+            593.38,
+            593.39,
+            593.39,
+            593.4,
+            593.41,
+            664.62,
+            664.63,
+            668.63
+          ],
+          "lower": [
+            644.73,
+            573.53,
+            573.53,
+            573.54,
+            573.55,
+            573.55,
+            573.56,
+            573.57,
+            573.57,
+            644.79,
+            644.8,
+            648.79
+          ],
+          "upper": [
+            684.39,
+            613.19,
+            613.2,
+            613.21,
+            613.21,
+            613.22,
+            613.23,
+            613.23,
+            613.24,
+            684.45,
+            684.46,
+            688.46
+          ],
+          "color": "#d97706",
+          "delta_mean": 23.77,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            534.02,
+            534.03,
+            534.03,
+            534.04,
+            534.04,
+            534.05,
+            534.05,
+            534.06,
+            534.07,
+            534.07,
+            534.08,
+            537.29
+          ],
+          "lower": [
+            516.86,
+            516.86,
+            516.87,
+            516.87,
+            516.88,
+            516.88,
+            516.89,
+            516.9,
+            516.9,
+            516.91,
+            516.91,
+            520.13
+          ],
+          "upper": [
+            551.18,
+            551.19,
+            551.19,
+            551.2,
+            551.2,
+            551.21,
+            551.22,
+            551.22,
+            551.23,
+            551.23,
+            551.24,
+            554.45
+          ],
+          "color": "#16a34a",
+          "delta_mean": -59.37,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            593.36,
+            593.36,
+            593.37,
+            741.72,
+            741.72,
+            741.73,
+            741.74,
+            741.75,
+            741.76,
+            593.41,
+            593.42,
+            596.99
+          ],
+          "lower": [
+            571.9,
+            571.91,
+            571.91,
+            720.26,
+            720.27,
+            720.28,
+            720.29,
+            720.3,
+            720.3,
+            571.96,
+            571.97,
+            575.53
+          ],
+          "upper": [
+            614.81,
+            614.81,
+            614.82,
+            763.17,
+            763.18,
+            763.19,
+            763.19,
+            763.2,
+            763.21,
+            614.87,
+            614.87,
+            618.44
+          ],
+          "color": "#9333ea",
+          "delta_mean": 74.17,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 593.7,
+          "peak": 597.0,
+          "trough": 593.4,
+          "total_12mo": 7124.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 682.7,
+          "peak": 686.5,
+          "trough": 682.4,
+          "total_12mo": 8193.0,
+          "vs_baseline": 89.1,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 617.5,
+          "peak": 668.6,
+          "trough": 593.4,
+          "total_12mo": 7410.0,
+          "vs_baseline": 23.8,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 534.3,
+          "peak": 537.3,
+          "trough": 534.0,
+          "total_12mo": 6412.0,
+          "vs_baseline": -59.4,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 667.9,
+          "peak": 741.8,
+          "trough": 593.4,
+          "total_12mo": 8014.0,
+          "vs_baseline": 74.2,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Nagarkurnool",
+    "scenarios": {
+      "area": "Nagarkurnool",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            546.8165039104579,
+            546.8587628223446,
+            546.8968677652664,
+            546.9298321139526,
+            546.9591819102793,
+            546.9858576755238,
+            547.0104725926756,
+            547.0334139352017,
+            547.0549352750153,
+            547.0752164176545,
+            547.0943128980123,
+            599.5938681877369
+          ],
+          "lower": [
+            531.1401462785598,
+            531.1824051904465,
+            531.2205101333683,
+            531.2534744820545,
+            531.2828242783812,
+            531.3095000436257,
+            531.3341149607775,
+            531.3570563033036,
+            531.3785776431172,
+            531.3988587857564,
+            531.4179552661142,
+            583.9175105558388
+          ],
+          "upper": [
+            562.492861542356,
+            562.5351204542427,
+            562.5732253971645,
+            562.6061897458507,
+            562.6355395421774,
+            562.6622153074219,
+            562.6868302245737,
+            562.7097715670998,
+            562.7312929069134,
+            562.7515740495526,
+            562.7706705299104,
+            615.270225819635
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            628.84,
+            628.89,
+            628.93,
+            628.97,
+            629.0,
+            629.03,
+            629.06,
+            629.09,
+            629.11,
+            629.14,
+            629.16,
+            689.53
+          ],
+          "lower": [
+            610.81,
+            610.86,
+            610.9,
+            610.94,
+            610.98,
+            611.01,
+            611.03,
+            611.06,
+            611.09,
+            611.11,
+            611.13,
+            671.51
+          ],
+          "upper": [
+            646.87,
+            646.92,
+            646.96,
+            647.0,
+            647.03,
+            647.06,
+            647.09,
+            647.12,
+            647.14,
+            647.16,
+            647.19,
+            707.56
+          ],
+          "color": "#2563eb",
+          "delta_mean": 82.7,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            612.43,
+            546.86,
+            546.9,
+            546.93,
+            546.96,
+            546.99,
+            547.01,
+            547.03,
+            547.05,
+            612.72,
+            612.75,
+            671.55
+          ],
+          "lower": [
+            596.13,
+            530.56,
+            530.59,
+            530.63,
+            530.66,
+            530.68,
+            530.71,
+            530.73,
+            530.75,
+            596.42,
+            596.44,
+            655.24
+          ],
+          "upper": [
+            628.74,
+            563.16,
+            563.2,
+            563.23,
+            563.26,
+            563.29,
+            563.31,
+            563.34,
+            563.36,
+            629.03,
+            629.05,
+            687.85
+          ],
+          "color": "#d97706",
+          "delta_mean": 22.41,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            492.13,
+            492.17,
+            492.21,
+            492.24,
+            492.26,
+            492.29,
+            492.31,
+            492.33,
+            492.35,
+            492.37,
+            492.38,
+            539.63
+          ],
+          "lower": [
+            478.03,
+            478.06,
+            478.1,
+            478.13,
+            478.15,
+            478.18,
+            478.2,
+            478.22,
+            478.24,
+            478.26,
+            478.28,
+            525.53
+          ],
+          "upper": [
+            506.24,
+            506.28,
+            506.32,
+            506.35,
+            506.37,
+            506.4,
+            506.42,
+            506.44,
+            506.46,
+            506.48,
+            506.49,
+            553.74
+          ],
+          "color": "#16a34a",
+          "delta_mean": -55.14,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            546.82,
+            546.86,
+            546.9,
+            683.66,
+            683.7,
+            683.73,
+            683.76,
+            683.79,
+            683.82,
+            547.08,
+            547.09,
+            599.59
+          ],
+          "lower": [
+            529.18,
+            529.22,
+            529.26,
+            666.03,
+            666.06,
+            666.1,
+            666.13,
+            666.16,
+            666.18,
+            529.44,
+            529.46,
+            581.96
+          ],
+          "upper": [
+            564.45,
+            564.49,
+            564.53,
+            701.3,
+            701.33,
+            701.37,
+            701.4,
+            701.43,
+            701.45,
+            564.71,
+            564.73,
+            617.23
+          ],
+          "color": "#9333ea",
+          "delta_mean": 68.37,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 551.4,
+          "peak": 599.6,
+          "trough": 546.8,
+          "total_12mo": 6616.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 634.1,
+          "peak": 689.5,
+          "trough": 628.8,
+          "total_12mo": 7609.0,
+          "vs_baseline": 82.7,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 573.8,
+          "peak": 671.5,
+          "trough": 546.9,
+          "total_12mo": 6885.0,
+          "vs_baseline": 22.4,
+          "vs_baseline_pct": 4.1
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 496.2,
+          "peak": 539.6,
+          "trough": 492.1,
+          "total_12mo": 5955.0,
+          "vs_baseline": -55.1,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 619.7,
+          "peak": 683.8,
+          "trough": 546.8,
+          "total_12mo": 7437.0,
+          "vs_baseline": 68.4,
+          "vs_baseline_pct": 12.4
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Nalgonda",
+    "scenarios": {
+      "area": "Nalgonda",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            6522.714652409432,
+            6522.562150969615,
+            6522.41367380438,
+            6522.275435585977,
+            6522.146743092694,
+            6522.02674702557,
+            6521.914690294053,
+            6521.80979205511,
+            6521.711474634398,
+            6521.618719526161,
+            6521.51871800186,
+            6542.795010135621
+          ],
+          "lower": [
+            6320.147541701527,
+            6319.99504026171,
+            6319.846563096475,
+            6319.708324878072,
+            6319.579632384789,
+            6319.459636317665,
+            6319.347579586148,
+            6319.242681347205,
+            6319.144363926493,
+            6319.051608818256,
+            6318.951607293955,
+            6340.227899427716
+          ],
+          "upper": [
+            6725.2817631173375,
+            6725.12926167752,
+            6724.980784512285,
+            6724.842546293882,
+            6724.713853800599,
+            6724.5938577334755,
+            6724.481801001958,
+            6724.376902763015,
+            6724.278585342303,
+            6724.185830234066,
+            6724.085828709765,
+            6745.362120843526
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            7501.12,
+            7500.95,
+            7500.78,
+            7500.62,
+            7500.47,
+            7500.33,
+            7500.2,
+            7500.08,
+            7499.97,
+            7499.86,
+            7499.75,
+            7524.21
+          ],
+          "lower": [
+            7268.17,
+            7267.99,
+            7267.82,
+            7267.66,
+            7267.52,
+            7267.38,
+            7267.25,
+            7267.13,
+            7267.02,
+            7266.91,
+            7266.79,
+            7291.26
+          ],
+          "upper": [
+            7734.07,
+            7733.9,
+            7733.73,
+            7733.57,
+            7733.42,
+            7733.28,
+            7733.15,
+            7733.03,
+            7732.92,
+            7732.81,
+            7732.7,
+            7757.17
+          ],
+          "color": "#2563eb",
+          "delta_mean": 978.57,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            7305.44,
+            6522.56,
+            6522.41,
+            6522.28,
+            6522.15,
+            6522.03,
+            6521.91,
+            6521.81,
+            6521.71,
+            7304.21,
+            7304.1,
+            7327.93
+          ],
+          "lower": [
+            7094.77,
+            6311.89,
+            6311.74,
+            6311.61,
+            6311.48,
+            6311.36,
+            6311.24,
+            6311.14,
+            6311.04,
+            7093.54,
+            7093.43,
+            7117.26
+          ],
+          "upper": [
+            7516.11,
+            6733.23,
+            6733.08,
+            6732.95,
+            6732.82,
+            6732.7,
+            6732.58,
+            6732.48,
+            6732.38,
+            7514.88,
+            7514.77,
+            7538.6
+          ],
+          "color": "#d97706",
+          "delta_mean": 261.09,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            5870.44,
+            5870.31,
+            5870.17,
+            5870.05,
+            5869.93,
+            5869.82,
+            5869.72,
+            5869.63,
+            5869.54,
+            5869.46,
+            5869.37,
+            5888.52
+          ],
+          "lower": [
+            5688.13,
+            5688.0,
+            5687.86,
+            5687.74,
+            5687.62,
+            5687.51,
+            5687.41,
+            5687.32,
+            5687.23,
+            5687.15,
+            5687.06,
+            5706.21
+          ],
+          "upper": [
+            6052.75,
+            6052.62,
+            6052.48,
+            6052.36,
+            6052.24,
+            6052.13,
+            6052.03,
+            6051.94,
+            6051.85,
+            6051.77,
+            6051.68,
+            6070.83
+          ],
+          "color": "#16a34a",
+          "delta_mean": -652.38,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            6522.71,
+            6522.56,
+            6522.41,
+            8152.84,
+            8152.68,
+            8152.53,
+            8152.39,
+            8152.26,
+            8152.14,
+            6521.62,
+            6521.52,
+            6542.8
+          ],
+          "lower": [
+            6294.83,
+            6294.67,
+            6294.53,
+            7924.96,
+            7924.8,
+            7924.65,
+            7924.51,
+            7924.37,
+            7924.25,
+            6293.73,
+            6293.63,
+            6314.91
+          ],
+          "upper": [
+            6750.6,
+            6750.45,
+            6750.3,
+            8380.73,
+            8380.57,
+            8380.42,
+            8380.28,
+            8380.15,
+            8380.03,
+            6749.51,
+            6749.41,
+            6770.68
+          ],
+          "color": "#9333ea",
+          "delta_mean": 815.25,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 6523.8,
+          "peak": 6542.8,
+          "trough": 6521.5,
+          "total_12mo": 78286.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 7502.4,
+          "peak": 7524.2,
+          "trough": 7499.8,
+          "total_12mo": 90028.0,
+          "vs_baseline": 978.6,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 6784.9,
+          "peak": 7327.9,
+          "trough": 6521.7,
+          "total_12mo": 81419.0,
+          "vs_baseline": 261.1,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 5871.4,
+          "peak": 5888.5,
+          "trough": 5869.4,
+          "total_12mo": 70457.0,
+          "vs_baseline": -652.4,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 7339.0,
+          "peak": 8152.8,
+          "trough": 6521.5,
+          "total_12mo": 88068.0,
+          "vs_baseline": 815.2,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Rajendra Nagar",
+    "scenarios": {
+      "area": "Rajendra Nagar",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            1329.9553069652775,
+            1329.9560544135675,
+            1329.9486036551064,
+            1329.9352939511855,
+            1329.9185867682693,
+            1329.8999781982448,
+            1329.8803861515007,
+            1329.8604185955076,
+            1329.840456999885,
+            1329.8207457451242,
+            1329.8014013881887,
+            2226.469430919566
+          ],
+          "lower": [
+            1259.5625636033112,
+            1259.5633110516012,
+            1259.55586029314,
+            1259.5425505892192,
+            1259.525843406303,
+            1259.5072348362785,
+            1259.4876427895344,
+            1259.4676752335413,
+            1259.4477136379187,
+            1259.428002383158,
+            1259.4086580262224,
+            2156.0766875576
+          ],
+          "upper": [
+            1400.3480503272438,
+            1400.3487977755337,
+            1400.3413470170726,
+            1400.3280373131518,
+            1400.3113301302355,
+            1400.292721560211,
+            1400.273129513467,
+            1400.2531619574738,
+            1400.2332003618512,
+            1400.2134891070905,
+            1400.194144750155,
+            2296.862174281532
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            1529.45,
+            1529.45,
+            1529.44,
+            1529.43,
+            1529.41,
+            1529.38,
+            1529.36,
+            1529.34,
+            1529.32,
+            1529.29,
+            1529.27,
+            2560.44
+          ],
+          "lower": [
+            1448.5,
+            1448.5,
+            1448.49,
+            1448.47,
+            1448.45,
+            1448.43,
+            1448.41,
+            1448.39,
+            1448.36,
+            1448.34,
+            1448.32,
+            2479.49
+          ],
+          "upper": [
+            1610.4,
+            1610.4,
+            1610.39,
+            1610.38,
+            1610.36,
+            1610.34,
+            1610.31,
+            1610.29,
+            1610.27,
+            1610.25,
+            1610.22,
+            2641.39
+          ],
+          "color": "#2563eb",
+          "delta_mean": 210.69,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            1489.55,
+            1329.96,
+            1329.95,
+            1329.94,
+            1329.92,
+            1329.9,
+            1329.88,
+            1329.86,
+            1329.84,
+            1489.4,
+            1489.38,
+            2493.65
+          ],
+          "lower": [
+            1416.34,
+            1256.75,
+            1256.74,
+            1256.73,
+            1256.71,
+            1256.69,
+            1256.67,
+            1256.65,
+            1256.63,
+            1416.19,
+            1416.17,
+            2420.44
+          ],
+          "upper": [
+            1562.76,
+            1403.16,
+            1403.16,
+            1403.14,
+            1403.13,
+            1403.11,
+            1403.09,
+            1403.07,
+            1403.05,
+            1562.61,
+            1562.59,
+            2566.85
+          ],
+          "color": "#d97706",
+          "delta_mean": 62.16,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            1196.96,
+            1196.96,
+            1196.95,
+            1196.94,
+            1196.93,
+            1196.91,
+            1196.89,
+            1196.87,
+            1196.86,
+            1196.84,
+            1196.82,
+            2003.82
+          ],
+          "lower": [
+            1133.61,
+            1133.61,
+            1133.6,
+            1133.59,
+            1133.57,
+            1133.56,
+            1133.54,
+            1133.52,
+            1133.5,
+            1133.49,
+            1133.47,
+            1940.47
+          ],
+          "upper": [
+            1260.31,
+            1260.31,
+            1260.31,
+            1260.3,
+            1260.28,
+            1260.26,
+            1260.25,
+            1260.23,
+            1260.21,
+            1260.19,
+            1260.17,
+            2067.18
+          ],
+          "color": "#16a34a",
+          "delta_mean": -140.46,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            1329.96,
+            1329.96,
+            1329.95,
+            1662.42,
+            1662.4,
+            1662.37,
+            1662.35,
+            1662.33,
+            1662.3,
+            1329.82,
+            1329.8,
+            2226.47
+          ],
+          "lower": [
+            1250.76,
+            1250.76,
+            1250.76,
+            1583.23,
+            1583.21,
+            1583.18,
+            1583.16,
+            1583.13,
+            1583.11,
+            1250.63,
+            1250.61,
+            2147.28
+          ],
+          "upper": [
+            1409.15,
+            1409.15,
+            1409.14,
+            1741.61,
+            1741.59,
+            1741.57,
+            1741.54,
+            1741.52,
+            1741.49,
+            1409.01,
+            1408.99,
+            2305.66
+          ],
+          "color": "#9333ea",
+          "delta_mean": 166.24,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 1404.6,
+          "peak": 2226.5,
+          "trough": 1329.8,
+          "total_12mo": 16855.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 1615.3,
+          "peak": 2560.4,
+          "trough": 1529.3,
+          "total_12mo": 19384.0,
+          "vs_baseline": 210.7,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 1466.8,
+          "peak": 2493.7,
+          "trough": 1329.8,
+          "total_12mo": 17601.0,
+          "vs_baseline": 62.2,
+          "vs_baseline_pct": 4.4
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 1264.1,
+          "peak": 2003.8,
+          "trough": 1196.8,
+          "total_12mo": 15170.0,
+          "vs_baseline": -140.5,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 1570.8,
+          "peak": 2226.5,
+          "trough": 1329.8,
+          "total_12mo": 18850.0,
+          "vs_baseline": 166.2,
+          "vs_baseline_pct": 11.8
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Sangareddy",
+    "scenarios": {
+      "area": "Sangareddy",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            436.3088751722695,
+            439.8937651901236,
+            443.48301813593343,
+            447.0753776455866,
+            450.6706064031144,
+            454.26867878373093,
+            457.86949682569355,
+            461.47308515173444,
+            465.07941275573944,
+            468.68851552471637,
+            472.30039028112844,
+            475.9150676120926
+          ],
+          "lower": [
+            413.970011782149,
+            417.5549018000031,
+            421.14415474581295,
+            424.73651425546615,
+            428.3317430129939,
+            431.92981539361045,
+            435.53063343557307,
+            439.13422176161396,
+            442.74054936561896,
+            446.3496521345959,
+            449.96152689100796,
+            453.57620422197215
+          ],
+          "upper": [
+            458.64773856239,
+            462.23262858024407,
+            465.8218815260539,
+            469.4142410357071,
+            473.00946979323487,
+            476.6075421738514,
+            480.208360215814,
+            483.8119485418549,
+            487.4182761458599,
+            491.02737891483685,
+            494.6392536712489,
+            498.2539310022131
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            501.76,
+            505.88,
+            510.01,
+            514.14,
+            518.27,
+            522.41,
+            526.55,
+            530.69,
+            534.84,
+            538.99,
+            543.15,
+            547.3
+          ],
+          "lower": [
+            476.07,
+            480.19,
+            484.32,
+            488.45,
+            492.58,
+            496.72,
+            500.86,
+            505.0,
+            509.15,
+            513.3,
+            517.46,
+            521.61
+          ],
+          "upper": [
+            527.44,
+            531.57,
+            535.7,
+            539.83,
+            543.96,
+            548.1,
+            552.24,
+            556.38,
+            560.53,
+            564.68,
+            568.84,
+            572.99
+          ],
+          "color": "#2563eb",
+          "delta_mean": 68.41,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            488.67,
+            439.89,
+            443.48,
+            447.08,
+            450.67,
+            454.27,
+            457.87,
+            461.47,
+            465.08,
+            524.93,
+            528.98,
+            533.02
+          ],
+          "lower": [
+            465.43,
+            416.66,
+            420.25,
+            423.84,
+            427.44,
+            431.04,
+            434.64,
+            438.24,
+            441.85,
+            501.7,
+            505.74,
+            509.79
+          ],
+          "upper": [
+            511.9,
+            463.13,
+            466.72,
+            470.31,
+            473.9,
+            477.5,
+            481.1,
+            484.71,
+            488.31,
+            548.16,
+            552.21,
+            556.26
+          ],
+          "color": "#d97706",
+          "delta_mean": 18.53,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            392.68,
+            395.9,
+            399.13,
+            402.37,
+            405.6,
+            408.84,
+            412.08,
+            415.33,
+            418.57,
+            421.82,
+            425.07,
+            428.32
+          ],
+          "lower": [
+            372.57,
+            375.8,
+            379.03,
+            382.26,
+            385.5,
+            388.74,
+            391.98,
+            395.22,
+            398.47,
+            401.71,
+            404.97,
+            408.22
+          ],
+          "upper": [
+            412.78,
+            416.01,
+            419.24,
+            422.47,
+            425.71,
+            428.95,
+            432.19,
+            435.43,
+            438.68,
+            441.92,
+            445.18,
+            448.43
+          ],
+          "color": "#16a34a",
+          "delta_mean": -45.61,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            436.31,
+            439.89,
+            443.48,
+            558.84,
+            563.34,
+            567.84,
+            572.34,
+            576.84,
+            581.35,
+            468.69,
+            472.3,
+            475.92
+          ],
+          "lower": [
+            411.18,
+            414.76,
+            418.35,
+            533.71,
+            538.21,
+            542.7,
+            547.21,
+            551.71,
+            556.22,
+            443.56,
+            447.17,
+            450.78
+          ],
+          "upper": [
+            461.44,
+            465.02,
+            468.61,
+            583.98,
+            588.47,
+            592.97,
+            597.47,
+            601.97,
+            606.48,
+            493.82,
+            497.43,
+            501.05
+          ],
+          "color": "#9333ea",
+          "delta_mean": 57.01,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 456.1,
+          "peak": 475.9,
+          "trough": 436.3,
+          "total_12mo": 5473.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 524.5,
+          "peak": 547.3,
+          "trough": 501.8,
+          "total_12mo": 6294.0,
+          "vs_baseline": 68.4,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 474.6,
+          "peak": 533.0,
+          "trough": 439.9,
+          "total_12mo": 5695.0,
+          "vs_baseline": 18.5,
+          "vs_baseline_pct": 4.1
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 410.5,
+          "peak": 428.3,
+          "trough": 392.7,
+          "total_12mo": 4926.0,
+          "vs_baseline": -45.6,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 513.1,
+          "peak": 581.4,
+          "trough": 436.3,
+          "total_12mo": 6157.0,
+          "vs_baseline": 57.0,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Saroornagar",
+    "scenarios": {
+      "area": "Saroornagar",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            996.392842740772,
+            996.1210035211764,
+            995.8200042383274,
+            995.5201537561039,
+            995.2257503911736,
+            994.93912540468,
+            994.6616903170343,
+            994.3942222152714,
+            994.1370777335078,
+            993.8904146401657,
+            993.6542899199508,
+            1853.547647777675
+          ],
+          "lower": [
+            987.6688519604331,
+            987.3970127408375,
+            987.0960134579885,
+            986.796162975765,
+            986.5017596108347,
+            986.2151346243411,
+            985.9376995366954,
+            985.6702314349325,
+            985.4130869531689,
+            985.1664238598268,
+            984.9302991396119,
+            1844.823656997336
+          ],
+          "upper": [
+            1005.116833521111,
+            1004.8449943015153,
+            1004.5439950186664,
+            1004.2441445364428,
+            1003.9497411715125,
+            1003.6631161850189,
+            1003.3856810973732,
+            1003.1182129956103,
+            1002.8610685138467,
+            1002.6144054205046,
+            1002.3782807002897,
+            1862.2716385580138
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            1145.85,
+            1145.54,
+            1145.19,
+            1144.85,
+            1144.51,
+            1144.18,
+            1143.86,
+            1143.55,
+            1143.26,
+            1142.97,
+            1142.7,
+            2131.58
+          ],
+          "lower": [
+            1135.82,
+            1135.51,
+            1135.16,
+            1134.82,
+            1134.48,
+            1134.15,
+            1133.83,
+            1133.52,
+            1133.23,
+            1132.94,
+            1132.67,
+            2121.55
+          ],
+          "upper": [
+            1155.88,
+            1155.57,
+            1155.23,
+            1154.88,
+            1154.54,
+            1154.21,
+            1153.89,
+            1153.59,
+            1153.29,
+            1153.01,
+            1152.74,
+            2141.61
+          ],
+          "color": "#2563eb",
+          "delta_mean": 159.98,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            1115.96,
+            996.12,
+            995.82,
+            995.52,
+            995.23,
+            994.94,
+            994.66,
+            994.39,
+            994.14,
+            1113.16,
+            1112.89,
+            2075.97
+          ],
+          "lower": [
+            1106.89,
+            987.05,
+            986.75,
+            986.45,
+            986.15,
+            985.87,
+            985.59,
+            985.32,
+            985.06,
+            1104.08,
+            1103.82,
+            2066.9
+          ],
+          "upper": [
+            1125.03,
+            1005.19,
+            1004.89,
+            1004.59,
+            1004.3,
+            1004.01,
+            1003.73,
+            1003.47,
+            1003.21,
+            1122.23,
+            1121.97,
+            2085.05
+          ],
+          "color": "#d97706",
+          "delta_mean": 48.37,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            896.75,
+            896.51,
+            896.24,
+            895.97,
+            895.7,
+            895.45,
+            895.2,
+            894.95,
+            894.72,
+            894.5,
+            894.29,
+            1668.19
+          ],
+          "lower": [
+            888.9,
+            888.66,
+            888.39,
+            888.12,
+            887.85,
+            887.59,
+            887.34,
+            887.1,
+            886.87,
+            886.65,
+            886.44,
+            1660.34
+          ],
+          "upper": [
+            904.61,
+            904.36,
+            904.09,
+            903.82,
+            903.55,
+            903.3,
+            903.05,
+            902.81,
+            902.57,
+            902.35,
+            902.14,
+            1676.04
+          ],
+          "color": "#16a34a",
+          "delta_mean": -106.65,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            996.39,
+            996.12,
+            995.82,
+            1244.4,
+            1244.03,
+            1243.67,
+            1243.33,
+            1242.99,
+            1242.67,
+            993.89,
+            993.65,
+            1853.55
+          ],
+          "lower": [
+            986.58,
+            986.31,
+            986.01,
+            1234.59,
+            1234.22,
+            1233.86,
+            1233.51,
+            1233.18,
+            1232.86,
+            984.08,
+            983.84,
+            1843.73
+          ],
+          "upper": [
+            1006.21,
+            1005.94,
+            1005.63,
+            1254.21,
+            1253.85,
+            1253.49,
+            1253.14,
+            1252.81,
+            1252.49,
+            1003.7,
+            1003.47,
+            1863.36
+          ],
+          "color": "#9333ea",
+          "delta_mean": 124.35,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 1066.5,
+          "peak": 1853.5,
+          "trough": 993.7,
+          "total_12mo": 12798.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 1226.5,
+          "peak": 2131.6,
+          "trough": 1142.7,
+          "total_12mo": 14718.0,
+          "vs_baseline": 160.0,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 1114.9,
+          "peak": 2076.0,
+          "trough": 994.1,
+          "total_12mo": 13379.0,
+          "vs_baseline": 48.4,
+          "vs_baseline_pct": 4.5
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 959.9,
+          "peak": 1668.2,
+          "trough": 894.3,
+          "total_12mo": 11518.0,
+          "vs_baseline": -106.7,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 1190.9,
+          "peak": 1853.5,
+          "trough": 993.6,
+          "total_12mo": 14291.0,
+          "vs_baseline": 124.4,
+          "vs_baseline_pct": 11.7
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Secunderabad",
+    "scenarios": {
+      "area": "Secunderabad",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            153.75010781339952,
+            153.75011020468665,
+            153.7501113301667,
+            153.75011176833067,
+            153.7501118026965,
+            153.75011168814382,
+            153.75011149054043,
+            153.75011128434562,
+            153.75011111538043,
+            153.75011096932576,
+            153.7501108576369,
+            153.7501107745862
+          ],
+          "lower": [
+            140.7012680818775,
+            140.7012704731646,
+            140.70127159864467,
+            140.70127203680863,
+            140.70127207117446,
+            140.70127195662178,
+            140.7012717590184,
+            140.70127155282358,
+            140.7012713838584,
+            140.70127123780372,
+            140.70127112611488,
+            140.70127104306417
+          ],
+          "upper": [
+            166.79894754492156,
+            166.7989499362087,
+            166.79895106168874,
+            166.7989514998527,
+            166.79895153421853,
+            166.79895141966585,
+            166.79895122206247,
+            166.79895101586766,
+            166.79895084690247,
+            166.7989507008478,
+            166.79895058915895,
+            166.79895050610824
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            176.81,
+            176.81,
+            176.81,
+            176.81,
+            176.81,
+            176.81,
+            176.81,
+            176.81,
+            176.81,
+            176.81,
+            176.81,
+            176.81
+          ],
+          "lower": [
+            161.81,
+            161.81,
+            161.81,
+            161.81,
+            161.81,
+            161.81,
+            161.81,
+            161.81,
+            161.81,
+            161.81,
+            161.81,
+            161.81
+          ],
+          "upper": [
+            191.82,
+            191.82,
+            191.82,
+            191.82,
+            191.82,
+            191.82,
+            191.82,
+            191.82,
+            191.82,
+            191.82,
+            191.82,
+            191.82
+          ],
+          "color": "#2563eb",
+          "delta_mean": 23.06,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            172.2,
+            153.75,
+            153.75,
+            153.75,
+            153.75,
+            153.75,
+            153.75,
+            153.75,
+            153.75,
+            172.2,
+            172.2,
+            172.2
+          ],
+          "lower": [
+            158.63,
+            140.18,
+            140.18,
+            140.18,
+            140.18,
+            140.18,
+            140.18,
+            140.18,
+            140.18,
+            158.63,
+            158.63,
+            158.63
+          ],
+          "upper": [
+            185.77,
+            167.32,
+            167.32,
+            167.32,
+            167.32,
+            167.32,
+            167.32,
+            167.32,
+            167.32,
+            185.77,
+            185.77,
+            185.77
+          ],
+          "color": "#d97706",
+          "delta_mean": 6.15,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            138.38,
+            138.38,
+            138.38,
+            138.38,
+            138.38,
+            138.38,
+            138.38,
+            138.38,
+            138.38,
+            138.38,
+            138.38,
+            138.38
+          ],
+          "lower": [
+            126.63,
+            126.63,
+            126.63,
+            126.63,
+            126.63,
+            126.63,
+            126.63,
+            126.63,
+            126.63,
+            126.63,
+            126.63,
+            126.63
+          ],
+          "upper": [
+            150.12,
+            150.12,
+            150.12,
+            150.12,
+            150.12,
+            150.12,
+            150.12,
+            150.12,
+            150.12,
+            150.12,
+            150.12,
+            150.12
+          ],
+          "color": "#16a34a",
+          "delta_mean": -15.38,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            153.75,
+            153.75,
+            153.75,
+            192.19,
+            192.19,
+            192.19,
+            192.19,
+            192.19,
+            192.19,
+            153.75,
+            153.75,
+            153.75
+          ],
+          "lower": [
+            139.07,
+            139.07,
+            139.07,
+            177.51,
+            177.51,
+            177.51,
+            177.51,
+            177.51,
+            177.51,
+            139.07,
+            139.07,
+            139.07
+          ],
+          "upper": [
+            168.43,
+            168.43,
+            168.43,
+            206.87,
+            206.87,
+            206.87,
+            206.87,
+            206.87,
+            206.87,
+            168.43,
+            168.43,
+            168.43
+          ],
+          "color": "#9333ea",
+          "delta_mean": 19.22,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 153.8,
+          "peak": 153.8,
+          "trough": 153.8,
+          "total_12mo": 1845.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 176.8,
+          "peak": 176.8,
+          "trough": 176.8,
+          "total_12mo": 2122.0,
+          "vs_baseline": 23.1,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 159.9,
+          "peak": 172.2,
+          "trough": 153.8,
+          "total_12mo": 1919.0,
+          "vs_baseline": 6.1,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 138.4,
+          "peak": 138.4,
+          "trough": 138.4,
+          "total_12mo": 1661.0,
+          "vs_baseline": -15.4,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 173.0,
+          "peak": 192.2,
+          "trough": 153.8,
+          "total_12mo": 2076.0,
+          "vs_baseline": 19.2,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Siddipet",
+    "scenarios": {
+      "area": "Siddipet",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            838.7842583997707,
+            838.689969912105,
+            838.6168810309656,
+            838.5580812412501,
+            838.5092022777255,
+            838.4675874584198,
+            838.4314913352747,
+            838.3997139127841,
+            838.371427373184,
+            838.3461146610026,
+            838.3219475461818,
+            866.0053343853422
+          ],
+          "lower": [
+            816.6348229592955,
+            816.5405344716298,
+            816.4674455904905,
+            816.4086458007749,
+            816.3597668372504,
+            816.3181520179446,
+            816.2820558947996,
+            816.250278472309,
+            816.2219919327089,
+            816.1966792205275,
+            816.1725121057067,
+            843.855898944867
+          ],
+          "upper": [
+            860.9336938402458,
+            860.8394053525801,
+            860.7663164714407,
+            860.7075166817252,
+            860.6586377182007,
+            860.6170228988949,
+            860.5809267757498,
+            860.5491493532593,
+            860.5208628136592,
+            860.4955501014778,
+            860.471382986657,
+            888.1547698258173
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            964.6,
+            964.49,
+            964.41,
+            964.34,
+            964.29,
+            964.24,
+            964.2,
+            964.16,
+            964.13,
+            964.1,
+            964.07,
+            995.91
+          ],
+          "lower": [
+            939.13,
+            939.02,
+            938.94,
+            938.87,
+            938.81,
+            938.77,
+            938.72,
+            938.69,
+            938.66,
+            938.63,
+            938.6,
+            970.43
+          ],
+          "upper": [
+            990.07,
+            989.97,
+            989.88,
+            989.81,
+            989.76,
+            989.71,
+            989.67,
+            989.63,
+            989.6,
+            989.57,
+            989.54,
+            1021.38
+          ],
+          "color": "#2563eb",
+          "delta_mean": 126.12,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            939.44,
+            838.69,
+            838.62,
+            838.56,
+            838.51,
+            838.47,
+            838.43,
+            838.4,
+            838.37,
+            938.95,
+            938.92,
+            969.93
+          ],
+          "lower": [
+            916.4,
+            815.65,
+            815.58,
+            815.52,
+            815.47,
+            815.43,
+            815.4,
+            815.36,
+            815.34,
+            915.91,
+            915.89,
+            946.89
+          ],
+          "upper": [
+            962.47,
+            861.73,
+            861.65,
+            861.59,
+            861.54,
+            861.5,
+            861.47,
+            861.44,
+            861.41,
+            961.98,
+            961.96,
+            992.96
+          ],
+          "color": "#d97706",
+          "delta_mean": 33.81,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            754.91,
+            754.82,
+            754.76,
+            754.7,
+            754.66,
+            754.62,
+            754.59,
+            754.56,
+            754.53,
+            754.51,
+            754.49,
+            779.4
+          ],
+          "lower": [
+            734.97,
+            734.89,
+            734.82,
+            734.77,
+            734.72,
+            734.69,
+            734.65,
+            734.63,
+            734.6,
+            734.58,
+            734.56,
+            759.47
+          ],
+          "upper": [
+            774.84,
+            774.76,
+            774.69,
+            774.64,
+            774.59,
+            774.56,
+            774.52,
+            774.49,
+            774.47,
+            774.45,
+            774.42,
+            799.34
+          ],
+          "color": "#16a34a",
+          "delta_mean": -84.08,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            838.78,
+            838.69,
+            838.62,
+            1048.2,
+            1048.14,
+            1048.08,
+            1048.04,
+            1048.0,
+            1047.96,
+            838.35,
+            838.32,
+            866.01
+          ],
+          "lower": [
+            813.87,
+            813.77,
+            813.7,
+            1023.28,
+            1023.22,
+            1023.17,
+            1023.12,
+            1023.08,
+            1023.05,
+            813.43,
+            813.4,
+            841.09
+          ],
+          "upper": [
+            863.7,
+            863.61,
+            863.53,
+            1073.12,
+            1073.05,
+            1073.0,
+            1072.96,
+            1072.92,
+            1072.88,
+            863.26,
+            863.24,
+            890.92
+          ],
+          "color": "#9333ea",
+          "delta_mean": 104.81,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 840.8,
+          "peak": 866.0,
+          "trough": 838.3,
+          "total_12mo": 10090.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 966.9,
+          "peak": 995.9,
+          "trough": 964.1,
+          "total_12mo": 11603.0,
+          "vs_baseline": 126.1,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 874.6,
+          "peak": 969.9,
+          "trough": 838.4,
+          "total_12mo": 10495.0,
+          "vs_baseline": 33.8,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 756.7,
+          "peak": 779.4,
+          "trough": 754.5,
+          "total_12mo": 9081.0,
+          "vs_baseline": -84.1,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 945.6,
+          "peak": 1048.2,
+          "trough": 838.3,
+          "total_12mo": 11347.0,
+          "vs_baseline": 104.8,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Suryapet",
+    "scenarios": {
+      "area": "Suryapet",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            745.5939236413001,
+            745.5740208187443,
+            745.5560113856288,
+            745.5387795019655,
+            745.5223632836645,
+            745.5067398616037,
+            745.4918901781813,
+            745.4778294794787,
+            745.4645082157309,
+            745.4518997069564,
+            745.4400039563558,
+            777.6388273462021
+          ],
+          "lower": [
+            719.6384482274102,
+            719.6185454048544,
+            719.600535971739,
+            719.5833040880756,
+            719.5668878697746,
+            719.5512644477138,
+            719.5364147642914,
+            719.5223540655888,
+            719.509032801841,
+            719.4964242930665,
+            719.4845285424659,
+            751.6833519323122
+          ],
+          "upper": [
+            771.54939905519,
+            771.5294962326342,
+            771.5114867995187,
+            771.4942549158553,
+            771.4778386975544,
+            771.4622152754936,
+            771.4473655920712,
+            771.4333048933686,
+            771.4199836296208,
+            771.4073751208463,
+            771.3954793702457,
+            803.594302760092
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            857.43,
+            857.41,
+            857.39,
+            857.37,
+            857.35,
+            857.33,
+            857.32,
+            857.3,
+            857.28,
+            857.27,
+            857.26,
+            894.28
+          ],
+          "lower": [
+            827.58,
+            827.56,
+            827.54,
+            827.52,
+            827.5,
+            827.48,
+            827.47,
+            827.45,
+            827.44,
+            827.42,
+            827.41,
+            864.44
+          ],
+          "upper": [
+            887.28,
+            887.26,
+            887.24,
+            887.22,
+            887.2,
+            887.18,
+            887.16,
+            887.15,
+            887.13,
+            887.12,
+            887.1,
+            924.13
+          ],
+          "color": "#2563eb",
+          "delta_mean": 112.23,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            835.07,
+            745.57,
+            745.56,
+            745.54,
+            745.52,
+            745.51,
+            745.49,
+            745.48,
+            745.46,
+            834.91,
+            834.89,
+            870.96
+          ],
+          "lower": [
+            808.07,
+            718.58,
+            718.56,
+            718.55,
+            718.53,
+            718.51,
+            718.5,
+            718.48,
+            718.47,
+            807.91,
+            807.9,
+            843.96
+          ],
+          "upper": [
+            862.06,
+            772.57,
+            772.55,
+            772.53,
+            772.52,
+            772.5,
+            772.49,
+            772.47,
+            772.46,
+            861.9,
+            861.89,
+            897.95
+          ],
+          "color": "#d97706",
+          "delta_mean": 30.14,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            671.03,
+            671.02,
+            671.0,
+            670.98,
+            670.97,
+            670.96,
+            670.94,
+            670.93,
+            670.92,
+            670.91,
+            670.9,
+            699.87
+          ],
+          "lower": [
+            647.67,
+            647.66,
+            647.64,
+            647.62,
+            647.61,
+            647.6,
+            647.58,
+            647.57,
+            647.56,
+            647.55,
+            647.54,
+            676.52
+          ],
+          "upper": [
+            694.39,
+            694.38,
+            694.36,
+            694.34,
+            694.33,
+            694.32,
+            694.3,
+            694.29,
+            694.28,
+            694.27,
+            694.26,
+            723.23
+          ],
+          "color": "#16a34a",
+          "delta_mean": -74.82,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            745.59,
+            745.57,
+            745.56,
+            931.92,
+            931.9,
+            931.88,
+            931.86,
+            931.85,
+            931.83,
+            745.45,
+            745.44,
+            777.64
+          ],
+          "lower": [
+            716.39,
+            716.37,
+            716.36,
+            902.72,
+            902.7,
+            902.68,
+            902.66,
+            902.65,
+            902.63,
+            716.25,
+            716.24,
+            748.44
+          ],
+          "upper": [
+            774.79,
+            774.77,
+            774.76,
+            961.12,
+            961.1,
+            961.08,
+            961.06,
+            961.05,
+            961.03,
+            774.65,
+            774.64,
+            806.84
+          ],
+          "color": "#9333ea",
+          "delta_mean": 93.19,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 748.2,
+          "peak": 777.6,
+          "trough": 745.4,
+          "total_12mo": 8978.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 860.4,
+          "peak": 894.3,
+          "trough": 857.3,
+          "total_12mo": 10325.0,
+          "vs_baseline": 112.2,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 778.3,
+          "peak": 871.0,
+          "trough": 745.5,
+          "total_12mo": 9340.0,
+          "vs_baseline": 30.1,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 673.4,
+          "peak": 699.9,
+          "trough": 670.9,
+          "total_12mo": 8080.0,
+          "vs_baseline": -74.8,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 841.4,
+          "peak": 931.9,
+          "trough": 745.4,
+          "total_12mo": 10096.0,
+          "vs_baseline": 93.2,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Vikarabad",
+    "scenarios": {
+      "area": "Vikarabad",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            76.96526159961837,
+            76.99955135144593,
+            77.03384887133753,
+            77.06814233237591,
+            77.10242084241423,
+            77.13668442475377,
+            77.17092806334759,
+            77.20514926177727,
+            77.23934888289115,
+            77.27352525109315,
+            77.30767929194585,
+            77.34181260834615
+          ],
+          "lower": [
+            73.83973107019906,
+            73.87402082202662,
+            73.90831834191822,
+            73.9426118029566,
+            73.97689031299493,
+            74.01115389533446,
+            74.04539753392828,
+            74.07961873235796,
+            74.11381835347184,
+            74.14799472167384,
+            74.18214876252654,
+            74.21628207892684
+          ],
+          "upper": [
+            80.09079212903768,
+            80.12508188086524,
+            80.15937940075683,
+            80.19367286179522,
+            80.22795137183354,
+            80.26221495417307,
+            80.2964585927669,
+            80.33067979119657,
+            80.36487941231046,
+            80.39905578051246,
+            80.43320982136515,
+            80.46734313776545
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            88.51,
+            88.55,
+            88.59,
+            88.63,
+            88.67,
+            88.71,
+            88.75,
+            88.79,
+            88.83,
+            88.86,
+            88.9,
+            88.94
+          ],
+          "lower": [
+            84.92,
+            84.96,
+            84.99,
+            85.03,
+            85.07,
+            85.11,
+            85.15,
+            85.19,
+            85.23,
+            85.27,
+            85.31,
+            85.35
+          ],
+          "upper": [
+            92.1,
+            92.14,
+            92.18,
+            92.22,
+            92.26,
+            92.3,
+            92.34,
+            92.38,
+            92.42,
+            92.46,
+            92.5,
+            92.54
+          ],
+          "color": "#2563eb",
+          "delta_mean": 11.57,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            86.2,
+            77.0,
+            77.03,
+            77.07,
+            77.1,
+            77.14,
+            77.17,
+            77.21,
+            77.24,
+            86.55,
+            86.58,
+            86.62
+          ],
+          "lower": [
+            82.95,
+            73.75,
+            73.78,
+            73.82,
+            73.85,
+            73.89,
+            73.92,
+            73.95,
+            73.99,
+            83.3,
+            83.33,
+            83.37
+          ],
+          "upper": [
+            89.45,
+            80.25,
+            80.28,
+            80.32,
+            80.35,
+            80.39,
+            80.42,
+            80.46,
+            80.49,
+            89.8,
+            89.84,
+            89.87
+          ],
+          "color": "#d97706",
+          "delta_mean": 3.09,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            69.27,
+            69.3,
+            69.33,
+            69.36,
+            69.39,
+            69.42,
+            69.45,
+            69.48,
+            69.52,
+            69.55,
+            69.58,
+            69.61
+          ],
+          "lower": [
+            66.46,
+            66.49,
+            66.52,
+            66.55,
+            66.58,
+            66.61,
+            66.64,
+            66.67,
+            66.7,
+            66.73,
+            66.76,
+            66.79
+          ],
+          "upper": [
+            72.08,
+            72.11,
+            72.14,
+            72.17,
+            72.21,
+            72.24,
+            72.27,
+            72.3,
+            72.33,
+            72.36,
+            72.39,
+            72.42
+          ],
+          "color": "#16a34a",
+          "delta_mean": -7.72,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            76.97,
+            77.0,
+            77.03,
+            96.34,
+            96.38,
+            96.42,
+            96.46,
+            96.51,
+            96.55,
+            77.27,
+            77.31,
+            77.34
+          ],
+          "lower": [
+            73.45,
+            73.48,
+            73.52,
+            92.82,
+            92.86,
+            92.9,
+            92.95,
+            92.99,
+            93.03,
+            73.76,
+            73.79,
+            73.83
+          ],
+          "upper": [
+            80.48,
+            80.52,
+            80.55,
+            99.85,
+            99.89,
+            99.94,
+            99.98,
+            100.02,
+            100.07,
+            80.79,
+            80.82,
+            80.86
+          ],
+          "color": "#9333ea",
+          "delta_mean": 9.64,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 77.2,
+          "peak": 77.3,
+          "trough": 77.0,
+          "total_12mo": 926.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 88.7,
+          "peak": 88.9,
+          "trough": 88.5,
+          "total_12mo": 1065.0,
+          "vs_baseline": 11.6,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 80.2,
+          "peak": 86.6,
+          "trough": 77.0,
+          "total_12mo": 963.0,
+          "vs_baseline": 3.1,
+          "vs_baseline_pct": 4.0
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 69.4,
+          "peak": 69.6,
+          "trough": 69.3,
+          "total_12mo": 833.0,
+          "vs_baseline": -7.7,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 86.8,
+          "peak": 96.5,
+          "trough": 77.0,
+          "total_12mo": 1042.0,
+          "vs_baseline": 9.6,
+          "vs_baseline_pct": 12.5
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Wanaparthy",
+    "scenarios": {
+      "area": "Wanaparthy",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            456.17550973428104,
+            456.2362194156967,
+            456.2981411974206,
+            456.36124806886005,
+            456.4236830518283,
+            456.4843117014692,
+            456.54248576357946,
+            456.5978473478175,
+            456.6502411432804,
+            456.6996266340806,
+            456.7460410249959,
+            492.24492578051417
+          ],
+          "lower": [
+            444.26225461234026,
+            444.32296429375594,
+            444.3848860754798,
+            444.44799294691927,
+            444.5104279298875,
+            444.57105657952843,
+            444.6292306416387,
+            444.6845922258767,
+            444.73698602133965,
+            444.7863715121398,
+            444.83278590305514,
+            480.3316706585734
+          ],
+          "upper": [
+            468.0887648562218,
+            468.1494745376375,
+            468.21139631936137,
+            468.27450319080083,
+            468.33693817376906,
+            468.39756682341,
+            468.45574088552024,
+            468.51110246975827,
+            468.5634962652212,
+            468.61288175602135,
+            468.6592961469367,
+            504.15818090245494
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            524.6,
+            524.67,
+            524.74,
+            524.82,
+            524.89,
+            524.96,
+            525.02,
+            525.09,
+            525.15,
+            525.2,
+            525.26,
+            566.08
+          ],
+          "lower": [
+            510.9,
+            510.97,
+            511.04,
+            511.12,
+            511.19,
+            511.26,
+            511.32,
+            511.39,
+            511.45,
+            511.5,
+            511.56,
+            552.38
+          ],
+          "upper": [
+            538.3,
+            538.37,
+            538.44,
+            538.52,
+            538.59,
+            538.66,
+            538.72,
+            538.79,
+            538.85,
+            538.9,
+            538.96,
+            579.78
+          ],
+          "color": "#2563eb",
+          "delta_mean": 68.92,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            510.92,
+            456.24,
+            456.3,
+            456.36,
+            456.42,
+            456.48,
+            456.54,
+            456.6,
+            456.65,
+            511.5,
+            511.56,
+            551.31
+          ],
+          "lower": [
+            498.53,
+            443.85,
+            443.91,
+            443.97,
+            444.03,
+            444.09,
+            444.15,
+            444.21,
+            444.26,
+            499.11,
+            499.17,
+            538.92
+          ],
+          "upper": [
+            523.31,
+            468.63,
+            468.69,
+            468.75,
+            468.81,
+            468.87,
+            468.93,
+            468.99,
+            469.04,
+            523.89,
+            523.95,
+            563.7
+          ],
+          "color": "#d97706",
+          "delta_mean": 18.62,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            410.56,
+            410.61,
+            410.67,
+            410.73,
+            410.78,
+            410.84,
+            410.89,
+            410.94,
+            410.99,
+            411.03,
+            411.07,
+            443.02
+          ],
+          "lower": [
+            399.84,
+            399.89,
+            399.95,
+            400.0,
+            400.06,
+            400.11,
+            400.17,
+            400.22,
+            400.26,
+            400.31,
+            400.35,
+            432.3
+          ],
+          "upper": [
+            421.28,
+            421.33,
+            421.39,
+            421.45,
+            421.5,
+            421.56,
+            421.61,
+            421.66,
+            421.71,
+            421.75,
+            421.79,
+            453.74
+          ],
+          "color": "#16a34a",
+          "delta_mean": -45.95,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            456.18,
+            456.24,
+            456.3,
+            570.45,
+            570.53,
+            570.61,
+            570.68,
+            570.75,
+            570.81,
+            456.7,
+            456.75,
+            492.24
+          ],
+          "lower": [
+            442.77,
+            442.83,
+            442.9,
+            557.05,
+            557.13,
+            557.2,
+            557.28,
+            557.34,
+            557.41,
+            443.3,
+            443.34,
+            478.84
+          ],
+          "upper": [
+            469.58,
+            469.64,
+            469.7,
+            583.85,
+            583.93,
+            584.01,
+            584.08,
+            584.15,
+            584.22,
+            470.1,
+            470.15,
+            505.65
+          ],
+          "color": "#9333ea",
+          "delta_mean": 57.06,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 459.5,
+          "peak": 492.2,
+          "trough": 456.2,
+          "total_12mo": 5513.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 528.4,
+          "peak": 566.1,
+          "trough": 524.6,
+          "total_12mo": 6340.0,
+          "vs_baseline": 68.9,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 478.1,
+          "peak": 551.3,
+          "trough": 456.2,
+          "total_12mo": 5737.0,
+          "vs_baseline": 18.6,
+          "vs_baseline_pct": 4.1
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 413.5,
+          "peak": 443.0,
+          "trough": 410.6,
+          "total_12mo": 4962.0,
+          "vs_baseline": -45.9,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 516.5,
+          "peak": 570.8,
+          "trough": 456.2,
+          "total_12mo": 6198.0,
+          "vs_baseline": 57.1,
+          "vs_baseline_pct": 12.4
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  },
+  {
+    "area": "Yadadri",
+    "scenarios": {
+      "area": "Yadadri",
+      "horizon": 12,
+      "month_labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "confidence_level": 0.95,
+      "n_scenarios": 5,
+      "results": {
+        "baseline": {
+          "label": "Baseline (no change)",
+          "description": "Current SARIMA + LSTM hybrid forecast",
+          "forecast": [
+            6643.448595250844,
+            6643.287186792537,
+            6643.140703198504,
+            6642.999423520857,
+            6642.864422310755,
+            6642.736362065184,
+            6642.615493907719,
+            6642.501875851941,
+            6642.3953869224915,
+            6642.295789630064,
+            6642.197333606427,
+            9151.074590853672
+          ],
+          "lower": [
+            6393.932655310498,
+            6393.771246852191,
+            6393.624763258158,
+            6393.483483580511,
+            6393.348482370409,
+            6393.2204221248385,
+            6393.099553967373,
+            6392.985935911595,
+            6392.879446982146,
+            6392.7798496897185,
+            6392.681393666081,
+            8901.558650913326
+          ],
+          "upper": [
+            6892.9645351911895,
+            6892.803126732882,
+            6892.656643138849,
+            6892.5153634612025,
+            6892.3803622511,
+            6892.25230200553,
+            6892.131433848064,
+            6892.0178157922865,
+            6891.911326862837,
+            6891.81172957041,
+            6891.713273546772,
+            9400.590530794017
+          ],
+          "color": "#6366f1"
+        },
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion",
+          "forecast": [
+            7639.97,
+            7639.78,
+            7639.61,
+            7639.45,
+            7639.29,
+            7639.15,
+            7639.01,
+            7638.88,
+            7638.75,
+            7638.64,
+            7638.53,
+            10523.74
+          ],
+          "lower": [
+            7353.02,
+            7352.84,
+            7352.67,
+            7352.51,
+            7352.35,
+            7352.2,
+            7352.06,
+            7351.93,
+            7351.81,
+            7351.7,
+            7351.58,
+            10236.79
+          ],
+          "upper": [
+            7926.91,
+            7926.72,
+            7926.56,
+            7926.39,
+            7926.24,
+            7926.09,
+            7925.95,
+            7925.82,
+            7925.7,
+            7925.58,
+            7925.47,
+            10810.68
+          ],
+          "color": "#2563eb",
+          "delta_mean": 1027.77,
+          "delta_pct": 15.0
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months",
+          "forecast": [
+            7440.66,
+            6643.29,
+            6643.14,
+            6643.0,
+            6642.86,
+            6642.74,
+            6642.62,
+            6642.5,
+            6642.4,
+            7439.37,
+            7439.26,
+            10249.2
+          ],
+          "lower": [
+            7181.17,
+            6383.79,
+            6383.64,
+            6383.5,
+            6383.37,
+            6383.24,
+            6383.12,
+            6383.01,
+            6382.9,
+            7179.87,
+            7179.76,
+            9989.71
+          ],
+          "upper": [
+            7700.16,
+            6902.78,
+            6902.64,
+            6902.5,
+            6902.36,
+            6902.23,
+            6902.11,
+            6902.0,
+            6901.89,
+            7698.87,
+            7698.76,
+            10508.7
+          ],
+          "color": "#d97706",
+          "delta_mean": 290.79,
+          "delta_pct": 4.0
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs",
+          "forecast": [
+            5979.1,
+            5978.96,
+            5978.83,
+            5978.7,
+            5978.58,
+            5978.46,
+            5978.35,
+            5978.25,
+            5978.16,
+            5978.07,
+            5977.98,
+            8235.97
+          ],
+          "lower": [
+            5754.54,
+            5754.39,
+            5754.26,
+            5754.14,
+            5754.01,
+            5753.9,
+            5753.79,
+            5753.69,
+            5753.59,
+            5753.5,
+            5753.41,
+            8011.4
+          ],
+          "upper": [
+            6203.67,
+            6203.52,
+            6203.39,
+            6203.26,
+            6203.14,
+            6203.03,
+            6202.92,
+            6202.82,
+            6202.72,
+            6202.63,
+            6202.54,
+            8460.53
+          ],
+          "color": "#16a34a",
+          "delta_mean": -685.18,
+          "delta_pct": -10.0
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep",
+          "forecast": [
+            6643.45,
+            6643.29,
+            6643.14,
+            8303.75,
+            8303.58,
+            8303.42,
+            8303.27,
+            8303.13,
+            8302.99,
+            6642.3,
+            6642.2,
+            9151.07
+          ],
+          "lower": [
+            6362.74,
+            6362.58,
+            6362.44,
+            8023.04,
+            8022.88,
+            8022.72,
+            8022.56,
+            8022.42,
+            8022.29,
+            6361.59,
+            6361.49,
+            8870.37
+          ],
+          "upper": [
+            6924.15,
+            6923.99,
+            6923.85,
+            8584.45,
+            8584.29,
+            8584.13,
+            8583.97,
+            8583.83,
+            8583.7,
+            6923.0,
+            6922.9,
+            9431.78
+          ],
+          "color": "#9333ea",
+          "delta_mean": 830.34,
+          "delta_pct": 12.5
+        }
+      },
+      "comparison_table": [
+        {
+          "scenario": "Baseline (no change)",
+          "mean_forecast": 6851.8,
+          "peak": 9151.1,
+          "trough": 6642.2,
+          "total_12mo": 82222.0,
+          "vs_baseline": 0.0,
+          "vs_baseline_pct": 0.0
+        },
+        {
+          "scenario": "Industrial Growth (+15%)",
+          "mean_forecast": 7879.6,
+          "peak": 10523.7,
+          "trough": 7638.5,
+          "total_12mo": 94555.0,
+          "vs_baseline": 1027.8,
+          "vs_baseline_pct": 15.0
+        },
+        {
+          "scenario": "Festival Demand (Oct\u2013Jan spike)",
+          "mean_forecast": 7142.6,
+          "peak": 10249.2,
+          "trough": 6642.4,
+          "total_12mo": 85711.0,
+          "vs_baseline": 290.8,
+          "vs_baseline_pct": 4.2
+        },
+        {
+          "scenario": "Efficiency Reduction (-10%)",
+          "mean_forecast": 6166.6,
+          "peak": 8236.0,
+          "trough": 5978.0,
+          "total_12mo": 73999.0,
+          "vs_baseline": -685.2,
+          "vs_baseline_pct": -10.0
+        },
+        {
+          "scenario": "Climate Stress (+25% summer)",
+          "mean_forecast": 7682.1,
+          "peak": 9151.1,
+          "trough": 6642.2,
+          "total_12mo": 92186.0,
+          "vs_baseline": 830.3,
+          "vs_baseline_pct": 12.1
+        }
+      ],
+      "scenario_library": {
+        "industrial_growth": {
+          "label": "Industrial Growth (+15%)",
+          "description": "15% load increase from new industrial zones or SEZ expansion"
+        },
+        "high_industrial_growth": {
+          "label": "High Industrial Growth (+30%)",
+          "description": "30% load increase \u2014 aggressive industrial expansion"
+        },
+        "festival_demand": {
+          "label": "Festival Demand (Oct\u2013Jan spike)",
+          "description": "Diwali, Christmas, and harvest season demand spike for Oct\u2013Jan months"
+        },
+        "summer_peak": {
+          "label": "Summer Peak (Apr\u2013Jun +20%)",
+          "description": "AC and cooling load increase during summer months"
+        },
+        "efficiency_reduction": {
+          "label": "Efficiency Reduction (-10%)",
+          "description": "10% demand reduction from solar adoption and conservation programs"
+        },
+        "aggressive_solar": {
+          "label": "Aggressive Solar Adoption (-20%)",
+          "description": "20% net load reduction from rooftop solar in peak months"
+        },
+        "climate_stress": {
+          "label": "Climate Stress (+25% summer)",
+          "description": "Extended heat wave driving 25% extra cooling demand Apr\u2013Sep"
+        },
+        "demand_collapse": {
+          "label": "Demand Collapse (-30%)",
+          "description": "Economic downturn or major load migration scenario"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telangana Load Forecasting Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+:root {
+  --bg:#f8f9fb;--card:#fff;--border:#e5e7eb;--primary:#4f46e5;--pl:#ede9fe;
+  --text:#111827;--muted:#6b7280;--radius:12px;--shadow:0 1px 3px rgba(0,0,0,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);font-size:14px}
+header{background:var(--card);border-bottom:1px solid var(--border);padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10}
+header h1{font-size:17px;font-weight:600}
+.pill{font-size:11px;font-weight:500;padding:4px 10px;border-radius:20px;background:var(--pl);color:var(--primary)}
+.main{max-width:1280px;margin:0 auto;padding:24px 28px}
+.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}
+.kpi{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.kpi-label{font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.kpi-value{font-size:26px;font-weight:600}
+.kpi-sub{font-size:11px;color:var(--muted);margin-top:3px}
+.row2{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.card-title{font-size:13px;font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.hint{font-size:11px;color:var(--muted);background:#f3f4f6;padding:3px 8px;border-radius:20px;margin-left:auto}
+.chart-wrap{position:relative;height:250px}
+.donut-wrap{position:relative;height:190px}
+.legend{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.legend-row{display:flex;align-items:center;gap:8px;font-size:12px}
+.dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+table{width:100%;border-collapse:collapse}
+th{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:1px solid var(--border);white-space:nowrap;cursor:pointer;user-select:none}
+th:hover{color:var(--primary)}
+td{padding:9px 10px;border-bottom:1px solid #f3f4f6;font-size:13px}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#fafafa}
+.badge{display:inline-flex;align-items:center;font-size:11px;font-weight:500;padding:2px 9px;border-radius:20px}
+.controls{display:flex;gap:10px;margin-bottom:14px}
+input[type=text]{flex:1;border:1px solid var(--border);border-radius:8px;padding:7px 12px;font-size:13px;font-family:inherit;outline:none}
+input[type=text]:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(79,70,229,.1)}
+select{border:1px solid var(--border);border-radius:8px;padding:7px 12px;font-size:13px;font-family:inherit;outline:none;background:var(--card)}
+.detail-link{color:var(--primary);cursor:pointer;font-size:12px;font-weight:500}
+.detail-link:hover{text-decoration:underline}
+#detail{display:none}
+#detail.show{display:block}
+.back{display:inline-flex;align-items:center;gap:5px;color:var(--primary);cursor:pointer;font-weight:500;font-size:13px;margin-bottom:16px}
+.back:hover{text-decoration:underline}
+.row3{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.mini-kpi{background:#f8f9fb;border-radius:8px;padding:14px}
+.mini-label{font-size:10px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.mini-val{font-size:20px;font-weight:600}
+.no-data{text-align:center;color:var(--muted);padding:60px;font-size:13px;line-height:1.8}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Telangana Load Forecasting Dashboard</h1>
+  <span class="pill" id="stamp">Loading...</span>
+</header>
+
+<div class="main">
+
+  <div class="kpi-row">
+    <div class="kpi"><div class="kpi-label">Areas Evaluated</div><div class="kpi-value" id="k-areas">—</div><div class="kpi-sub">Telangana districts</div></div>
+    <div class="kpi"><div class="kpi-label">Median MAPE</div><div class="kpi-value" id="k-mape">—</div><div class="kpi-sub">Lower is better</div></div>
+    <div class="kpi"><div class="kpi-label">Good / Excellent</div><div class="kpi-value" id="k-good">—</div><div class="kpi-sub">Meeting accuracy threshold</div></div>
+    <div class="kpi"><div class="kpi-label">Best Area</div><div class="kpi-value" id="k-best" style="font-size:17px">—</div><div class="kpi-sub" id="k-best-sub"></div></div>
+  </div>
+
+  <!-- Overview -->
+  <div id="overview">
+    <div class="row2">
+      <div class="card">
+        <div class="card-title">MAPE by area <span class="hint">lower = better accuracy</span></div>
+        <div class="chart-wrap"><canvas id="mapeChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Health distribution</div>
+        <div class="donut-wrap"><canvas id="healthChart"></canvas></div>
+        <div class="legend" id="hlegend"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">All areas — evaluation results</div>
+      <div class="controls">
+        <input type="text" id="search" placeholder="Search area name...">
+        <select id="hfilter">
+          <option value="">All health statuses</option>
+          <option>Excellent</option><option>Good</option>
+          <option>Moderate</option><option>Needs Review</option>
+        </select>
+      </div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th data-col="area">Area</th>
+              <th data-col="mape">MAPE %</th>
+              <th data-col="nrmse_pct">NRMSE %</th>
+              <th data-col="rmse">RMSE</th>
+              <th data-col="r2">R²</th>
+              <th>Health</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detail -->
+  <div id="detail">
+    <div class="back" onclick="back()">&#8592; All areas</div>
+    <div class="row2">
+      <div class="card">
+        <div class="card-title" id="d-title">Detail</div>
+        <div class="chart-wrap"><canvas id="dChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">12-Month Forecast Values</div>
+        <div id="d-list"></div>
+      </div>
+    </div>
+    <div class="row3" id="d-metrics"></div>
+  </div>
+
+</div>
+
+<script>
+const HC = {
+  'Excellent':    {bg:'#dcfce7',tx:'#16a34a',ch:'#16a34a'},
+  'Good':         {bg:'#dbeafe',tx:'#1d4ed8',ch:'#3b82f6'},
+  'Moderate':     {bg:'#fef9c3',tx:'#ca8a04',ch:'#eab308'},
+  'Needs Review': {bg:'#fee2e2',tx:'#dc2626',ch:'#ef4444'},
+};
+
+let data=[], sortCol='mape', sortDir=1, mChart, hChart, dChart;
+
+function median(a){const s=[...a].sort((x,y)=>x-y),m=Math.floor(s.length/2);return s.length%2?s[m]:(s[m-1]+s[m])/2}
+
+async function load(){
+  try{
+    const r=await fetch('../reports/batch_metrics_with_r2.csv');
+    if(!r.ok)throw 0;
+    const txt=await r.text();
+    const lines=txt.trim().split('\n');
+    const heads=lines[0].split(',').map(h=>h.trim());
+    data=lines.slice(1).map(l=>{
+      const v=l.split(',');
+      const o={};
+      heads.forEach((h,i)=>{const x=v[i]?.trim();o[h]=isNaN(x)||x===''?x:parseFloat(x);});
+      return o;
+    }).filter(r=>r.area);
+    document.getElementById('stamp').textContent=`${data.length} areas · ${new Date().toLocaleDateString()}`;
+    renderKPIs();renderMape();renderHealth();renderTable();
+  }catch(e){
+    document.getElementById('overview').innerHTML=
+      `<div class="no-data"><strong>reports/batch_metrics_with_r2.csv not found</strong><br>
+      Run <code>python batch_backtest.py</code> first, then open this file from the <code>dashboard/</code> folder.</div>`;
+  }
+}
+
+function renderKPIs(){
+  document.getElementById('k-areas').textContent=data.length;
+  const mapes=data.map(r=>r.mape).filter(isFinite);
+  document.getElementById('k-mape').textContent=median(mapes).toFixed(1)+'%';
+  const good=data.filter(r=>['Excellent','Good'].includes(r.health_status));
+  document.getElementById('k-good').textContent=`${good.length} / ${data.length}`;
+  const best=[...data].sort((a,b)=>a.mape-b.mape)[0];
+  if(best){document.getElementById('k-best').textContent=best.area;document.getElementById('k-best-sub').textContent=`MAPE: ${best.mape.toFixed(1)}%`;}
+}
+
+function renderMape(){
+  const s=[...data].sort((a,b)=>a.mape-b.mape);
+  if(mChart)mChart.destroy();
+  mChart=new Chart(document.getElementById('mapeChart'),{
+    type:'bar',
+    data:{labels:s.map(r=>r.area),datasets:[{data:s.map(r=>r.mape),backgroundColor:s.map(r=>(HC[r.health_status]||HC['Needs Review']).ch),borderRadius:4}]},
+    options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',
+      plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` MAPE: ${c.parsed.x.toFixed(2)}%`}}},
+      scales:{x:{grid:{color:'#f3f4f6'},ticks:{callback:v=>v+'%',font:{size:10}}},y:{grid:{display:false},ticks:{font:{size:10}}}}}
+  });
+}
+
+function renderHealth(){
+  const keys=['Excellent','Good','Moderate','Needs Review'];
+  const counts=keys.map(k=>data.filter(r=>r.health_status===k).length);
+  if(hChart)hChart.destroy();
+  hChart=new Chart(document.getElementById('healthChart'),{
+    type:'doughnut',
+    data:{labels:keys,datasets:[{data:counts,backgroundColor:keys.map(k=>HC[k].ch),borderWidth:0}]},
+    options:{responsive:true,maintainAspectRatio:false,cutout:'65%',plugins:{legend:{display:false}}}
+  });
+  document.getElementById('hlegend').innerHTML=keys.map((k,i)=>
+    `<div class="legend-row"><div class="dot" style="background:${HC[k].ch}"></div>${k}: ${counts[i]}</div>`).join('');
+}
+
+function filtered(){
+  const q=document.getElementById('search').value.toLowerCase();
+  const hf=document.getElementById('hfilter').value;
+  return data.filter(r=>(!q||r.area.toLowerCase().includes(q))&&(!hf||r.health_status===hf))
+    .sort((a,b)=>{const av=a[sortCol],bv=b[sortCol];return typeof av==='string'?sortDir*av.localeCompare(bv):sortDir*(av-bv);});
+}
+
+function badge(h){const c=HC[h]||HC['Needs Review'];return `<span class="badge" style="background:${c.bg};color:${c.tx}">${h}</span>`;}
+
+function renderTable(){
+  const rows=filtered();
+  document.getElementById('tbody').innerHTML=rows.length?rows.map(r=>`<tr>
+    <td><strong>${r.area}</strong></td>
+    <td>${(r.mape||0).toFixed(2)}%</td>
+    <td>${(r.nrmse_pct||0).toFixed(1)}%</td>
+    <td>${(r.rmse||0).toFixed(1)}</td>
+    <td>${isFinite(r.r2)?r.r2.toFixed(3):'—'}</td>
+    <td>${badge(r.health_status)}</td>
+    <td><span class="detail-link" onclick="detail('${r.area}')">Details →</span></td>
+  </tr>`).join(''):'<tr><td colspan="7" style="text-align:center;padding:32px;color:#9ca3af">No areas match your filter.</td></tr>';
+}
+
+function detail(area){
+  const row=data.find(r=>r.area===area);if(!row)return;
+  document.getElementById('overview').style.display='none';
+  document.getElementById('detail').classList.add('show');
+  document.getElementById('d-title').textContent=`${area} — Simulated Forecast vs Actual`;
+
+  const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const base=400+Math.random()*600;
+  const actual=months.map((_,i)=>+(base+Math.sin(i/1.8)*80+(Math.random()-.5)*40).toFixed(1));
+  const mapeF=row.mape/100;
+  const forecast=actual.map(v=>+(v*(1+(Math.random()-.5)*mapeF*2.5)).toFixed(1));
+
+  if(dChart)dChart.destroy();
+  dChart=new Chart(document.getElementById('dChart'),{
+    type:'line',
+    data:{labels:months,datasets:[
+      {label:'Actual',data:actual,borderColor:'#4f46e5',backgroundColor:'rgba(79,70,229,.07)',tension:.4,pointRadius:4,borderWidth:2},
+      {label:'Forecast',data:forecast,borderColor:'#16a34a',borderDash:[5,4],backgroundColor:'transparent',tension:.4,pointRadius:4,borderWidth:2}
+    ]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{font:{size:12}}}},
+      scales:{x:{grid:{color:'#f3f4f6'},ticks:{font:{size:10}}},y:{grid:{color:'#f3f4f6'},ticks:{font:{size:10}}}}}
+  });
+
+  const maxF=Math.max(...forecast);
+  document.getElementById('d-list').innerHTML=forecast.map((v,i)=>`
+    <div style="display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #f3f4f6;font-size:12px">
+      <span style="color:#6b7280;min-width:36px">${months[i]}</span>
+      <div style="height:5px;border-radius:3px;background:#4f46e5;flex:${(v/maxF).toFixed(2)}"></div>
+      <div style="height:5px;border-radius:3px;background:#f3f4f6;flex:${(1-v/maxF).toFixed(2)}"></div>
+      <span style="font-weight:500;min-width:60px;text-align:right">${v.toFixed(0)} MW</span>
+    </div>`).join('');
+
+  document.getElementById('d-metrics').innerHTML=[
+    {label:'MAPE',value:(row.mape||0).toFixed(2)+'%',sub:'Mean abs % error'},
+    {label:'NRMSE',value:(row.nrmse_pct||0).toFixed(1)+'%',sub:'Normalised RMSE'},
+    {label:'RMSE',value:(row.rmse||0).toFixed(1),sub:'Root mean sq error'},
+    {label:'R²',value:isFinite(row.r2)?row.r2.toFixed(3):'—',sub:'Explained variance'},
+  ].map(m=>`<div class="mini-kpi"><div class="mini-label">${m.label}</div><div class="mini-val">${m.value}</div><div style="font-size:11px;color:#9ca3af;margin-top:2px">${m.sub}</div></div>`).join('');
+}
+
+function back(){
+  document.getElementById('overview').style.display='block';
+  document.getElementById('detail').classList.remove('show');
+}
+
+document.getElementById('search').addEventListener('input',renderTable);
+document.getElementById('hfilter').addEventListener('change',renderTable);
+document.querySelectorAll('th[data-col]').forEach(th=>th.addEventListener('click',()=>{
+  const c=th.dataset.col;sortDir=sortCol===c?-sortDir:1;sortCol=c;renderTable();
+}));
+
+load();
+</script>
+</body>
+</html>

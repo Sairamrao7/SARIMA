@@ -1,0 +1,21 @@
+area,drift_detected,drift_severity,n_anomalies,data_quality,lstm_share_pct,dominant_driver,mape_1mo,mape_3mo,mape_6mo,mape_12mo,reliable_horizon_mo,accuracy_decay
+Banjara Hills,False,none,1,Excellent,100.0,trend,2.5,2.5,0.1,0.1,12.0,slow
+Cybercity,True,medium,24,Poor,6.1,trend,6.09,6.09,6.84,8.42,12.0,slow
+Gadwal,False,none,5,Moderate,0.0,seasonal,1.47,1.47,1.65,1.65,12.0,slow
+Habsiguda,False,none,3,Moderate,1.1,trend,7.28,7.26,7.81,8.77,12.0,slow
+Hyderabad Central,False,none,1,Excellent,100.0,trend,0.49,0.49,0.0,0.0,12.0,slow
+Hyderabad South,False,none,10,Poor,0.4,trend,2.76,2.85,1.34,1.84,12.0,slow
+Mahaboobnagar,False,none,15,Poor,20.6,trend,6.14,6.17,6.82,8.76,12.0,slow
+Medak,True,medium,15,Poor,3.9,sarima_ar,14.78,14.78,14.61,14.74,,slow
+Medchal,False,none,2,Good,17.8,trend,0.41,0.41,0.4,0.45,12.0,slow
+Nagarkurnool,False,none,5,Moderate,7.7,trend,6.59,6.59,7.17,7.85,12.0,slow
+Nalgonda,False,none,8,Poor,79.3,trend,0.67,0.67,0.73,0.74,12.0,slow
+Rajendra Nagar,False,none,25,Poor,0.2,trend,11.91,11.91,12.96,18.46,,slow
+Sangareddy,False,none,9,Poor,0.7,trend,2.73,3.19,4.61,7.12,12.0,moderate
+Saroornagar,False,none,16,Poor,4.0,sarima_ar,48.88,48.87,53.18,59.79,,slow
+Secunderabad,False,none,9,Poor,100.0,trend,1.85,1.85,0.0,0.0,12.0,slow
+Siddipet,False,none,4,Moderate,26.7,trend,4.86,4.85,4.8,4.81,12.0,slow
+Suryapet,False,none,7,Poor,5.8,trend,2.4,2.4,2.68,3.04,12.0,slow
+Vikarabad,False,none,15,Poor,1.5,trend,0.05,0.09,0.16,0.29,12.0,fast
+Wanaparthy,False,none,4,Moderate,19.9,trend,6.07,6.07,6.1,6.54,12.0,slow
+Yadadri,False,none,24,Poor,0.6,trend,10.99,10.99,11.99,15.05,,slow

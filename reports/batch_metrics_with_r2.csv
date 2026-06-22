@@ -1,0 +1,21 @@
+area,target,model,horizon_months,rmse,nrmse_pct,mape,r2,health_status
+Gadwal,load,Hybrid,12,0.0,0.0,0.0,0.0,Excellent
+Nalgonda,load,Hybrid,12,13.55,0.21,0.17,0.113,Excellent
+Medchal,load,Hybrid,12,2.05,0.35,0.23,0.328,Excellent
+Vikarabad,load,Hybrid,12,0.25,0.33,0.29,0.0,Excellent
+Suryapet,load,Hybrid,12,7.74,1.04,0.52,-3.104,Excellent
+Hyderabad Central,load,Hybrid,12,1.52,4.34,1.1,-0.091,Excellent
+Habsiguda,load,Hybrid,12,3.07,2.81,1.57,-3.707,Excellent
+Nagarkurnool,load,Hybrid,12,12.27,2.22,1.57,-1.619,Excellent
+Cybercity,load,Hybrid,12,3.13,5.4,1.66,0.0,Excellent
+Wanaparthy,load,Hybrid,12,17.15,3.65,2.79,-0.348,Excellent
+Mahaboobnagar,load,Hybrid,12,35.67,6.46,2.83,-20.443,Excellent
+Siddipet,load,Hybrid,12,30.25,3.52,3.01,-0.278,Excellent
+Sangareddy,load,Hybrid,12,18.67,4.26,3.99,-6.608,Excellent
+Secunderabad,load,Hybrid,12,44.38,26.65,4.17,-0.091,Excellent
+Yadadri,load,Hybrid,12,654.54,9.73,4.2,-26.967,Excellent
+Hyderabad South,load,Hybrid,12,40.11,26.13,5.01,-0.054,Good
+Banjara Hills,load,Hybrid,12,5.89,23.03,6.47,-0.033,Good
+Rajendra Nagar,load,Hybrid,12,244.26,18.15,6.78,-65.988,Good
+Medak,load,Hybrid,12,7.57,11.46,8.0,-0.846,Good
+Saroornagar,load,Hybrid,12,214.8,20.22,12.12,-3.796,Moderate

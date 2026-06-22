@@ -1,0 +1,982 @@
+[
+  {
+    "area": "Banjara Hills",
+    "horizon_mape": {
+      "1": 2.5,
+      "3": 2.5,
+      "6": 0.1,
+      "12": 0.1
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 2.5,
+        "usability": "operational",
+        "confidence": 97.5
+      },
+      {
+        "horizon": 3,
+        "mape": 2.5,
+        "usability": "operational",
+        "confidence": 97.5
+      },
+      {
+        "horizon": 6,
+        "mape": 0.1,
+        "usability": "operational",
+        "confidence": 99.9
+      },
+      {
+        "horizon": 12,
+        "mape": 0.1,
+        "usability": "operational",
+        "confidence": 99.9
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": null,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 3.0129,
+      "b": -0.3266
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon."
+  },
+  {
+    "area": "Cybercity",
+    "horizon_mape": {
+      "1": 6.09,
+      "3": 6.09,
+      "6": 6.84,
+      "12": 8.42
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 6.09,
+        "usability": "operational",
+        "confidence": 93.9
+      },
+      {
+        "horizon": 3,
+        "mape": 6.09,
+        "usability": "operational",
+        "confidence": 93.9
+      },
+      {
+        "horizon": 6,
+        "mape": 6.84,
+        "usability": "operational",
+        "confidence": 93.2
+      },
+      {
+        "horizon": 12,
+        "mape": 8.42,
+        "usability": "operational",
+        "confidence": 91.6
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 24,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 5.7213,
+      "b": 0.0314
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon. Accuracy halves at approximately month 24."
+  },
+  {
+    "area": "Gadwal",
+    "horizon_mape": {
+      "1": 1.47,
+      "3": 1.47,
+      "6": 1.65,
+      "12": 1.65
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 1.47,
+        "usability": "operational",
+        "confidence": 98.5
+      },
+      {
+        "horizon": 3,
+        "mape": 1.47,
+        "usability": "operational",
+        "confidence": 98.5
+      },
+      {
+        "horizon": 6,
+        "mape": 1.65,
+        "usability": "operational",
+        "confidence": 98.4
+      },
+      {
+        "horizon": 12,
+        "mape": 1.65,
+        "usability": "operational",
+        "confidence": 98.4
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 59,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 1.4602,
+      "b": 0.0117
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon. Accuracy halves at approximately month 59."
+  },
+  {
+    "area": "Habsiguda",
+    "horizon_mape": {
+      "1": 7.28,
+      "3": 7.26,
+      "6": 7.81,
+      "12": 8.77
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 7.28,
+        "usability": "operational",
+        "confidence": 92.7
+      },
+      {
+        "horizon": 3,
+        "mape": 7.26,
+        "usability": "operational",
+        "confidence": 92.7
+      },
+      {
+        "horizon": 6,
+        "mape": 7.81,
+        "usability": "operational",
+        "confidence": 92.2
+      },
+      {
+        "horizon": 12,
+        "mape": 8.77,
+        "usability": "operational",
+        "confidence": 91.2
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 40,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 7.0198,
+      "b": 0.0182
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon. Accuracy halves at approximately month 40."
+  },
+  {
+    "area": "Hyderabad Central",
+    "horizon_mape": {
+      "1": 0.49,
+      "3": 0.49,
+      "6": 0.0,
+      "12": 0.0
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 0.49,
+        "usability": "operational",
+        "confidence": 99.5
+      },
+      {
+        "horizon": 3,
+        "mape": 0.49,
+        "usability": "operational",
+        "confidence": 99.5
+      },
+      {
+        "horizon": 6,
+        "mape": 0.0,
+        "usability": "operational",
+        "confidence": 100.0
+      },
+      {
+        "horizon": 12,
+        "mape": 0.0,
+        "usability": "operational",
+        "confidence": 100.0
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": null,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 1.0473,
+      "b": -1.3292
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon."
+  },
+  {
+    "area": "Hyderabad South",
+    "horizon_mape": {
+      "1": 2.76,
+      "3": 2.85,
+      "6": 1.34,
+      "12": 1.84
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 2.76,
+        "usability": "operational",
+        "confidence": 97.2
+      },
+      {
+        "horizon": 3,
+        "mape": 2.85,
+        "usability": "operational",
+        "confidence": 97.2
+      },
+      {
+        "horizon": 6,
+        "mape": 1.34,
+        "usability": "operational",
+        "confidence": 98.7
+      },
+      {
+        "horizon": 12,
+        "mape": 1.84,
+        "usability": "operational",
+        "confidence": 98.2
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": null,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 2.6819,
+      "b": -0.0446
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon."
+  },
+  {
+    "area": "Mahaboobnagar",
+    "horizon_mape": {
+      "1": 6.14,
+      "3": 6.17,
+      "6": 6.82,
+      "12": 8.76
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 6.14,
+        "usability": "operational",
+        "confidence": 93.9
+      },
+      {
+        "horizon": 3,
+        "mape": 6.17,
+        "usability": "operational",
+        "confidence": 93.8
+      },
+      {
+        "horizon": 6,
+        "mape": 6.82,
+        "usability": "operational",
+        "confidence": 93.2
+      },
+      {
+        "horizon": 12,
+        "mape": 8.76,
+        "usability": "operational",
+        "confidence": 91.2
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 22,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 5.7191,
+      "b": 0.0341
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon. Accuracy halves at approximately month 22."
+  },
+  {
+    "area": "Medak",
+    "horizon_mape": {
+      "1": 14.78,
+      "3": 14.78,
+      "6": 14.61,
+      "12": 14.74
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 14.78,
+        "usability": "planning",
+        "confidence": 85.2
+      },
+      {
+        "horizon": 3,
+        "mape": 14.78,
+        "usability": "planning",
+        "confidence": 85.2
+      },
+      {
+        "horizon": 6,
+        "mape": 14.61,
+        "usability": "planning",
+        "confidence": 85.4
+      },
+      {
+        "horizon": 12,
+        "mape": 14.74,
+        "usability": "planning",
+        "confidence": 85.3
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": null,
+    "reliable_horizon": null,
+    "decay_model": {
+      "a": 14.7548,
+      "b": -0.0003
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Model MAPE exceeds reliable threshold at all horizons. Use for directional planning only."
+  },
+  {
+    "area": "Medchal",
+    "horizon_mape": {
+      "1": 0.41,
+      "3": 0.41,
+      "6": 0.4,
+      "12": 0.45
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 0.41,
+        "usability": "operational",
+        "confidence": 99.6
+      },
+      {
+        "horizon": 3,
+        "mape": 0.41,
+        "usability": "operational",
+        "confidence": 99.6
+      },
+      {
+        "horizon": 6,
+        "mape": 0.4,
+        "usability": "operational",
+        "confidence": 99.6
+      },
+      {
+        "horizon": 12,
+        "mape": 0.45,
+        "usability": "operational",
+        "confidence": 99.6
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 84,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 0.3978,
+      "b": 0.0086
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon. Accuracy halves at approximately month 84."
+  },
+  {
+    "area": "Nagarkurnool",
+    "horizon_mape": {
+      "1": 6.59,
+      "3": 6.59,
+      "6": 7.17,
+      "12": 7.85
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 6.59,
+        "usability": "operational",
+        "confidence": 93.4
+      },
+      {
+        "horizon": 3,
+        "mape": 6.59,
+        "usability": "operational",
+        "confidence": 93.4
+      },
+      {
+        "horizon": 6,
+        "mape": 7.17,
+        "usability": "operational",
+        "confidence": 92.8
+      },
+      {
+        "horizon": 12,
+        "mape": 7.85,
+        "usability": "operational",
+        "confidence": 92.2
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 42,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 6.4005,
+      "b": 0.0171
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon. Accuracy halves at approximately month 42."
+  },
+  {
+    "area": "Nalgonda",
+    "horizon_mape": {
+      "1": 0.67,
+      "3": 0.67,
+      "6": 0.73,
+      "12": 0.74
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 0.67,
+        "usability": "operational",
+        "confidence": 99.3
+      },
+      {
+        "horizon": 3,
+        "mape": 0.67,
+        "usability": "operational",
+        "confidence": 99.3
+      },
+      {
+        "horizon": 6,
+        "mape": 0.73,
+        "usability": "operational",
+        "confidence": 99.3
+      },
+      {
+        "horizon": 12,
+        "mape": 0.74,
+        "usability": "operational",
+        "confidence": 99.3
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 70,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 0.6642,
+      "b": 0.01
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon. Accuracy halves at approximately month 70."
+  },
+  {
+    "area": "Rajendra Nagar",
+    "horizon_mape": {
+      "1": 11.91,
+      "3": 11.91,
+      "6": 12.96,
+      "12": 18.46
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 11.91,
+        "usability": "planning",
+        "confidence": 88.1
+      },
+      {
+        "horizon": 3,
+        "mape": 11.91,
+        "usability": "planning",
+        "confidence": 88.1
+      },
+      {
+        "horizon": 6,
+        "mape": 12.96,
+        "usability": "planning",
+        "confidence": 87.0
+      },
+      {
+        "horizon": 12,
+        "mape": 18.46,
+        "usability": "planning",
+        "confidence": 81.5
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 18,
+    "reliable_horizon": null,
+    "decay_model": {
+      "a": 10.7794,
+      "b": 0.0419
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Model MAPE exceeds reliable threshold at all horizons. Use for directional planning only."
+  },
+  {
+    "area": "Sangareddy",
+    "horizon_mape": {
+      "1": 2.73,
+      "3": 3.19,
+      "6": 4.61,
+      "12": 7.12
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 2.73,
+        "usability": "operational",
+        "confidence": 97.3
+      },
+      {
+        "horizon": 3,
+        "mape": 3.19,
+        "usability": "operational",
+        "confidence": 96.8
+      },
+      {
+        "horizon": 6,
+        "mape": 4.61,
+        "usability": "operational",
+        "confidence": 95.4
+      },
+      {
+        "horizon": 12,
+        "mape": 7.12,
+        "usability": "operational",
+        "confidence": 92.9
+      }
+    ],
+    "accuracy_decay": "moderate",
+    "confidence_halflife": 8,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 2.5278,
+      "b": 0.0885
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Moderate accuracy decay. Beyond the reliable horizon, treat as directional. Accuracy halves at approximately month 8."
+  },
+  {
+    "area": "Saroornagar",
+    "horizon_mape": {
+      "1": 48.88,
+      "3": 48.87,
+      "6": 53.18,
+      "12": 59.79
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 48.88,
+        "usability": "directional_only",
+        "confidence": 51.1
+      },
+      {
+        "horizon": 3,
+        "mape": 48.87,
+        "usability": "directional_only",
+        "confidence": 51.1
+      },
+      {
+        "horizon": 6,
+        "mape": 53.18,
+        "usability": "directional_only",
+        "confidence": 46.8
+      },
+      {
+        "horizon": 12,
+        "mape": 59.79,
+        "usability": "directional_only",
+        "confidence": 40.2
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 37,
+    "reliable_horizon": null,
+    "decay_model": {
+      "a": 47.1332,
+      "b": 0.0196
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Model MAPE exceeds reliable threshold at all horizons. Use for directional planning only."
+  },
+  {
+    "area": "Secunderabad",
+    "horizon_mape": {
+      "1": 1.85,
+      "3": 1.85,
+      "6": 0.0,
+      "12": 0.0
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 1.85,
+        "usability": "operational",
+        "confidence": 98.2
+      },
+      {
+        "horizon": 3,
+        "mape": 1.85,
+        "usability": "operational",
+        "confidence": 98.2
+      },
+      {
+        "horizon": 6,
+        "mape": 0.0,
+        "usability": "operational",
+        "confidence": 100.0
+      },
+      {
+        "horizon": 12,
+        "mape": 0.0,
+        "usability": "operational",
+        "confidence": 100.0
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": null,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 4.2706,
+      "b": -1.464
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon."
+  },
+  {
+    "area": "Siddipet",
+    "horizon_mape": {
+      "1": 4.86,
+      "3": 4.85,
+      "6": 4.8,
+      "12": 4.81
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 4.86,
+        "usability": "operational",
+        "confidence": 95.1
+      },
+      {
+        "horizon": 3,
+        "mape": 4.85,
+        "usability": "operational",
+        "confidence": 95.2
+      },
+      {
+        "horizon": 6,
+        "mape": 4.8,
+        "usability": "operational",
+        "confidence": 95.2
+      },
+      {
+        "horizon": 12,
+        "mape": 4.81,
+        "usability": "operational",
+        "confidence": 95.2
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": null,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 4.8563,
+      "b": -0.001
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon."
+  },
+  {
+    "area": "Suryapet",
+    "horizon_mape": {
+      "1": 2.4,
+      "3": 2.4,
+      "6": 2.68,
+      "12": 3.04
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 2.4,
+        "usability": "operational",
+        "confidence": 97.6
+      },
+      {
+        "horizon": 3,
+        "mape": 2.4,
+        "usability": "operational",
+        "confidence": 97.6
+      },
+      {
+        "horizon": 6,
+        "mape": 2.68,
+        "usability": "operational",
+        "confidence": 97.3
+      },
+      {
+        "horizon": 12,
+        "mape": 3.04,
+        "usability": "operational",
+        "confidence": 97.0
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 31,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 2.3055,
+      "b": 0.0231
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon. Accuracy halves at approximately month 31."
+  },
+  {
+    "area": "Vikarabad",
+    "horizon_mape": {
+      "1": 0.05,
+      "3": 0.09,
+      "6": 0.16,
+      "12": 0.29
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 0.05,
+        "usability": "operational",
+        "confidence": 100.0
+      },
+      {
+        "horizon": 3,
+        "mape": 0.09,
+        "usability": "operational",
+        "confidence": 99.9
+      },
+      {
+        "horizon": 6,
+        "mape": 0.16,
+        "usability": "operational",
+        "confidence": 99.8
+      },
+      {
+        "horizon": 12,
+        "mape": 0.29,
+        "usability": "operational",
+        "confidence": 99.7
+      }
+    ],
+    "accuracy_decay": "fast",
+    "confidence_halflife": 4,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 0.0519,
+      "b": 0.1527
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Fast accuracy decay. Avoid relying on forecasts beyond the reliable horizon. Accuracy halves at approximately month 4."
+  },
+  {
+    "area": "Wanaparthy",
+    "horizon_mape": {
+      "1": 6.07,
+      "3": 6.07,
+      "6": 6.1,
+      "12": 6.54
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 6.07,
+        "usability": "operational",
+        "confidence": 93.9
+      },
+      {
+        "horizon": 3,
+        "mape": 6.07,
+        "usability": "operational",
+        "confidence": 93.9
+      },
+      {
+        "horizon": 6,
+        "mape": 6.1,
+        "usability": "operational",
+        "confidence": 93.9
+      },
+      {
+        "horizon": 12,
+        "mape": 6.54,
+        "usability": "operational",
+        "confidence": 93.5
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 100,
+    "reliable_horizon": 12,
+    "decay_model": {
+      "a": 5.956,
+      "b": 0.0071
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Reliable forecasting (MAPE < 10.0%) up to 12 months. Accuracy decays slowly \u2014 model is stable across the horizon. Accuracy halves at approximately month 100."
+  },
+  {
+    "area": "Yadadri",
+    "horizon_mape": {
+      "1": 10.99,
+      "3": 10.99,
+      "6": 11.99,
+      "12": 15.05
+    },
+    "horizon_details": [
+      {
+        "horizon": 1,
+        "mape": 10.99,
+        "usability": "planning",
+        "confidence": 89.0
+      },
+      {
+        "horizon": 3,
+        "mape": 10.99,
+        "usability": "planning",
+        "confidence": 89.0
+      },
+      {
+        "horizon": 6,
+        "mape": 11.99,
+        "usability": "planning",
+        "confidence": 88.0
+      },
+      {
+        "horizon": 12,
+        "mape": 15.05,
+        "usability": "planning",
+        "confidence": 85.0
+      }
+    ],
+    "accuracy_decay": "slow",
+    "confidence_halflife": 25,
+    "reliable_horizon": null,
+    "decay_model": {
+      "a": 10.2882,
+      "b": 0.0302
+    },
+    "horizons_evaluated": [
+      1,
+      3,
+      6,
+      12
+    ],
+    "recommendation": "Model MAPE exceeds reliable threshold at all horizons. Use for directional planning only."
+  }
+]

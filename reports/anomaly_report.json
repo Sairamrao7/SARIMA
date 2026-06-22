@@ -1,0 +1,1938 @@
+[
+  {
+    "area": "Banjara Hills",
+    "n_points": 52,
+    "n_anomalies": 1,
+    "anomaly_rate_pct": 1.92,
+    "data_quality": "Excellent",
+    "anomalies": [
+      {
+        "index": 50,
+        "value": 44.56,
+        "z_score": 7.13,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 50: 84% above rolling median"
+      }
+    ],
+    "recommended_action": "1 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 1,
+      "seasonal": 0,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:11:10.598828"
+  },
+  {
+    "area": "Cybercity",
+    "n_points": 52,
+    "n_anomalies": 24,
+    "anomaly_rate_pct": 46.15,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 29,
+        "value": 57.04,
+        "z_score": 2.56,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 29: 9% above rolling median"
+      },
+      {
+        "index": 30,
+        "value": 57.04,
+        "z_score": 13.7,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 13.7\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 31,
+        "value": 62.07,
+        "z_score": 2.64,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 31: 9% above rolling median"
+      },
+      {
+        "index": 31,
+        "value": 63.76,
+        "z_score": 3.46,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 4 consecutive months (idx 31\u201334)"
+      },
+      {
+        "index": 32,
+        "value": 64.32,
+        "z_score": 3.82,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 32: 13% above rolling median"
+      },
+      {
+        "index": 33,
+        "value": 64.32,
+        "z_score": 3.82,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 33: 13% above rolling median"
+      },
+      {
+        "index": 34,
+        "value": 64.32,
+        "z_score": 3.56,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 34: 12% above rolling median"
+      },
+      {
+        "index": 35,
+        "value": 57.04,
+        "z_score": 13.7,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 13.7\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 36,
+        "value": 57.04,
+        "z_score": 13.7,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 13.7\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 37,
+        "value": 57.04,
+        "z_score": 13.7,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 13.7\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 38,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 39,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 40,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 41,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 42,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 43,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 44,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 45,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 46,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 47,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 48,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 49,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 50,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 51,
+        "value": 58.05,
+        "z_score": 15.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 15.0\u03c3 from typical month-of-year value"
+      }
+    ],
+    "recommended_action": "18 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 5,
+      "seasonal": 18,
+      "sustained": 1
+    },
+    "checked_at": "2026-04-25T06:11:30.140860"
+  },
+  {
+    "area": "Gadwal",
+    "n_points": 52,
+    "n_anomalies": 5,
+    "anomaly_rate_pct": 9.62,
+    "data_quality": "Moderate",
+    "anomalies": [
+      {
+        "index": 30,
+        "value": 75.75,
+        "z_score": 3.75,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 30: 11% above rolling median"
+      },
+      {
+        "index": 30,
+        "value": 75.75,
+        "z_score": 3.75,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 4 consecutive months (idx 30\u201333)"
+      },
+      {
+        "index": 31,
+        "value": 75.75,
+        "z_score": 3.75,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 31: 11% above rolling median"
+      },
+      {
+        "index": 32,
+        "value": 75.75,
+        "z_score": 3.75,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 32: 11% above rolling median"
+      },
+      {
+        "index": 33,
+        "value": 75.75,
+        "z_score": 3.75,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 33: 11% above rolling median"
+      }
+    ],
+    "recommended_action": "5 anomalies detected. Review flagged months. IQR clipping in preprocessing will handle most cases.",
+    "by_type": {
+      "point": 4,
+      "seasonal": 0,
+      "sustained": 1
+    },
+    "checked_at": "2026-04-25T06:11:50.086385"
+  },
+  {
+    "area": "Habsiguda",
+    "n_points": 52,
+    "n_anomalies": 3,
+    "anomaly_rate_pct": 5.77,
+    "data_quality": "Moderate",
+    "anomalies": [
+      {
+        "index": 0,
+        "value": 55.01,
+        "z_score": 3.67,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 0: 10% below rolling median"
+      },
+      {
+        "index": 22,
+        "value": 96.62,
+        "z_score": 2.67,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 22: 5% above rolling median"
+      },
+      {
+        "index": 38,
+        "value": 108.12,
+        "z_score": 2.96,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 38: 5% above rolling median"
+      }
+    ],
+    "recommended_action": "3 anomalies detected. Review flagged months. IQR clipping in preprocessing will handle most cases.",
+    "by_type": {
+      "point": 3,
+      "seasonal": 0,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:12:10.061377"
+  },
+  {
+    "area": "Hyderabad Central",
+    "n_points": 52,
+    "n_anomalies": 1,
+    "anomaly_rate_pct": 1.92,
+    "data_quality": "Excellent",
+    "anomalies": [
+      {
+        "index": 50,
+        "value": 39.75,
+        "z_score": 7.28,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 50: 15% above rolling median"
+      }
+    ],
+    "recommended_action": "1 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 1,
+      "seasonal": 0,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:12:29.726780"
+  },
+  {
+    "area": "Hyderabad South",
+    "n_points": 52,
+    "n_anomalies": 10,
+    "anomaly_rate_pct": 19.23,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 0,
+        "value": 134.78,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 1,
+        "value": 134.78,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 2,
+        "value": 134.78,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 3,
+        "value": 134.78,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 4,
+        "value": 134.78,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 5,
+        "value": 134.78,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 6,
+        "value": 134.78,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 7,
+        "value": 134.78,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 8,
+        "value": 134.78,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 50,
+        "value": 283.06,
+        "z_score": 7.28,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 50: 100% above rolling median"
+      }
+    ],
+    "recommended_action": "1 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 1,
+      "seasonal": 9,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:12:49.510056"
+  },
+  {
+    "area": "Mahaboobnagar",
+    "n_points": 52,
+    "n_anomalies": 15,
+    "anomaly_rate_pct": 28.85,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 0,
+        "value": 699.92,
+        "z_score": 6.16,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 0: 3% below rolling median"
+      },
+      {
+        "index": 0,
+        "value": 705.7,
+        "z_score": 5.05,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 3 consecutive months (idx 0\u20132)"
+      },
+      {
+        "index": 1,
+        "value": 702.22,
+        "z_score": 6.5,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 1: 3% below rolling median"
+      },
+      {
+        "index": 8,
+        "value": 762.1,
+        "z_score": 2.51,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 8: 1% above rolling median"
+      },
+      {
+        "index": 13,
+        "value": 800.35,
+        "z_score": 3.36,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 13: 1% above rolling median"
+      },
+      {
+        "index": 13,
+        "value": 675.27,
+        "z_score": 16.18,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 8 consecutive months (idx 13\u201320)"
+      },
+      {
+        "index": 14,
+        "value": 808.08,
+        "z_score": 5.95,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 14: 2% above rolling median"
+      },
+      {
+        "index": 15,
+        "value": 819.81,
+        "z_score": 9.89,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 15: 4% above rolling median"
+      },
+      {
+        "index": 16,
+        "value": 833.1,
+        "z_score": 14.35,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 16: 5% above rolling median"
+      },
+      {
+        "index": 17,
+        "value": 848.13,
+        "z_score": 19.39,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 17: 7% above rolling median"
+      },
+      {
+        "index": 18,
+        "value": 427.15,
+        "z_score": 64.77,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 18: 31% below rolling median"
+      },
+      {
+        "index": 19,
+        "value": 427.15,
+        "z_score": 7.74,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 19: 5% below rolling median"
+      },
+      {
+        "index": 20,
+        "value": 438.42,
+        "z_score": 3.96,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 20: 3% below rolling median"
+      },
+      {
+        "index": 27,
+        "value": 485.55,
+        "z_score": 4.75,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 27: 3% above rolling median"
+      },
+      {
+        "index": 28,
+        "value": 502.84,
+        "z_score": 2.9,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 28: 2% above rolling median"
+      }
+    ],
+    "recommended_action": "8 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 13,
+      "seasonal": 0,
+      "sustained": 2
+    },
+    "checked_at": "2026-04-25T06:13:09.727470"
+  },
+  {
+    "area": "Medak",
+    "n_points": 52,
+    "n_anomalies": 15,
+    "anomaly_rate_pct": 28.85,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 28,
+        "value": 3798.58,
+        "z_score": 7.28,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 28: 7429% above rolling median"
+      },
+      {
+        "index": 38,
+        "value": 59.86,
+        "z_score": 2.03,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 39,
+        "value": 59.86,
+        "z_score": 2.03,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 40,
+        "value": 59.86,
+        "z_score": 2.03,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 41,
+        "value": 59.86,
+        "z_score": 2.03,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 42,
+        "value": 59.86,
+        "z_score": 2.03,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 43,
+        "value": 59.86,
+        "z_score": 2.03,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 44,
+        "value": 62.11,
+        "z_score": 2.43,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 45,
+        "value": 62.11,
+        "z_score": 2.43,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 46,
+        "value": 70.36,
+        "z_score": 3.92,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 3.9\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 47,
+        "value": 70.36,
+        "z_score": 3.92,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 3.9\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 48,
+        "value": 70.36,
+        "z_score": 3.92,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 3.9\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 49,
+        "value": 71.86,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 50,
+        "value": 71.86,
+        "z_score": 4.19,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 51,
+        "value": 74.11,
+        "z_score": 4.59,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.6\u03c3 from typical month-of-year value"
+      }
+    ],
+    "recommended_action": "1 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 1,
+      "seasonal": 14,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:13:29.666116"
+  },
+  {
+    "area": "Medchal",
+    "n_points": 52,
+    "n_anomalies": 2,
+    "anomaly_rate_pct": 3.85,
+    "data_quality": "Good",
+    "anomalies": [
+      {
+        "index": 50,
+        "value": 598.54,
+        "z_score": 3.69,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 50: 1% above rolling median"
+      },
+      {
+        "index": 51,
+        "value": 598.54,
+        "z_score": 4.34,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 51: 1% above rolling median"
+      }
+    ],
+    "recommended_action": "2 minor anomaly/anomalies flagged. Preprocessing will clip these. Training should proceed normally.",
+    "by_type": {
+      "point": 2,
+      "seasonal": 0,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:13:49.580493"
+  },
+  {
+    "area": "Nagarkurnool",
+    "n_points": 52,
+    "n_anomalies": 5,
+    "anomaly_rate_pct": 9.62,
+    "data_quality": "Moderate",
+    "anomalies": [
+      {
+        "index": 0,
+        "value": 401.1,
+        "z_score": 3.65,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 0: 2% below rolling median"
+      },
+      {
+        "index": 0,
+        "value": 404.27,
+        "z_score": 3.96,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 3 consecutive months (idx 0\u20132)"
+      },
+      {
+        "index": 1,
+        "value": 405.86,
+        "z_score": 3.69,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 1: 2% below rolling median"
+      },
+      {
+        "index": 2,
+        "value": 405.86,
+        "z_score": 4.54,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 2: 3% below rolling median"
+      },
+      {
+        "index": 51,
+        "value": 565.14,
+        "z_score": 3.03,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 51: 1% above rolling median"
+      }
+    ],
+    "recommended_action": "5 anomalies detected. Review flagged months. IQR clipping in preprocessing will handle most cases.",
+    "by_type": {
+      "point": 4,
+      "seasonal": 0,
+      "sustained": 1
+    },
+    "checked_at": "2026-04-25T06:14:09.502438"
+  },
+  {
+    "area": "Nalgonda",
+    "n_points": 52,
+    "n_anomalies": 8,
+    "anomaly_rate_pct": 15.38,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 0,
+        "value": 6095.57,
+        "z_score": 2.33,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.3\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 1,
+        "value": 6103.44,
+        "z_score": 2.28,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.3\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 2,
+        "value": 6110.62,
+        "z_score": 2.22,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 3,
+        "value": 6117.33,
+        "z_score": 2.17,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 4,
+        "value": 6119.58,
+        "z_score": 2.16,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 5,
+        "value": 6127.08,
+        "z_score": 2.1,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.1\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 6,
+        "value": 6138.88,
+        "z_score": 2.01,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 8,
+        "value": 6207.86,
+        "z_score": 3.79,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 8: 0% above rolling median"
+      }
+    ],
+    "recommended_action": "8 anomalies in 52 points (15.4%). Consider interpolation or data review before training.",
+    "by_type": {
+      "point": 1,
+      "seasonal": 7,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:14:29.623774"
+  },
+  {
+    "area": "Rajendra Nagar",
+    "n_points": 52,
+    "n_anomalies": 25,
+    "anomaly_rate_pct": 48.08,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 2,
+        "value": 1000.4,
+        "z_score": 3.02,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 2: 1% below rolling median"
+      },
+      {
+        "index": 3,
+        "value": 1000.4,
+        "z_score": 6.03,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 3: 3% below rolling median"
+      },
+      {
+        "index": 26,
+        "value": 4796.65,
+        "z_score": 793.12,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 26: 357% above rolling median"
+      },
+      {
+        "index": 31,
+        "value": 1083.2,
+        "z_score": 15.18,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 31: 6% below rolling median"
+      },
+      {
+        "index": 32,
+        "value": 1226.65,
+        "z_score": 4.25,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 33,
+        "value": 1239.18,
+        "z_score": 4.55,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.5\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 34,
+        "value": 1254.18,
+        "z_score": 4.9,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.9\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 34,
+        "value": 1256.78,
+        "z_score": 3.1,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 3 consecutive months (idx 34\u201336)"
+      },
+      {
+        "index": 35,
+        "value": 1270.45,
+        "z_score": 4.34,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 35: 2% above rolling median"
+      },
+      {
+        "index": 36,
+        "value": 1245.7,
+        "z_score": 4.7,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.7\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 37,
+        "value": 1260.7,
+        "z_score": 5.06,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 5.1\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 38,
+        "value": 1275.7,
+        "z_score": 5.42,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 5.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 39,
+        "value": 1276.45,
+        "z_score": 5.43,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 5.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 40,
+        "value": 1295.2,
+        "z_score": 5.88,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 5.9\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 41,
+        "value": 1302.7,
+        "z_score": 6.06,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 6.1\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 42,
+        "value": 1318.98,
+        "z_score": 6.45,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 6.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 43,
+        "value": 1330.23,
+        "z_score": 6.72,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 6.7\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 44,
+        "value": 1333.98,
+        "z_score": 6.81,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 6.8\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 45,
+        "value": 1341.48,
+        "z_score": 6.98,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 7.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 46,
+        "value": 1349.73,
+        "z_score": 7.18,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 7.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 47,
+        "value": 1360.98,
+        "z_score": 7.45,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 7.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 48,
+        "value": 1368.48,
+        "z_score": 2.78,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 48: 1% above rolling median"
+      },
+      {
+        "index": 49,
+        "value": 1375.98,
+        "z_score": 3.17,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 49: 1% above rolling median"
+      },
+      {
+        "index": 50,
+        "value": 1387.98,
+        "z_score": 4.92,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 50: 2% above rolling median"
+      },
+      {
+        "index": 51,
+        "value": 1387.03,
+        "z_score": 3.93,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 51: 1% above rolling median"
+      }
+    ],
+    "recommended_action": "14 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 9,
+      "seasonal": 15,
+      "sustained": 1
+    },
+    "checked_at": "2026-04-25T06:14:49.872269"
+  },
+  {
+    "area": "Sangareddy",
+    "n_points": 52,
+    "n_anomalies": 9,
+    "anomaly_rate_pct": 17.31,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 2,
+        "value": 407.39,
+        "z_score": 2.92,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 2: 2% below rolling median"
+      },
+      {
+        "index": 3,
+        "value": 411.14,
+        "z_score": 3.06,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 3: 2% below rolling median"
+      },
+      {
+        "index": 17,
+        "value": 437.88,
+        "z_score": 2.59,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 17: 2% above rolling median"
+      },
+      {
+        "index": 19,
+        "value": 400.38,
+        "z_score": 6.46,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 19: 4% below rolling median"
+      },
+      {
+        "index": 28,
+        "value": 420.4,
+        "z_score": 3.48,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 28: 2% above rolling median"
+      },
+      {
+        "index": 37,
+        "value": 438.68,
+        "z_score": 3.62,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 37: 2% above rolling median"
+      },
+      {
+        "index": 37,
+        "value": 432.41,
+        "z_score": 2.73,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 3 consecutive months (idx 37\u201339)"
+      },
+      {
+        "index": 48,
+        "value": 446.21,
+        "z_score": 2.51,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 48: 2% above rolling median"
+      },
+      {
+        "index": 49,
+        "value": 446.21,
+        "z_score": 2.51,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 49: 2% above rolling median"
+      }
+    ],
+    "recommended_action": "1 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 8,
+      "seasonal": 0,
+      "sustained": 1
+    },
+    "checked_at": "2026-04-25T06:15:09.921446"
+  },
+  {
+    "area": "Saroornagar",
+    "n_points": 52,
+    "n_anomalies": 16,
+    "anomaly_rate_pct": 30.77,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 26,
+        "value": 11558.19,
+        "z_score": 1076.14,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 26: 2927% above rolling median"
+      },
+      {
+        "index": 26,
+        "value": 6160.73,
+        "z_score": 540.39,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 11 consecutive months (idx 26\u201336)"
+      },
+      {
+        "index": 27,
+        "value": 15328.69,
+        "z_score": 1430.22,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 27: 3127% above rolling median"
+      },
+      {
+        "index": 28,
+        "value": 31896.72,
+        "z_score": 3014.27,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 28: 5290% above rolling median"
+      },
+      {
+        "index": 29,
+        "value": 4194.22,
+        "z_score": 335.38,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 29: 490% above rolling median"
+      },
+      {
+        "index": 30,
+        "value": 455.47,
+        "z_score": 28.37,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 30: 39% below rolling median"
+      },
+      {
+        "index": 31,
+        "value": 494.47,
+        "z_score": 28.0,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 31: 37% below rolling median"
+      },
+      {
+        "index": 32,
+        "value": 688.99,
+        "z_score": 13.15,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 32: 17% below rolling median"
+      },
+      {
+        "index": 33,
+        "value": 733.24,
+        "z_score": 8.89,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 33: 11% below rolling median"
+      },
+      {
+        "index": 34,
+        "value": 766.99,
+        "z_score": 5.64,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 34: 7% below rolling median"
+      },
+      {
+        "index": 46,
+        "value": 1081.09,
+        "z_score": 2.05,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 47,
+        "value": 1126.65,
+        "z_score": 4.39,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 47: 4% above rolling median"
+      },
+      {
+        "index": 48,
+        "value": 1144.69,
+        "z_score": 3.93,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 48: 4% above rolling median"
+      },
+      {
+        "index": 49,
+        "value": 1165.69,
+        "z_score": 3.76,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 49: 3% above rolling median"
+      },
+      {
+        "index": 50,
+        "value": 1177.69,
+        "z_score": 4.05,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 50: 4% above rolling median"
+      },
+      {
+        "index": 51,
+        "value": 1201.7,
+        "z_score": 5.49,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 51: 5% above rolling median"
+      }
+    ],
+    "recommended_action": "10 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 14,
+      "seasonal": 1,
+      "sustained": 1
+    },
+    "checked_at": "2026-04-25T06:15:30.580820"
+  },
+  {
+    "area": "Secunderabad",
+    "n_points": 52,
+    "n_anomalies": 9,
+    "anomaly_rate_pct": 17.31,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 0,
+        "value": 48.0,
+        "z_score": 2.39,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 1,
+        "value": 48.0,
+        "z_score": 2.39,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 2,
+        "value": 48.0,
+        "z_score": 2.39,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 3,
+        "value": 48.0,
+        "z_score": 2.39,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 4,
+        "value": 48.0,
+        "z_score": 2.39,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 5,
+        "value": 51.75,
+        "z_score": 2.31,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.3\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 6,
+        "value": 51.75,
+        "z_score": 2.31,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.3\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 7,
+        "value": 51.56,
+        "z_score": 2.31,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.3\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 50,
+        "value": 307.5,
+        "z_score": 6.98,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 50: 100% above rolling median"
+      }
+    ],
+    "recommended_action": "1 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 1,
+      "seasonal": 8,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:15:52.629419"
+  },
+  {
+    "area": "Siddipet",
+    "n_points": 52,
+    "n_anomalies": 4,
+    "anomaly_rate_pct": 7.69,
+    "data_quality": "Moderate",
+    "anomalies": [
+      {
+        "index": 28,
+        "value": 793.22,
+        "z_score": 2.96,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 28: 2% above rolling median"
+      },
+      {
+        "index": 47,
+        "value": 875.6,
+        "z_score": 3.96,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 47: 2% above rolling median"
+      },
+      {
+        "index": 48,
+        "value": 882.35,
+        "z_score": 3.3,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 48: 2% above rolling median"
+      },
+      {
+        "index": 51,
+        "value": 900.48,
+        "z_score": 3.54,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 51: 2% above rolling median"
+      }
+    ],
+    "recommended_action": "4 anomalies detected. Review flagged months. IQR clipping in preprocessing will handle most cases.",
+    "by_type": {
+      "point": 4,
+      "seasonal": 0,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:16:15.555663"
+  },
+  {
+    "area": "Suryapet",
+    "n_points": 52,
+    "n_anomalies": 7,
+    "anomaly_rate_pct": 13.46,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 0,
+        "value": 704.39,
+        "z_score": 2.61,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 0: 1% below rolling median"
+      },
+      {
+        "index": 2,
+        "value": 717.14,
+        "z_score": 5.21,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 2: 2% above rolling median"
+      },
+      {
+        "index": 2,
+        "value": 720.3,
+        "z_score": 7.64,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 3 consecutive months (idx 2\u20134)"
+      },
+      {
+        "index": 3,
+        "value": 722.16,
+        "z_score": 7.26,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 3: 3% above rolling median"
+      },
+      {
+        "index": 4,
+        "value": 721.59,
+        "z_score": 10.45,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 4: 4% above rolling median"
+      },
+      {
+        "index": 10,
+        "value": 674.17,
+        "z_score": 3.99,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 10: 1% below rolling median"
+      },
+      {
+        "index": 51,
+        "value": 753.29,
+        "z_score": 3.07,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 51: 1% above rolling median"
+      }
+    ],
+    "recommended_action": "3 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 6,
+      "seasonal": 0,
+      "sustained": 1
+    },
+    "checked_at": "2026-04-25T06:16:38.987480"
+  },
+  {
+    "area": "Vikarabad",
+    "n_points": 52,
+    "n_anomalies": 15,
+    "anomaly_rate_pct": 28.85,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 8,
+        "value": 73.62,
+        "z_score": 5.3,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 8: 2% below rolling median"
+      },
+      {
+        "index": 9,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 10,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 11,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 12,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 13,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 14,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 15,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 16,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 17,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 18,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 19,
+        "value": 73.62,
+        "z_score": 2.18,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 20,
+        "value": 73.58,
+        "z_score": 2.2,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 21,
+        "value": 73.44,
+        "z_score": 2.3,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.3\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 22,
+        "value": 76.93,
+        "z_score": 4.81,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 22: 2% above rolling median"
+      }
+    ],
+    "recommended_action": "1 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 2,
+      "seasonal": 13,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:17:00.405587"
+  },
+  {
+    "area": "Wanaparthy",
+    "n_points": 52,
+    "n_anomalies": 4,
+    "anomaly_rate_pct": 7.69,
+    "data_quality": "Moderate",
+    "anomalies": [
+      {
+        "index": 48,
+        "value": 481.66,
+        "z_score": 3.25,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 48: 2% above rolling median"
+      },
+      {
+        "index": 49,
+        "value": 484.66,
+        "z_score": 3.88,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 49: 3% above rolling median"
+      },
+      {
+        "index": 50,
+        "value": 488.67,
+        "z_score": 3.55,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 50: 3% above rolling median"
+      },
+      {
+        "index": 51,
+        "value": 494.67,
+        "z_score": 3.79,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 51: 3% above rolling median"
+      }
+    ],
+    "recommended_action": "4 anomalies detected. Review flagged months. IQR clipping in preprocessing will handle most cases.",
+    "by_type": {
+      "point": 4,
+      "seasonal": 0,
+      "sustained": 0
+    },
+    "checked_at": "2026-04-25T06:17:26.525938"
+  },
+  {
+    "area": "Yadadri",
+    "n_points": 52,
+    "n_anomalies": 24,
+    "anomaly_rate_pct": 46.15,
+    "data_quality": "Poor",
+    "anomalies": [
+      {
+        "index": 27,
+        "value": 8914.61,
+        "z_score": 145.74,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 27: 73% above rolling median"
+      },
+      {
+        "index": 30,
+        "value": 5339.74,
+        "z_score": 2.94,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 30: 1% below rolling median"
+      },
+      {
+        "index": 30,
+        "value": 5784.2,
+        "z_score": 3.07,
+        "type": "sustained",
+        "severity": "medium",
+        "context": "Sustained deviation across 6 consecutive months (idx 30\u201335)"
+      },
+      {
+        "index": 31,
+        "value": 5491.03,
+        "z_score": 5.57,
+        "type": "point",
+        "severity": "critical",
+        "context": "Index 31: 3% below rolling median"
+      },
+      {
+        "index": 32,
+        "value": 5777.68,
+        "z_score": 2.01,
+        "type": "seasonal",
+        "severity": "low",
+        "context": "Month 1: 2.0\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 33,
+        "value": 5904.06,
+        "z_score": 2.72,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 33: 1% below rolling median"
+      },
+      {
+        "index": 34,
+        "value": 6044.14,
+        "z_score": 2.72,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 34: 1% above rolling median"
+      },
+      {
+        "index": 35,
+        "value": 6148.57,
+        "z_score": 3.14,
+        "type": "seasonal",
+        "severity": "medium",
+        "context": "Month 1: 3.1\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 36,
+        "value": 6238.57,
+        "z_score": 3.41,
+        "type": "seasonal",
+        "severity": "medium",
+        "context": "Month 1: 3.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 37,
+        "value": 6343.57,
+        "z_score": 3.73,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 3.7\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 38,
+        "value": 6410.32,
+        "z_score": 3.93,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 3.9\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 39,
+        "value": 6502.57,
+        "z_score": 4.21,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 40,
+        "value": 6539.09,
+        "z_score": 4.33,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.3\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 41,
+        "value": 6548.49,
+        "z_score": 4.35,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.4\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 42,
+        "value": 6602.98,
+        "z_score": 4.52,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.5\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 43,
+        "value": 6646.48,
+        "z_score": 4.65,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.7\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 44,
+        "value": 6664.48,
+        "z_score": 4.71,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.7\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 45,
+        "value": 6723.49,
+        "z_score": 4.89,
+        "type": "seasonal",
+        "severity": "high",
+        "context": "Month 1: 4.9\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 46,
+        "value": 6777.77,
+        "z_score": 5.05,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 5.1\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 47,
+        "value": 6785.27,
+        "z_score": 5.07,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 5.1\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 48,
+        "value": 6815.27,
+        "z_score": 5.17,
+        "type": "seasonal",
+        "severity": "critical",
+        "context": "Month 1: 5.2\u03c3 from typical month-of-year value"
+      },
+      {
+        "index": 49,
+        "value": 6853.32,
+        "z_score": 2.64,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 49: 1% above rolling median"
+      },
+      {
+        "index": 50,
+        "value": 6872.29,
+        "z_score": 2.8,
+        "type": "point",
+        "severity": "medium",
+        "context": "Index 50: 1% above rolling median"
+      },
+      {
+        "index": 51,
+        "value": 6927.3,
+        "z_score": 4.35,
+        "type": "point",
+        "severity": "high",
+        "context": "Index 51: 2% above rolling median"
+      }
+    ],
+    "recommended_action": "5 critical anomaly/anomalies found. Investigate before training \u2014 may cause biased model.",
+    "by_type": {
+      "point": 8,
+      "seasonal": 15,
+      "sustained": 1
+    },
+    "checked_at": "2026-04-25T06:17:53.474098"
+  }
+]

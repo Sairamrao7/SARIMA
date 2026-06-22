@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TelanganaForecast — AI Load Forecasting Dashboard</title>
+<meta name="description" content="Enterprise-grade AI load forecasting dashboard for Telangana districts using Hybrid SARIMA+LSTM model">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+
+:root {
+  --bg:       #0b0f1a;
+  --bg2:      #111827;
+  --card:     rgba(255,255,255,0.04);
+  --card-b:   rgba(255,255,255,0.08);
+  --border:   rgba(255,255,255,0.08);
+  --border2:  rgba(255,255,255,0.14);
+  --primary:  #6366f1;
+  --primary2: #818cf8;
+  --accent:   #06b6d4;
+  --green:    #10b981;
+  --amber:    #f59e0b;
+  --red:      #ef4444;
+  --blue:     #3b82f6;
+  --text:     #f1f5f9;
+  --text2:    #94a3b8;
+  --text3:    #64748b;
+  --radius:   14px;
+  --radius2:  8px;
+  --glow:     0 0 32px rgba(99,102,241,0.18);
+  --shadow:   0 4px 24px rgba(0,0,0,0.4);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  font-size:14px;
+  line-height:1.6;
+  min-height:100vh;
+}
+
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.12);border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,0.2)}
+
+header{
+  background:rgba(11,15,26,0.85);
+  backdrop-filter:blur(24px);
+  border-bottom:1px solid var(--border);
+  padding:0 28px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:100;
+  height:62px;
+}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,#6366f1,#06b6d4);
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;font-weight:800;color:#fff;
+  box-shadow:0 0 20px rgba(99,102,241,0.5);
+}
+.logo-text{font-size:15px;font-weight:700;letter-spacing:-0.3px}
+.logo-sub{font-size:11px;color:var(--text3);font-weight:400}
+.header-right{display:flex;align-items:center;gap:12px}
+.status-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--green);
+  box-shadow:0 0 8px rgba(16,185,129,0.8);
+  animation:pulse-dot 2s infinite;
+}
+@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:0.5}}
+.header-badge{
+  font-size:11px;font-weight:600;
+  padding:4px 12px;border-radius:20px;
+  background:rgba(99,102,241,0.15);
+  border:1px solid rgba(99,102,241,0.3);
+  color:var(--primary2);
+}
+#last-run{font-size:11px;color:var(--text3)}
+
+.nav-bar{
+  background:rgba(11,15,26,0.6);
+  border-bottom:1px solid var(--border);
+  padding:0 28px;
+  display:flex;
+  gap:4px;
+  overflow-x:auto;
+}
+.nav-btn{
+  padding:14px 18px;
+  border:none;
+  background:none;
+  color:var(--text2);
+  font-family:inherit;
+  font-size:13px;
+  font-weight:500;
+  cursor:pointer;
+  border-bottom:2px solid transparent;
+  display:flex;align-items:center;gap:7px;
+  white-space:nowrap;
+  transition:color .2s, border-color .2s;
+}
+.nav-btn:hover{color:var(--text)}
+.nav-btn.active{
+  color:var(--primary2);
+  border-bottom-color:var(--primary);
+}
+.nav-icon{font-size:15px}
+
+.main{max-width:1440px;margin:0 auto;padding:28px 28px 60px}
+.tab-panel{display:none;animation:fadeUp .35s ease}
+.tab-panel.active{display:block}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+.kpi{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:22px;
+  backdrop-filter:blur(12px);
+  position:relative;
+  overflow:hidden;
+  transition:border-color .2s, box-shadow .2s;
+}
+.kpi:hover{border-color:var(--border2);box-shadow:var(--glow)}
+.kpi::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg, var(--primary), var(--accent));
+  opacity:0;transition:opacity .2s;
+}
+.kpi:hover::before{opacity:1}
+.kpi-icon{font-size:22px;margin-bottom:10px;opacity:0.85}
+.kpi-label{font-size:11px;color:var(--text3);font-weight:600;text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px}
+.kpi-value{font-size:30px;font-weight:700;letter-spacing:-1px;line-height:1}
+.kpi-sub{font-size:11px;color:var(--text2);margin-top:5px}
+.kpi-change{font-size:11px;font-weight:600;margin-top:3px}
+.kpi-change.good{color:var(--green)}
+.kpi-change.warn{color:var(--amber)}
+.kpi-change.bad{color:var(--red)}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:22px;
+  backdrop-filter:blur(12px);
+}
+.card-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.card-title{font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px}
+.card-hint{font-size:11px;color:var(--text3);background:rgba(255,255,255,0.05);padding:3px 10px;border-radius:20px}
+
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-bottom:18px}
+.grid-4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:16px;margin-bottom:18px}
+.mb18{margin-bottom:18px}
+
+.chart-wrap{position:relative}
+.chart-h200{height:200px}
+.chart-h280{height:280px}
+.chart-h320{height:320px}
+.chart-h360{height:360px}
+.chart-h400{height:400px}
+
+.badge{
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:11px;font-weight:600;
+  padding:3px 10px;border-radius:20px;
+  white-space:nowrap;
+}
+.badge-green{background:rgba(16,185,129,.15);color:#34d399;border:1px solid rgba(16,185,129,.25)}
+.badge-blue{background:rgba(59,130,246,.15);color:#60a5fa;border:1px solid rgba(59,130,246,.25)}
+.badge-amber{background:rgba(245,158,11,.15);color:#fbbf24;border:1px solid rgba(245,158,11,.25)}
+.badge-red{background:rgba(239,68,68,.15);color:#f87171;border:1px solid rgba(239,68,68,.25)}
+.badge-purple{background:rgba(99,102,241,.15);color:var(--primary2);border:1px solid rgba(99,102,241,.25)}
+.badge-gray{background:rgba(255,255,255,.06);color:var(--text2);border:1px solid var(--border)}
+
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+thead tr{border-bottom:1px solid var(--border)}
+th{
+  font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--text3);text-align:left;padding:10px 14px;white-space:nowrap;
+  cursor:pointer;user-select:none;transition:color .15s;
+}
+th:hover{color:var(--primary2)}
+th.sorted{color:var(--primary2)}
+td{padding:11px 14px;border-bottom:1px solid rgba(255,255,255,0.04);font-size:13px}
+tbody tr:hover td{background:rgba(255,255,255,0.03)}
+tbody tr:last-child td{border-bottom:none}
+
+.controls{display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;align-items:center}
+.search-wrap{position:relative;flex:1;min-width:180px}
+.search-wrap input{
+  width:100%;
+  background:rgba(255,255,255,0.05);
+  border:1px solid var(--border);
+  border-radius:var(--radius2);
+  color:var(--text);
+  font-family:inherit;font-size:13px;
+  padding:8px 12px 8px 34px;
+  outline:none;
+  transition:border-color .2s;
+}
+.search-wrap input:focus{border-color:var(--primary)}
+.search-wrap::before{
+  content:'🔍';position:absolute;left:10px;top:50%;transform:translateY(-50%);
+  font-size:12px;pointer-events:none;opacity:0.5;
+}
+select{
+  background:rgba(255,255,255,0.05);
+  border:1px solid var(--border);
+  border-radius:var(--radius2);
+  color:var(--text);
+  font-family:inherit;font-size:13px;
+  padding:8px 12px;
+  outline:none;cursor:pointer;
+  transition:border-color .2s;
+}
+select:focus{border-color:var(--primary)}
+select option{background:#1e293b;color:var(--text)}
+
+.section-title{
+  font-size:13px;font-weight:600;color:var(--text2);
+  text-transform:uppercase;letter-spacing:.08em;
+  margin-bottom:12px;
+  display:flex;align-items:center;gap:8px;
+}
+.section-title::after{
+  content:'';flex:1;height:1px;background:var(--border);
+}
+
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.legend-item{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--text2)}
+.legend-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.legend-line{width:20px;height:3px;border-radius:2px;flex-shrink:0}
+
+.detail-link{
+  color:var(--primary2);cursor:pointer;font-size:12px;font-weight:500;
+  background:none;border:none;font-family:inherit;
+  display:flex;align-items:center;gap:4px;
+  transition:opacity .15s;
+}
+.detail-link:hover{opacity:0.75}
+
+.mape-bar-wrap{display:flex;align-items:center;gap:8px}
+.mape-bar{height:5px;border-radius:3px;min-width:2px;transition:width .4s}
+
+.health-row{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.04)}
+.health-row:last-child{border-bottom:none}
+
+.prog-wrap{background:rgba(255,255,255,.07);border-radius:4px;height:6px;overflow:hidden}
+.prog-fill{height:100%;border-radius:4px;transition:width .6s ease}
+
+.stat-mini{text-align:center}
+.stat-mini-val{font-size:22px;font-weight:700;margin-bottom:2px}
+.stat-mini-lab{font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.06em}
+
+.narrative{
+  background:rgba(99,102,241,.08);
+  border:1px solid rgba(99,102,241,.2);
+  border-radius:var(--radius2);
+  padding:14px 16px;
+  font-size:13px;
+  color:var(--text2);
+  line-height:1.7;
+  margin-top:14px;
+}
+
+.back-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.06);
+  border:1px solid var(--border);
+  border-radius:var(--radius2);
+  color:var(--text2);
+  font-family:inherit;font-size:13px;font-weight:500;
+  padding:7px 14px;cursor:pointer;margin-bottom:18px;
+  transition:background .2s, color .2s;
+}
+.back-btn:hover{background:rgba(255,255,255,.1);color:var(--text)}
+
+.loading-overlay{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:80px 20px;gap:16px;color:var(--text2);
+}
+.spinner{
+  width:36px;height:36px;border-radius:50%;
+  border:3px solid rgba(99,102,241,.2);
+  border-top-color:var(--primary);
+  animation:spin .8s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.empty-state{text-align:center;padding:60px 20px;color:var(--text3);line-height:1.8}
+.empty-state h3{font-size:16px;color:var(--text2);margin-bottom:6px}
+
+.area-selector-row{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.area-selector-row label{font-size:13px;color:var(--text2);white-space:nowrap}
+
+.usability-cell{display:flex;align-items:center;gap:6px}
+
+.fi-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.fi-label{font-size:12px;color:var(--text2);min-width:150px}
+.fi-bar-wrap{flex:1;background:rgba(255,255,255,.06);border-radius:4px;height:8px;overflow:hidden}
+.fi-bar-fill{height:100%;border-radius:4px;transition:width .6s ease}
+.fi-pct{font-size:12px;color:var(--text2);min-width:38px;text-align:right}
+
+.delta-pos{color:var(--red)}
+.delta-neg{color:var(--green)}
+
+.mini-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.mini-metric{
+  background:rgba(255,255,255,.04);
+  border-radius:var(--radius2);
+  padding:12px;
+  text-align:center;
+}
+.mini-metric-val{font-size:18px;font-weight:700}
+.mini-metric-lab{font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
+
+.expand-row{display:none;background:rgba(255,255,255,.02)}
+.expand-row td{padding:16px 14px}
+.expand-row.open{display:table-row}
+
+.tooltip-label{
+  background:rgba(99,102,241,.1);
+  border:1px solid rgba(99,102,241,.2);
+  border-radius:4px;
+  font-size:11px;
+  padding:2px 8px;
+  color:var(--primary2);
+}
+
+@media(max-width:900px){
+  .kpi-row{grid-template-columns:repeat(2,1fr)}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .main{padding:16px}
+  .kpi-row{grid-template-columns:1fr 1fr}
+  .kpi-value{font-size:24px}
+  header{padding:0 16px}
+  .nav-bar{padding:0 16px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">TF</div>
+    <div>
+      <div class="logo-text">TelanganaForecast</div>
+      <div class="logo-sub">Hybrid SARIMA + LSTM · Enterprise Edition</div>
+    </div>
+  </div>
+  <div class="header-right">
+    <div class="status-dot"></div>
+    <span id="last-run">Loading reports...</span>
+    <span class="header-badge" id="area-count-badge">— Areas</span>
+  </div>
+</header>
+
+<nav class="nav-bar" role="navigation">
+  <button class="nav-btn active" onclick="switchTab('overview',this)" id="btn-overview">
+    <span class="nav-icon">📊</span> Overview
+  </button>
+  <button class="nav-btn" onclick="switchTab('health',this)" id="btn-health">
+    <span class="nav-icon">🩺</span> Model Health
+  </button>
+  <button class="nav-btn" onclick="switchTab('scenarios',this)" id="btn-scenarios">
+    <span class="nav-icon">🔮</span> Scenario Analysis
+  </button>
+  <button class="nav-btn" onclick="switchTab('explain',this)" id="btn-explain">
+    <span class="nav-icon">🧩</span> Explainability
+  </button>
+  <button class="nav-btn" onclick="switchTab('horizon',this)" id="btn-horizon">
+    <span class="nav-icon">📡</span> Horizon Accuracy
+  </button>
+</nav>
+
+<div class="main">
+<div class="tab-panel active" id="tab-overview">
+
+  <div class="kpi-row" id="kpi-row">
+    <div class="kpi"><div class="kpi-icon">🏙️</div><div class="kpi-label">Areas Evaluated</div><div class="kpi-value" id="k-areas">—</div><div class="kpi-sub">Telangana districts</div></div>
+    <div class="kpi"><div class="kpi-icon">🎯</div><div class="kpi-label">Median MAPE</div><div class="kpi-value" id="k-mape">—</div><div class="kpi-sub">Mean absolute % error</div></div>
+    <div class="kpi"><div class="kpi-icon">⚡</div><div class="kpi-label">Drift Detected</div><div class="kpi-value" id="k-drift">—</div><div class="kpi-sub" id="k-drift-sub">Areas with model drift</div></div>
+    <div class="kpi"><div class="kpi-icon">🏆</div><div class="kpi-label">Best Area</div><div class="kpi-value" id="k-best" style="font-size:16px">—</div><div class="kpi-sub" id="k-best-sub">Lowest MAPE</div></div>
+  </div>
+
+  <div class="grid-2 mb18">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">📈 MAPE by District <span class="card-hint">lower = better</span></div>
+      </div>
+      <div class="chart-wrap chart-h320"><canvas id="mapeChart"></canvas></div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">🔵 Health Distribution</div>
+      </div>
+      <div class="chart-wrap chart-h200"><canvas id="healthChart"></canvas></div>
+      <div class="legend" id="health-legend" style="margin-top:16px"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">📋 All Districts — Model Performance</div>
+    </div>
+    <div class="controls">
+      <div class="search-wrap">
+        <input type="text" id="ov-search" placeholder="Search district..." oninput="renderOverviewTable()">
+      </div>
+      <select id="ov-health" onchange="renderOverviewTable()">
+        <option value="">All health statuses</option>
+        <option>Excellent</option><option>Good</option><option>Moderate</option><option>Needs Review</option>
+      </select>
+      <select id="ov-drift" onchange="renderOverviewTable()">
+        <option value="">All drift status</option>
+        <option value="true">Drift Detected</option>
+        <option value="false">Stable</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table id="ov-table">
+        <thead>
+          <tr>
+            <th onclick="sortOv('area')">District</th>
+            <th onclick="sortOv('mape')">MAPE %</th>
+            <th onclick="sortOv('rmse')">RMSE</th>
+            <th onclick="sortOv('r2')">R²</th>
+            <th onclick="sortOv('n_anomalies')">Anomalies</th>
+            <th>Data Quality</th>
+            <th onclick="sortOv('lstm_share_pct')">LSTM Share</th>
+            <th>Drift</th>
+            <th>Health</th>
+          </tr>
+        </thead>
+        <tbody id="ov-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="tab-panel" id="tab-health">
+
+  <!-- Summary KPIs -->
+  <div class="kpi-row">
+    <div class="kpi"><div class="kpi-icon">🚨</div><div class="kpi-label">Drift Alerts</div><div class="kpi-value" id="h-kdrift">—</div><div class="kpi-sub">Areas with degradation</div></div>
+    <div class="kpi"><div class="kpi-icon">🔍</div><div class="kpi-label">Total Anomalies</div><div class="kpi-value" id="h-kanomalies">—</div><div class="kpi-sub">Across all districts</div></div>
+    <div class="kpi"><div class="kpi-icon">✅</div><div class="kpi-label">Excellent Quality</div><div class="kpi-value" id="h-kexcellent">—</div><div class="kpi-sub">Data quality rating</div></div>
+    <div class="kpi"><div class="kpi-icon">⚠️</div><div class="kpi-label">Critical Anomalies</div><div class="kpi-value" id="h-kcritical">—</div><div class="kpi-sub">High severity flags</div></div>
+  </div>
+
+  <div class="grid-2 mb18">
+
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">📉 Drift Severity Overview</div>
+      </div>
+      <div class="chart-wrap chart-h280"><canvas id="driftChart"></canvas></div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">🔬 Anomaly Type Breakdown</div>
+      </div>
+      <div class="chart-wrap chart-h280"><canvas id="anomalyTypeChart"></canvas></div>
+    </div>
+  </div>
+
+  <div class="card mb18">
+    <div class="card-header">
+      <div class="card-title">🩺 Per-District Drift Analysis</div>
+      <div class="area-selector-row">
+        <label>Select area:</label>
+        <select id="drift-area-sel" onchange="renderDriftDetail()"></select>
+      </div>
+    </div>
+    <div id="drift-detail-body">
+      <div class="loading-overlay"><div class="spinner"></div><span>Loading drift data...</span></div>
+    </div>
+  </div>
+
+  <!-- Anomaly table -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">📋 All Districts — Anomaly Summary</div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>District</th>
+            <th>Anomalies</th>
+            <th>Rate %</th>
+            <th>Point</th>
+            <th>Seasonal</th>
+            <th>Sustained</th>
+            <th>Data Quality</th>
+            <th>Recommended Action</th>
+          </tr>
+        </thead>
+        <tbody id="anomaly-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="tab-panel" id="tab-scenarios">
+
+  <div class="kpi-row">
+    <div class="kpi"><div class="kpi-icon">🏭</div><div class="kpi-label">Industrial Growth</div><div class="kpi-value" id="sc-k1">+15%</div><div class="kpi-sub">New SEZ expansion</div></div>
+    <div class="kpi"><div class="kpi-icon">🎇</div><div class="kpi-label">Festival Demand</div><div class="kpi-value" id="sc-k2">+12%</div><div class="kpi-sub">Oct–Jan peak spike</div></div>
+    <div class="kpi"><div class="kpi-icon">☀️</div><div class="kpi-label">Efficiency Reduction</div><div class="kpi-value" id="sc-k3">-10%</div><div class="kpi-sub">Solar + conservation</div></div>
+    <div class="kpi"><div class="kpi-icon">🌡️</div><div class="kpi-label">Climate Stress</div><div class="kpi-value" id="sc-k4">+25%</div><div class="kpi-sub">Summer heat wave</div></div>
+  </div>
+
+  <div class="card mb18">
+    <div class="card-header">
+      <div class="card-title">🔮 12-Month Scenario Forecast</div>
+      <div class="area-selector-row">
+        <label>District:</label>
+        <select id="sc-area-sel" onchange="renderScenario()"></select>
+      </div>
+    </div>
+    <div class="chart-wrap chart-h360"><canvas id="scenarioChart"></canvas></div>
+    <div class="legend" id="sc-legend" style="margin-top:12px"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">📊 Scenario Comparison Table</div>
+      <div class="card-hint" id="sc-area-label"></div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Scenario</th>
+            <th>Mean Forecast</th>
+            <th>Peak</th>
+            <th>Trough</th>
+            <th>12-Mo Total</th>
+            <th>vs. Baseline</th>
+            <th>vs. Baseline %</th>
+          </tr>
+        </thead>
+        <tbody id="sc-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<div class="tab-panel" id="tab-explain">
+
+  <div class="card mb18">
+    <div class="card-header">
+      <div class="card-title">🧩 Forecast Component Decomposition</div>
+      <div class="area-selector-row">
+        <label>District:</label>
+        <select id="ex-area-sel" onchange="renderExplain()"></select>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <div class="chart-wrap chart-h320"><canvas id="explainStackChart"></canvas></div>
+      </div>
+      <div>
+        <div style="margin-bottom:16px">
+          <div class="section-title">Feature Importance</div>
+          <div id="fi-bars"></div>
+        </div>
+        <div>
+          <div class="section-title">Dominant Driver (per month)</div>
+          <div id="dominant-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="ex-narrative" class="narrative"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">📋 All Districts — Forecast Decomposition Summary</div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>District</th>
+            <th>SARIMA Share %</th>
+            <th>LSTM Share %</th>
+            <th>Trend Direction</th>
+            <th>Trend Slope (MW/mo)</th>
+            <th>Dominant Driver</th>
+            <th>Narrative</th>
+          </tr>
+        </thead>
+        <tbody id="ex-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="tab-panel" id="tab-horizon">
+
+  <div class="kpi-row">
+    <div class="kpi"><div class="kpi-icon">📅</div><div class="kpi-label">1-Month Median MAPE</div><div class="kpi-value" id="hor-k1">—</div><div class="kpi-sub">Short-term accuracy</div></div>
+    <div class="kpi"><div class="kpi-icon">📆</div><div class="kpi-label">3-Month Median MAPE</div><div class="kpi-value" id="hor-k3">—</div><div class="kpi-sub">Quarterly accuracy</div></div>
+    <div class="kpi"><div class="kpi-icon">🗓️</div><div class="kpi-label">6-Month Median MAPE</div><div class="kpi-value" id="hor-k6">—</div><div class="kpi-sub">Mid-term accuracy</div></div>
+    <div class="kpi"><div class="kpi-icon">📈</div><div class="kpi-label">12-Month Median MAPE</div><div class="kpi-value" id="hor-k12">—</div><div class="kpi-sub">Annual accuracy</div></div>
+  </div>
+
+  <div class="grid-2 mb18">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">📡 MAPE vs Forecast Horizon</div>
+        <div class="card-hint">All districts</div>
+      </div>
+      <div class="chart-wrap chart-h320"><canvas id="horizonChart"></canvas></div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">🎯 Accuracy Decay Classification</div>
+      </div>
+      <div class="chart-wrap chart-h200"><canvas id="decayChart"></canvas></div>
+      <div class="legend" id="decay-legend" style="margin-top:16px"></div>
+    </div>
+  </div>
+
+  <!-- Horizon reliability table -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">📋 District Horizon Reliability Report</div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>District</th>
+            <th>1-Mo MAPE</th>
+            <th>3-Mo MAPE</th>
+            <th>6-Mo MAPE</th>
+            <th>12-Mo MAPE</th>
+            <th>Reliable Up To</th>
+            <th>Decay Class</th>
+            <th>Recommendation</th>
+          </tr>
+        </thead>
+        <tbody id="horizon-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+</div><!-- /main -->
+
+<script>
+
+const STATE = {
+  metrics: [],       // batch_metrics_with_r2.csv
+  summary: [],       // enterprise_summary.csv
+  drift:   [],       // drift_report.json
+  anomaly: [],       // anomaly_report.json
+  scenario:[],       // scenario_report.json
+  explain: [],       // explainability_report.json
+  horizon: [],       // horizon_report.json
+};
+
+let ovSortCol = 'mape', ovSortDir = 1;
+let charts = {};
+
+Chart.defaults.color = '#94a3b8';
+Chart.defaults.borderColor = 'rgba(255,255,255,0.06)';
+Chart.defaults.font.family = "'Inter', system-ui, sans-serif";
+
+const HEALTH_COLORS = {
+  'Excellent':    { bg:'rgba(16,185,129,.7)',  bd:'#10b981', cls:'badge-green' },
+  'Good':         { bg:'rgba(59,130,246,.7)',  bd:'#3b82f6', cls:'badge-blue' },
+  'Moderate':     { bg:'rgba(245,158,11,.7)',  bd:'#f59e0b', cls:'badge-amber' },
+  'Needs Review': { bg:'rgba(239,68,68,.7)',   bd:'#ef4444', cls:'badge-red' },
+};
+const QUALITY_COLORS = {
+  'Excellent': 'badge-green',
+  'Good':      'badge-blue',
+  'Moderate':  'badge-amber',
+  'Poor':      'badge-red',
+};
+const DRIFT_SEVERITY_COLORS = {
+  'none':     'badge-green',
+  'low':      'badge-blue',
+  'medium':   'badge-amber',
+  'high':     'badge-red',
+  'critical': 'badge-red',
+};
+const DECAY_COLORS = {
+  'slow':    '#10b981',
+  'moderate':'#f59e0b',
+  'fast':    '#ef4444',
+  'unknown': '#64748b',
+};
+const DRIVER_COLORS = {
+  'trend':     '#06b6d4',
+  'seasonal':  '#6366f1',
+  'sarima_ar': '#10b981',
+  'lstm':      '#f59e0b',
+};
+const SCENARIO_LINE_COLORS = {
+  'baseline':             '#6366f1',
+  'industrial_growth':    '#2563eb',
+  'festival_demand':      '#d97706',
+  'efficiency_reduction': '#16a34a',
+  'climate_stress':       '#9333ea',
+};
+
+
+const median = a => {
+  const s = [...a].filter(isFinite).sort((x,y)=>x-y);
+  if(!s.length) return 0;
+  const m = Math.floor(s.length/2);
+  return s.length%2 ? s[m] : (s[m-1]+s[m])/2;
+};
+const fmt = (v, d=2) => v==null||!isFinite(v) ? '—' : v.toFixed(d);
+const badge = (cls, txt) => `<span class="badge ${cls}">${txt}</span>`;
+const healthBadge = h => {
+  const c = HEALTH_COLORS[h] || HEALTH_COLORS['Needs Review'];
+  return badge(c.cls, h);
+};
+const qualityBadge = q => badge(QUALITY_COLORS[q]||'badge-gray', q||'—');
+const destroyChart = id => { if(charts[id]){charts[id].destroy();delete charts[id];} };
+
+function parseCSV(text){
+  const lines = text.trim().split('\n');
+  const headers = lines[0].split(',').map(h => h.trim().replace(/\r/,''));
+  return lines.slice(1).map(line => {
+    const vals = line.split(',');
+    const obj = {};
+    headers.forEach((h,i) => {
+      const raw = (vals[i]||'').trim().replace(/\r/,'');
+      obj[h] = raw==='' ? null : isNaN(raw) ? raw : parseFloat(raw);
+    });
+    return obj;
+  }).filter(r => r[headers[0]]);
+}
+
+
+async function loadAll(){
+  const base = '../reports/';
+  try {
+    const [metricsRes, summaryRes, driftRes, anomalyRes, scenarioRes, explainRes, horizonRes] = await Promise.all([
+      fetch(base + 'batch_metrics_with_r2.csv').then(r => r.ok ? r.text() : null),
+      fetch(base + 'enterprise_summary.csv').then(r => r.ok ? r.text() : null),
+      fetch(base + 'drift_report.json').then(r => r.ok ? r.json() : []),
+      fetch(base + 'anomaly_report.json').then(r => r.ok ? r.json() : []),
+      fetch(base + 'scenario_report.json').then(r => r.ok ? r.json() : []),
+      fetch(base + 'explainability_report.json').then(r => r.ok ? r.json() : []),
+      fetch(base + 'horizon_report.json').then(r => r.ok ? r.json() : []),
+    ]);
+
+    if(metricsRes) STATE.metrics = parseCSV(metricsRes);
+    if(summaryRes) STATE.summary = parseCSV(summaryRes);
+    STATE.drift    = Array.isArray(driftRes) ? driftRes : [];
+    STATE.anomaly  = Array.isArray(anomalyRes) ? anomalyRes : [];
+    STATE.scenario = Array.isArray(scenarioRes) ? scenarioRes : [];
+    STATE.explain  = Array.isArray(explainRes) ? explainRes : [];
+    STATE.horizon  = Array.isArray(horizonRes) ? horizonRes : [];
+
+    STATE.combined = mergeData();
+
+    initDashboard();
+  } catch(e) {
+    console.error('Load error:', e);
+    showError(e.message);
+  }
+}
+
+function mergeData(){
+  const summaryMap = {};
+  STATE.summary.forEach(r => { summaryMap[r.area] = r; });
+  const driftMap = {};
+  STATE.drift.forEach(r => { driftMap[r.area] = r; });
+  const anomalyMap = {};
+  STATE.anomaly.forEach(r => { anomalyMap[r.area] = r; });
+
+  return STATE.metrics.map(m => {
+    const s = summaryMap[m.area] || {};
+    const d = driftMap[m.area] || {};
+    const a = anomalyMap[m.area] || {};
+    return { ...m, ...s, ...d, ...a,
+      area: m.area,
+      mape: m.mape,
+      rmse: m.rmse,
+      r2: m.r2,
+      health_status: m.health_status,
+      n_anomalies: a.n_anomalies || 0,
+      data_quality: a.data_quality || s.data_quality || '—',
+      drift_detected: d.drift_detected || false,
+      drift_severity: d.severity || 'none',
+      lstm_share_pct: s.lstm_share_pct != null ? s.lstm_share_pct : 0,
+      dominant_driver: s.dominant_driver || '—',
+    };
+  });
+}
+
+function showError(msg){
+  document.getElementById('last-run').textContent = 'Error loading reports';
+  document.getElementById('ov-tbody').innerHTML =
+    `<tr><td colspan="9"><div class="empty-state">
+      <h3>⚠️ Could not load report files</h3>
+      <p>${msg}</p>
+      <p style="margin-top:8px">Open this file from the <code>dashboard/</code> folder using a local server.<br>
+      Try: <code>python -m http.server 8080</code> then open <code>http://localhost:8080/dashboard/index.html</code></p>
+    </div></td></tr>`;
+}
+
+function initDashboard(){
+  const areas = STATE.combined.map(r => r.area);
+  document.getElementById('last-run').textContent = `Last analysis · ${STATE.drift[0]?.checked_at?.split('T')[0] || new Date().toLocaleDateString()}`;
+  document.getElementById('area-count-badge').textContent = `${areas.length} Districts`;
+
+  populateAreaSelectors(areas);
+  renderOverviewTab();
+  renderHealthTab();
+  renderScenario();
+  renderExplain();
+  renderHorizonTab();
+}
+
+function populateAreaSelectors(areas){
+  ['drift-area-sel','sc-area-sel','ex-area-sel'].forEach(id => {
+    const sel = document.getElementById(id);
+    sel.innerHTML = areas.map(a => `<option value="${a}">${a}</option>`).join('');
+  });
+}
+
+function switchTab(name, btn){
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-'+name).classList.add('active');
+  btn.classList.add('active');
+}
+
+function renderOverviewTab(){
+  const data = STATE.combined;
+  if(!data.length) return;
+
+  // KPIs
+  const mapes = data.map(r => r.mape).filter(isFinite);
+  const drifted = data.filter(r => r.drift_detected).length;
+  const best = [...data].sort((a,b) => a.mape - b.mape)[0];
+
+  document.getElementById('k-areas').textContent = data.length;
+  document.getElementById('k-mape').textContent = median(mapes).toFixed(1) + '%';
+  document.getElementById('k-drift').textContent = drifted + ' / ' + data.length;
+  document.getElementById('k-drift-sub').textContent = drifted > 0 ? 'Require attention' : 'All models stable';
+  if(best){
+    document.getElementById('k-best').textContent = best.area;
+    document.getElementById('k-best-sub').textContent = `MAPE: ${best.mape.toFixed(2)}%`;
+  }
+
+  renderMapeChart(data);
+  renderHealthDonut(data);
+  renderOverviewTable();
+}
+
+function renderMapeChart(data){
+  const sorted = [...data].sort((a,b) => a.mape - b.mape);
+  destroyChart('mapeChart');
+  charts['mapeChart'] = new Chart(document.getElementById('mapeChart'),{
+    type:'bar',
+    data:{
+      labels: sorted.map(r => r.area),
+      datasets:[{
+        label:'MAPE %',
+        data: sorted.map(r => r.mape),
+        backgroundColor: sorted.map(r => {
+          const c = HEALTH_COLORS[r.health_status] || HEALTH_COLORS['Needs Review'];
+          return c.bg;
+        }),
+        borderColor: sorted.map(r => {
+          const c = HEALTH_COLORS[r.health_status] || HEALTH_COLORS['Needs Review'];
+          return c.bd;
+        }),
+        borderWidth:1,
+        borderRadius:4,
+      }]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      indexAxis:'y',
+      plugins:{
+        legend:{display:false},
+        tooltip:{
+          callbacks:{
+            label: ctx => ` MAPE: ${ctx.parsed.x.toFixed(2)}%`,
+            afterLabel: ctx => {
+              const r = sorted[ctx.dataIndex];
+              return ` Health: ${r.health_status}`;
+            }
+          }
+        }
+      },
+      scales:{
+        x:{grid:{color:'rgba(255,255,255,0.04)'},ticks:{callback:v=>v+'%',font:{size:10}}},
+        y:{grid:{display:false},ticks:{font:{size:10}}}
+      }
+    }
+  });
+}
+
+function renderHealthDonut(data){
+  const keys = ['Excellent','Good','Moderate','Needs Review'];
+  const counts = keys.map(k => data.filter(r => r.health_status===k).length);
+  destroyChart('healthChart');
+  charts['healthChart'] = new Chart(document.getElementById('healthChart'),{
+    type:'doughnut',
+    data:{
+      labels:keys,
+      datasets:[{
+        data:counts,
+        backgroundColor:keys.map(k => (HEALTH_COLORS[k]||HEALTH_COLORS['Needs Review']).bg),
+        borderColor:keys.map(k => (HEALTH_COLORS[k]||HEALTH_COLORS['Needs Review']).bd),
+        borderWidth:2,
+      }]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,cutout:'68%',
+      plugins:{
+        legend:{display:false},
+        tooltip:{callbacks:{label:ctx=>`${ctx.label}: ${ctx.parsed}`}}
+      }
+    }
+  });
+  document.getElementById('health-legend').innerHTML = keys.map((k,i)=>`
+    <div class="legend-item">
+      <div class="legend-dot" style="background:${(HEALTH_COLORS[k]||{}).bd}"></div>
+      <span>${k} &nbsp;<strong>${counts[i]}</strong></span>
+    </div>`).join('');
+}
+
+let ovFiltered = [];
+function renderOverviewTable(){
+  const q = document.getElementById('ov-search').value.toLowerCase();
+  const hf = document.getElementById('ov-health').value;
+  const df = document.getElementById('ov-drift').value;
+  ovFiltered = STATE.combined
+    .filter(r =>
+      (!q || r.area.toLowerCase().includes(q)) &&
+      (!hf || r.health_status === hf) &&
+      (df === '' || String(r.drift_detected) === df)
+    )
+    .sort((a,b) => {
+      const av = a[ovSortCol], bv = b[ovSortCol];
+      if(typeof av==='string') return ovSortDir * av.localeCompare(bv);
+      const an = av??Infinity, bn = bv??Infinity;
+      return ovSortDir*(an-bn);
+    });
+
+  const maxMape = Math.max(...ovFiltered.map(r=>r.mape||0), 1);
+  document.getElementById('ov-tbody').innerHTML = ovFiltered.length
+    ? ovFiltered.map(r => `
+      <tr>
+        <td><strong>${r.area}</strong></td>
+        <td>
+          <div class="mape-bar-wrap">
+            <div class="mape-bar" style="width:${Math.min(80,(r.mape/maxMape)*80)}px;background:${(HEALTH_COLORS[r.health_status]||HEALTH_COLORS['Needs Review']).bd}"></div>
+            <span>${fmt(r.mape)}%</span>
+          </div>
+        </td>
+        <td>${fmt(r.rmse,1)}</td>
+        <td>${r.r2!=null&&isFinite(r.r2)?r.r2.toFixed(3):'—'}</td>
+        <td>${r.n_anomalies}</td>
+        <td>${qualityBadge(r.data_quality)}</td>
+        <td>${fmt(r.lstm_share_pct,1)}%</td>
+        <td>${r.drift_detected
+          ? `<span class="badge badge-${r.drift_severity==='critical'||r.drift_severity==='high'?'red':'amber'}">⚠ ${r.drift_severity}</span>`
+          : badge('badge-green','✓ Stable')}</td>
+        <td>${healthBadge(r.health_status)}</td>
+      </tr>`)
+    .join('')
+    : `<tr><td colspan="9" style="text-align:center;padding:32px;color:var(--text3)">No districts match your filters.</td></tr>`;
+}
+
+function sortOv(col){
+  ovSortDir = ovSortCol===col ? -ovSortDir : 1;
+  ovSortCol = col;
+  renderOverviewTable();
+}
+
+function renderHealthTab(){
+  const drift = STATE.drift;
+  const anomaly = STATE.anomaly;
+  if(!drift.length && !anomaly.length) return;
+
+  const drifted = drift.filter(r=>r.drift_detected).length;
+  const totalAnomalies = anomaly.reduce((s,r)=>s+(r.n_anomalies||0),0);
+  const excellent = anomaly.filter(r=>r.data_quality==='Excellent').length;
+  const critical = anomaly.reduce((s,r)=>s+(r.anomalies||[]).filter(a=>a.severity==='critical').length, 0);
+
+  document.getElementById('h-kdrift').textContent = drifted + ' / ' + drift.length;
+  document.getElementById('h-kanomalies').textContent = totalAnomalies;
+  document.getElementById('h-kexcellent').textContent = excellent + ' / ' + anomaly.length;
+  document.getElementById('h-kcritical').textContent = critical;
+
+  renderDriftOverviewChart(drift);
+  renderAnomalyTypeChart(anomaly);
+  renderDriftDetail();
+  renderAnomalyTable(anomaly);
+}
+
+function renderDriftOverviewChart(drift){
+  const sorted = [...drift].sort((a,b) => (b.recent_error||0)-(a.recent_error||0));
+  destroyChart('driftChart');
+  charts['driftChart'] = new Chart(document.getElementById('driftChart'),{
+    type:'bar',
+    data:{
+      labels: sorted.map(r=>r.area),
+      datasets:[
+        {label:'Baseline Error %', data:sorted.map(r=>r.baseline_error||0), backgroundColor:'rgba(99,102,241,0.5)', borderColor:'#6366f1', borderWidth:1, borderRadius:3},
+        {label:'Recent Error %',   data:sorted.map(r=>r.recent_error||0),  backgroundColor:'rgba(239,68,68,0.5)',   borderColor:'#ef4444', borderWidth:1, borderRadius:3},
+      ]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{labels:{font:{size:11}}}},
+      scales:{
+        x:{grid:{color:'rgba(255,255,255,0.04)'},ticks:{font:{size:9}}},
+        y:{grid:{color:'rgba(255,255,255,0.04)'},ticks:{callback:v=>v+'%',font:{size:10}}}
+      }
+    }
+  });
+}
+
+function renderAnomalyTypeChart(anomaly){
+  const byType = anomaly.reduce((acc,r)=>{
+    acc.point    += (r.by_type?.point||0);
+    acc.seasonal += (r.by_type?.seasonal||0);
+    acc.sustained+= (r.by_type?.sustained||0);
+    return acc;
+  },{point:0,seasonal:0,sustained:0});
+
+  destroyChart('anomalyTypeChart');
+  charts['anomalyTypeChart'] = new Chart(document.getElementById('anomalyTypeChart'),{
+    type:'doughnut',
+    data:{
+      labels:['Point Anomalies','Seasonal Anomalies','Sustained Anomalies'],
+      datasets:[{
+        data:[byType.point, byType.seasonal, byType.sustained],
+        backgroundColor:['rgba(99,102,241,0.7)','rgba(6,182,212,0.7)','rgba(245,158,11,0.7)'],
+        borderColor:['#6366f1','#06b6d4','#f59e0b'],
+        borderWidth:2,
+      }]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,cutout:'60%',
+      plugins:{legend:{position:'bottom',labels:{font:{size:11},padding:12}}}
+    }
+  });
+}
+
+function renderDriftDetail(){
+  const area = document.getElementById('drift-area-sel').value;
+  const driftData = STATE.drift.find(r=>r.area===area);
+  const body = document.getElementById('drift-detail-body');
+
+  if(!driftData){
+    body.innerHTML='<div class="empty-state"><p>No drift data for this area.</p></div>'; return;
+  }
+
+  const windows = driftData.windows || [];
+  const sevCls = DRIFT_SEVERITY_COLORS[driftData.severity] || 'badge-gray';
+
+  body.innerHTML = `
+    <div class="grid-4" style="margin-bottom:16px">
+      <div class="mini-metric">
+        <div class="mini-metric-val">${driftData.drift_detected ? badge('badge-red','⚠ DRIFT') : badge('badge-green','✓ STABLE')}</div>
+        <div class="mini-metric-lab">Status</div>
+      </div>
+      <div class="mini-metric">
+        <div class="mini-metric-val">${badge(sevCls, driftData.severity?.toUpperCase()||'NONE')}</div>
+        <div class="mini-metric-lab">Severity</div>
+      </div>
+      <div class="mini-metric">
+        <div class="mini-metric-val" style="font-size:16px">${fmt(driftData.baseline_error,2)}%</div>
+        <div class="mini-metric-lab">Baseline Error</div>
+      </div>
+      <div class="mini-metric">
+        <div class="mini-metric-val" style="font-size:16px;color:${driftData.drift_detected?'#ef4444':'#10b981'}">${fmt(driftData.recent_error,2)}%</div>
+        <div class="mini-metric-lab">Recent Error</div>
+      </div>
+    </div>
+    <div class="chart-wrap chart-h200" style="margin-bottom:14px"><canvas id="driftWindowChart"></canvas></div>
+    <div class="narrative">${driftData.recommendation||'No recommendation.'}</div>`;
+
+  // Draw window chart
+  destroyChart('driftWindowChart');
+  charts['driftWindowChart'] = new Chart(document.getElementById('driftWindowChart'),{
+    type:'line',
+    data:{
+      labels: windows.map((w,i)=>`Win ${i+1}`),
+      datasets:[
+        {label:'Window MAPE %', data:windows.map(w=>w.mape),
+         borderColor:'#6366f1',backgroundColor:'rgba(99,102,241,0.1)',
+         borderWidth:2,pointRadius:5,fill:true,tension:.3},
+        {label:'Threshold', data:windows.map(()=>driftData.threshold||0),
+         borderColor:'#ef4444',borderDash:[6,4],borderWidth:1.5,pointRadius:0},
+      ]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{labels:{font:{size:11}}}},
+      scales:{
+        x:{grid:{color:'rgba(255,255,255,0.04)'}},
+        y:{grid:{color:'rgba(255,255,255,0.04)'},ticks:{callback:v=>v+'%'}}
+      }
+    }
+  });
+}
+
+function renderAnomalyTable(anomaly){
+  document.getElementById('anomaly-tbody').innerHTML = anomaly
+    .sort((a,b)=>(b.n_anomalies||0)-(a.n_anomalies||0))
+    .map(r => `<tr>
+      <td><strong>${r.area}</strong></td>
+      <td>${r.n_anomalies}</td>
+      <td>${fmt(r.anomaly_rate_pct,1)}%</td>
+      <td>${r.by_type?.point||0}</td>
+      <td>${r.by_type?.seasonal||0}</td>
+      <td>${r.by_type?.sustained||0}</td>
+      <td>${qualityBadge(r.data_quality)}</td>
+      <td style="font-size:11px;color:var(--text2);max-width:260px">${r.recommended_action||'—'}</td>
+    </tr>`).join('');
+}
+
+
+function renderScenario(){
+  const area = document.getElementById('sc-area-sel').value;
+  const rec = STATE.scenario.find(r => r.area === area);
+  if(!rec){ return; }
+
+  const sc = rec.scenarios || rec;
+  const results = sc.results || {};
+  const months = sc.month_labels || ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  document.getElementById('sc-area-label').textContent = area;
+
+  const datasets = Object.entries(results).map(([key, val]) => ({
+    label: val.label,
+    data: val.forecast.map(v => Math.round(v*100)/100),
+    borderColor: val.color || SCENARIO_LINE_COLORS[key] || '#6366f1',
+    backgroundColor: 'transparent',
+    borderWidth: key==='baseline' ? 2.5 : 1.8,
+    borderDash: key==='baseline' ? [] : [],
+    pointRadius: 4,
+    tension: .35,
+    fill: false,
+  }));
+
+  destroyChart('scenarioChart');
+  charts['scenarioChart'] = new Chart(document.getElementById('scenarioChart'),{
+    type:'line',
+    data:{ labels:months, datasets },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{
+          mode:'index',intersect:false,
+          callbacks:{ label: ctx => ` ${ctx.dataset.label}: ${ctx.parsed.y.toFixed(1)} MW` }
+        }
+      },
+      scales:{
+        x:{grid:{color:'rgba(255,255,255,0.04)'},ticks:{font:{size:11}}},
+        y:{grid:{color:'rgba(255,255,255,0.04)'},ticks:{callback:v=>v+' MW',font:{size:11}}}
+      }
+    }
+  });
+
+  // Legend
+  document.getElementById('sc-legend').innerHTML = Object.entries(results).map(([key,val])=>`
+    <div class="legend-item">
+      <div class="legend-line" style="background:${val.color||'#6366f1'}"></div>
+      <span>${val.label}</span>
+    </div>`).join('');
+
+  // Comparison table
+  const compTable = sc.comparison_table || [];
+  const baseline = compTable.find(r => r.scenario?.includes('Baseline'));
+  document.getElementById('sc-tbody').innerHTML = compTable.map(row => {
+    const delta = row.vs_baseline ?? 0;
+    const deltaPct = row.vs_baseline_pct ?? 0;
+    const dCls = delta > 0 ? 'delta-pos' : delta < 0 ? 'delta-neg' : '';
+    return `<tr>
+      <td><strong>${row.scenario}</strong></td>
+      <td>${fmt(row.mean_forecast,1)} MW</td>
+      <td>${fmt(row.peak,1)} MW</td>
+      <td>${fmt(row.trough,1)} MW</td>
+      <td>${fmt(row.total_12mo,0)} MW</td>
+      <td class="${dCls}">${delta===0?'—':(delta>0?'+':'')+fmt(delta,1)+' MW'}</td>
+      <td class="${dCls}">${deltaPct===0?'—':(deltaPct>0?'+':'')+fmt(deltaPct,1)+'%'}</td>
+    </tr>`;
+  }).join('');
+}
+
+
+function renderExplain(){
+  const area = document.getElementById('ex-area-sel').value;
+  const rec = STATE.explain.find(r => r.area === area);
+  if(!rec) return;
+
+  const months = rec.months || [];
+  const comp   = rec.components || {};
+  const fi     = rec.feature_importance || [];
+
+  // Stacked bar chart
+  const componentDefs = [
+    { key:'trend',    label:'Long-run Trend',           color:'rgba(6,182,212,0.8)' },
+    { key:'seasonal', label:'Seasonal Pattern',         color:'rgba(99,102,241,0.8)' },
+    { key:'sarima_ar',label:'SARIMA AR Correction',     color:'rgba(16,185,129,0.8)' },
+    { key:'lstm',     label:'LSTM Residual Correction', color:'rgba(245,158,11,0.8)' },
+  ];
+
+  const datasets = componentDefs.map(def => ({
+    label: def.label,
+    data:  comp[def.key] || [],
+    backgroundColor: def.color,
+    stack: 'stack',
+    borderWidth:0,
+  }));
+
+  destroyChart('explainStackChart');
+  charts['explainStackChart'] = new Chart(document.getElementById('explainStackChart'),{
+    type:'bar',
+    data:{ labels:months, datasets },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{position:'bottom',labels:{font:{size:11},padding:12}},
+        tooltip:{mode:'index',intersect:false,
+          callbacks:{label:ctx=>` ${ctx.dataset.label}: ${ctx.parsed.y.toFixed(2)} MW`}}
+      },
+      scales:{
+        x:{stacked:true,grid:{color:'rgba(255,255,255,0.04)'},ticks:{font:{size:11}}},
+        y:{stacked:true,grid:{color:'rgba(255,255,255,0.04)'},ticks:{callback:v=>v+' MW',font:{size:11}}}
+      }
+    }
+  });
+
+
+  const fiBars = fi.map(f => `
+    <div class="fi-row">
+      <div class="fi-label">${f.component}</div>
+      <div class="fi-bar-wrap">
+        <div class="fi-bar-fill" style="width:${f.pct}%;background:${f.color}"></div>
+      </div>
+      <div class="fi-pct">${fmt(f.pct,1)}%</div>
+    </div>`).join('');
+  document.getElementById('fi-bars').innerHTML = fiBars;
+
+
+  const drivers = rec.dominant_driver || [];
+  const DRIVER_LABELS = {trend:'Trend',seasonal:'Seasonal',sarima_ar:'SARIMA AR',lstm:'LSTM'};
+  document.getElementById('dominant-tags').innerHTML = (months||[]).map((m,i) => {
+    const d = drivers[i] || 'trend';
+    const col = DRIVER_COLORS[d] || '#6366f1';
+    return `<div style="display:flex;flex-direction:column;align-items:center;gap:3px">
+      <div style="font-size:10px;color:var(--text3)">${m}</div>
+      <div class="badge" style="background:${col}22;color:${col};border:1px solid ${col}44;font-size:10px">${DRIVER_LABELS[d]||d}</div>
+    </div>`;
+  }).join('');
+
+
+  document.getElementById('ex-narrative').textContent = rec.narrative || '';
+
+  renderExplainTable();
+}
+
+function renderExplainTable(){
+  const DRIVER_LABELS = {trend:'Trend',seasonal:'Seasonal',sarima_ar:'SARIMA AR',lstm:'LSTM'};
+  const TREND_ICONS = {upward:'📈',downward:'📉',flat:'➡️'};
+  document.getElementById('ex-tbody').innerHTML = STATE.explain.map(r => `<tr>
+    <td><strong>${r.area}</strong></td>
+    <td>
+      <div class="prog-wrap"><div class="prog-fill" style="width:${r.sarima_share_pct||0}%;background:#6366f1"></div></div>
+      <span style="font-size:11px;color:var(--text2)">${fmt(r.sarima_share_pct,1)}%</span>
+    </td>
+    <td>
+      <div class="prog-wrap"><div class="prog-fill" style="width:${r.lstm_share_pct||0}%;background:#f59e0b"></div></div>
+      <span style="font-size:11px;color:var(--text2)">${fmt(r.lstm_share_pct,1)}%</span>
+    </td>
+    <td>${TREND_ICONS[r.trend_direction]||''} ${r.trend_direction||'—'}</td>
+    <td>${fmt(r.trend_slope_mw_per_month,3)}</td>
+    <td><span style="color:${DRIVER_COLORS[r.dominant_driver?.[0]]||'#94a3b8'}">${DRIVER_LABELS[r.dominant_driver?.[0]]||r.dominant_driver?.[0]||'—'}</span></td>
+    <td style="font-size:11px;color:var(--text2);max-width:280px">${(r.narrative||'').slice(0,120)}${r.narrative?.length>120?'…':''}</td>
+  </tr>`).join('');
+}
+
+function renderHorizonTab(){
+  const horizon = STATE.horizon;
+  if(!horizon.length) return;
+
+  // Median MAPE per horizon
+  const getMedianAt = h => {
+    const vals = horizon.map(r => r.horizon_mape?.[h] ?? r.horizon_mape?.[String(h)]).filter(v=>v!=null&&isFinite(v));
+    return median(vals);
+  };
+  document.getElementById('hor-k1').textContent  = fmt(getMedianAt(1),1) + '%';
+  document.getElementById('hor-k3').textContent  = fmt(getMedianAt(3),1) + '%';
+  document.getElementById('hor-k6').textContent  = fmt(getMedianAt(6),1) + '%';
+  document.getElementById('hor-k12').textContent = fmt(getMedianAt(12),1) + '%';
+
+  renderHorizonChart(horizon);
+  renderDecayChart(horizon);
+  renderHorizonTable(horizon);
+}
+
+function renderHorizonChart(horizon){
+  const HORIZONS = [1,3,6,12];
+  const datasets = horizon.map(r => ({
+    label: r.area,
+    data: HORIZONS.map(h => r.horizon_mape?.[h] ?? r.horizon_mape?.[String(h)] ?? null),
+    borderColor: `hsl(${hashToHue(r.area)},70%,60%)`,
+    backgroundColor:'transparent',
+    borderWidth:1.5,
+    pointRadius:4,
+    tension:.3,
+    fill:false,
+  }));
+
+  destroyChart('horizonChart');
+  charts['horizonChart'] = new Chart(document.getElementById('horizonChart'),{
+    type:'line',
+    data:{
+      labels:['1 Month','3 Months','6 Months','12 Months'],
+      datasets
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{
+          mode:'index',intersect:false,
+          callbacks:{label:ctx=>` ${ctx.dataset.label}: ${fmt(ctx.parsed.y,2)}%`}
+        }
+      },
+      scales:{
+        x:{grid:{color:'rgba(255,255,255,0.04)'},ticks:{font:{size:11}}},
+        y:{grid:{color:'rgba(255,255,255,0.04)'},ticks:{callback:v=>v+'%',font:{size:11}}}
+      }
+    }
+  });
+}
+
+function renderDecayChart(horizon){
+  const classes = ['slow','moderate','fast','unknown'];
+  const counts = classes.map(c => horizon.filter(r=>r.accuracy_decay===c).length);
+  destroyChart('decayChart');
+  charts['decayChart'] = new Chart(document.getElementById('decayChart'),{
+    type:'doughnut',
+    data:{
+      labels:classes.map(c=>c.charAt(0).toUpperCase()+c.slice(1)),
+      datasets:[{
+        data:counts,
+        backgroundColor:classes.map(c=>DECAY_COLORS[c]+'bb'),
+        borderColor:classes.map(c=>DECAY_COLORS[c]),
+        borderWidth:2,
+      }]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,cutout:'62%',
+      plugins:{legend:{display:false}}
+    }
+  });
+  document.getElementById('decay-legend').innerHTML = classes.map((c,i)=>`
+    <div class="legend-item">
+      <div class="legend-dot" style="background:${DECAY_COLORS[c]}"></div>
+      <span>${c.charAt(0).toUpperCase()+c.slice(1)}: <strong>${counts[i]}</strong></span>
+    </div>`).join('');
+}
+
+function renderHorizonTable(horizon){
+  const USABILITY_BADGE = {
+    'operational':     'badge-green',
+    'planning':        'badge-amber',
+    'directional_only':'badge-red',
+  };
+  document.getElementById('horizon-tbody').innerHTML = horizon
+    .sort((a,b)=>(a.horizon_mape?.['1']??a.horizon_mape?.['1']??99)-(b.horizon_mape?.['1']??b.horizon_mape?.['1']??99))
+    .map(r => {
+      const hm = r.horizon_mape || {};
+      const reliable = r.reliable_horizon != null ? `${r.reliable_horizon} months` : '—';
+      const decay = r.accuracy_decay || 'unknown';
+      return `<tr>
+        <td><strong>${r.area}</strong></td>
+        <td>${fmt(hm['1']??hm[1],2)}%</td>
+        <td>${fmt(hm['3']??hm[3],2)}%</td>
+        <td>${fmt(hm['6']??hm[6],2)}%</td>
+        <td>${fmt(hm['12']??hm[12],2)}%</td>
+        <td>${reliable}</td>
+        <td><span class="badge" style="background:${DECAY_COLORS[decay]}22;color:${DECAY_COLORS[decay]};border:1px solid ${DECAY_COLORS[decay]}44">${decay}</span></td>
+        <td style="font-size:11px;color:var(--text2);max-width:280px">${(r.recommendation||'').slice(0,120)}${(r.recommendation||'').length>120?'…':''}</td>
+      </tr>`;
+    }).join('');
+}
+
+function hashToHue(str){
+  let h=0; for(let i=0;i<str.length;i++) h=(h*31+str.charCodeAt(i))%360;
+  return h;
+}
+
+
+loadAll();
+</script>
+</body>
+</html>

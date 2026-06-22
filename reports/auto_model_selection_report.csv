@@ -1,0 +1,21 @@
+area,sarima_mape,sarima_rmse,sarima_nrmse,sarima_r2,hybrid_mape,hybrid_rmse,hybrid_nrmse,hybrid_r2,hybrid_model_used,mape_improvement,selected_model,reason,health_status
+Gadwal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,hybrid,0.0,sarima,No significant improvement (+0.00pp),Excellent
+Nalgonda,0.17,13.87,0.21,0.07,0.17,13.56,0.21,0.111,hybrid,0.0,sarima,No significant improvement (+0.00pp),Excellent
+Medchal,0.22,2.05,0.35,0.326,0.23,2.06,0.35,0.32,hybrid,-0.01,sarima,No significant improvement (-0.01pp),Excellent
+Vikarabad,0.29,0.25,0.33,0.0,0.29,0.25,0.33,0.0,hybrid,0.0,sarima,No significant improvement (+0.00pp),Excellent
+Suryapet,0.51,7.81,1.05,-3.181,0.55,7.52,1.01,-2.873,hybrid,-0.04,sarima,No significant improvement (-0.04pp),Excellent
+Hyderabad Central,1.1,1.52,4.34,-0.091,1.1,1.52,4.34,-0.091,hybrid,0.0,sarima,No significant improvement (+0.00pp),Excellent
+Nagarkurnool,1.58,12.3,2.23,-1.63,1.55,12.25,2.22,-1.609,hybrid,0.03,sarima,No significant improvement (+0.03pp),Excellent
+Habsiguda,1.55,3.07,2.81,-3.698,1.58,3.07,2.81,-3.712,hybrid,-0.03,sarima,No significant improvement (-0.03pp),Excellent
+Cybercity,1.57,3.15,5.43,0.0,1.7,3.12,5.38,0.0,hybrid,-0.13,sarima,No significant improvement (-0.13pp),Excellent
+Wanaparthy,2.73,16.87,3.59,-0.305,2.87,17.57,3.74,-0.416,hybrid,-0.14,sarima,No significant improvement (-0.14pp),Excellent
+Mahaboobnagar,2.92,34.06,6.17,-18.553,2.9,34.34,6.22,-18.872,hybrid,0.02,sarima,No significant improvement (+0.02pp),Excellent
+Siddipet,2.93,29.32,3.41,-0.201,3.02,30.32,3.53,-0.284,hybrid,-0.09,sarima,No significant improvement (-0.09pp),Excellent
+Sangareddy,3.97,18.6,4.24,-6.552,4.0,18.71,4.27,-6.641,hybrid,-0.03,sarima,No significant improvement (-0.03pp),Excellent
+Secunderabad,4.17,44.38,26.65,-0.091,4.17,44.38,26.65,-0.091,hybrid,0.0,sarima,No significant improvement (+0.00pp),Excellent
+Yadadri,4.19,655.0,9.73,-27.006,4.2,654.43,9.72,-26.958,hybrid,-0.01,sarima,No significant improvement (-0.01pp),Excellent
+Hyderabad South,5.03,40.1,26.12,-0.054,5.03,40.09,26.12,-0.054,hybrid,0.0,sarima,No significant improvement (+0.00pp),Good
+Banjara Hills,6.47,5.89,23.03,-0.033,6.47,5.89,23.03,-0.033,hybrid,0.0,sarima,No significant improvement (+0.00pp),Good
+Rajendra Nagar,6.78,244.24,18.15,-65.982,6.78,244.24,18.14,-65.977,hybrid,0.0,sarima,No significant improvement (+0.00pp),Good
+Medak,7.92,7.52,11.39,-0.823,7.97,7.56,11.44,-0.839,hybrid,-0.05,sarima,No significant improvement (-0.05pp),Good
+Saroornagar,11.95,215.01,20.24,-3.806,12.12,214.83,20.22,-3.798,hybrid,-0.17,sarima,No significant improvement (-0.17pp),Good

@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# Trained model files (large binaries - use Git LFS)
+# Uncomment below if you want to exclude models entirely
+# models/
+# scalers/
+
+# Reports (generated outputs - optional to exclude)
+# reports/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints
+*.ipynb
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# TensorFlow logs
+logs/
+*.tfevents.*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Pytest and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Local config / secrets
+.env
+.env.local
+*.key
+config.local.py
+
+# Large data files
+# Keep data/processed/monthly_data.csv in git (it's small ~5KB)
+# Exclude any large raw data exports
+data/raw/
+*.parquet
+*.feather
